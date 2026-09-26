@@ -1,0 +1,91 @@
+# API Keys and secrets - CRITICAL SECURITY
+*.env
+.env*
+**/.env*
+*.key
+*.pem
+secrets/
+credentials/
+**/secrets/
+**/credentials/
+
+# Sensitive data directories - NO PERSONAL DATA
+data/interviews/
+data/memos/
+data/exports/
+data/databases/
+**/interviews/
+**/memos/
+**/exports/
+**/databases/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environment
+.venv/
+qc_env/
+
+# Governed linked worktrees
+/worktrees/
+
+# Cache and temporary files
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Log files - may contain sensitive info
+*.log
+.claude/hook_log.jsonl
+logs/
+provenance_logs/
+**/logs/
+
+# Output directories - may contain sensitive analysis
+output/
+*_output/
+test_output*/
+*analysis.md
+integration_test_report.json
+reports/
+**/reports/
+benchmark_results/
+
+# Test artifacts and temporary files
+temp*
+!/templates/
+!/templates/agents.md.template
+test_*/
+debug_*
+investigation_*
+
+# Temporary files from our work
+ENHANCED_SPEAKER_DETECTION_IMPLEMENTATION_COMPLETE.md
+temp12txt
+
+# Legacy code (superseded by qc_clean/)
+src/
+!/deploy/cloudflare/public-demo/src/
+!/deploy/cloudflare/public-demo/src/index.ts
+
+# Submodules and external repos
+gemini-cli/

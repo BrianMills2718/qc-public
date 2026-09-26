@@ -1,0 +1,33 @@
+{
+  "claim_boundary": {
+    "coding_quality_improved": false,
+    "default_changed": false,
+    "graph_aware_evidence_implemented": false,
+    "model_calls_made": 0,
+    "real_interview_bundle_tested": false
+  },
+  "consumer_contracts": [
+    "atomic-source-document-v1",
+    "document-segmentation-plan-v1",
+    "context-packet-set-v1"
+  ],
+  "decision": "ingress_ready_waiting_for_real_exported_bundle",
+  "producer": {
+    "architecture_landing_commit": "1575eacb",
+    "probed_main_commit": "cbd34946",
+    "profile_name": "qualitative_coding"
+  },
+  "synthetic_cross_repository_probe": {
+    "atomic_unit_count": 2,
+    "context_packet_count": 2,
+    "primary_segment_count": 2,
+    "projected_qc_unit_count": 2
+  },
+  "verification": {
+    "deterministic_tests_passed": 1796,
+    "legacy_prompt_count_reproduced": 95,
+    "lint_passed": true,
+    "model_calls_made": 0,
+    "three_builds_byte_identical": true
+  }
+}

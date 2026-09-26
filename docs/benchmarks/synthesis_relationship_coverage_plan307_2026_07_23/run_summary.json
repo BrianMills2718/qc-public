@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "plan": 307,
+  "date": "2026-07-23",
+  "decision": "continue-synthesis",
+  "independent_signoff": "SIGNED-OFF",
+  "successful_call_count": 1,
+  "retry_count": 0,
+  "model": "openrouter/openai/gpt-5-mini",
+  "cost_usd": 0.055044,
+  "prompt_tokens": 176520,
+  "completion_tokens": 5457,
+  "reasoning_tokens": 1728,
+  "total_tokens": 181977,
+  "key_finding_count": 6,
+  "cross_cutting_pattern_count": 3,
+  "statement_claim_count": 9,
+  "selected_anchor_count": 77,
+  "relationship_count": 7,
+  "represented_relationship_count": 0,
+  "omitted_relationship_count": 7,
+  "relationship_with_endpoint_complete_statement_count": 4,
+  "relationship_without_endpoint_complete_statement_count": 3,
+  "wording_or_exact_match_omission_rationale_count": 7,
+  "focused_test_pass_count": 122,
+  "broad_test_pass_count": 1827,
+  "broad_test_skip_count": 1,
+  "inherited_failure_count": 7,
+  "article_finding_count": 8,
+  "article_finding_exclusion_count": 0,
+  "disposition_counts": {
+    "recovered_supported": 2,
+    "partial_supported": 5,
+    "missed_despite_available_evidence": 1
+  },
+  "earliest_boundary_counts": {
+    "synthesis": 4,
+    "coding": 2
+  },
+  "rejected_readout_count": 1,
+  "additional_call_count_after_rejection": 0
+}

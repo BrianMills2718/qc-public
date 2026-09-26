@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": "qualitative_coding",
+  "revision": "d4a6dbf334238325af9dc65fad98cd8a830ae96e",
+  "exclude": [
+    "worktrees/**",
+    ".git/**",
+    ".wiki/**",
+    "raw/**",
+    ".company-planning/**",
+    "output_analyses/**",
+    "docs/evidence/wiki-rollout/**"
+  ],
+  "include_wikilinks": false,
+  "entrypoint": {
+    "root": "README.md",
+    "layers": [
+      {"role": "overview", "path": "README.md"},
+      {"role": "derived_topic", "path": "wiki/README.md"},
+      {"role": "native_authority", "path": "docs/VISION_AND_ARCHITECTURE.md"},
+      {"role": "exact_evidence", "path": "docs/HISTORICAL_EVIDENCE_LEDGER.md"}
+    ]
+  },
+  "derived_surfaces": [
+    "wiki/README.md"
+  ],
+  "orphan_exclude": [],
+  "context": {
+    "orientation_paths": ["README.md", "wiki/README.md"],
+    "held_out_file_back": "docs/HISTORICAL_EVIDENCE_LEDGER.md"
+  }
+}

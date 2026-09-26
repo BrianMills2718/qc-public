@@ -1,0 +1,144 @@
+{
+  "application_completion": {
+    "provider_completion_tokens": 203494,
+    "unobserved_completion_tokens": 148001,
+    "unobserved_share": 0.7272990849853067,
+    "visible_response_tokens": 55493,
+    "visible_share": 0.2727009150146933
+  },
+  "application_price_fit": {
+    "input_usd_per_million_tokens": 1.249993592088662,
+    "maximum_absolute_call_residual_usd": 2.5077562338174375e-07,
+    "output_usd_per_million_tokens": 5.999688108556263
+  },
+  "application_prompt_sections": [
+    {
+      "section": "primary_text",
+      "token_share": 0.40041172078969106,
+      "tokenizer_tokens": 362560
+    },
+    {
+      "section": "unit_structure",
+      "token_share": 0.22630175776504527,
+      "tokenizer_tokens": 204909
+    },
+    {
+      "section": "codebook_payload",
+      "token_share": 0.19304934023068734,
+      "tokenizer_tokens": 174800
+    },
+    {
+      "section": "context_text",
+      "token_share": 0.13627648906421871,
+      "tokenizer_tokens": 123394
+    },
+    {
+      "section": "response_schema",
+      "token_share": 0.020144278980593462,
+      "tokenizer_tokens": 18240
+    },
+    {
+      "section": "application_instructions",
+      "token_share": 0.013114764961323869,
+      "tokenizer_tokens": 11875
+    },
+    {
+      "section": "codebook_boundary",
+      "token_share": 0.008288531455556684,
+      "tokenizer_tokens": 7505
+    },
+    {
+      "section": "system_instruction",
+      "token_share": 0.0024131167528835917,
+      "tokenizer_tokens": 2185
+    }
+  ],
+  "application_prompt_tokenizer_residual": -95,
+  "batch_projections": [
+    {
+      "batch_size": 24,
+      "call_count": 95,
+      "output_ceiling_risk": false,
+      "projected_completion_tokens_high": 203494,
+      "projected_completion_tokens_low": 203494,
+      "projected_cost_usd_high": 2.3526109804126367,
+      "projected_cost_usd_low": 2.3526109804126367,
+      "projected_max_completion_tokens": 3018,
+      "projected_prompt_tokens": 905373
+    },
+    {
+      "batch_size": 32,
+      "call_count": 72,
+      "output_ceiling_risk": false,
+      "projected_completion_tokens_high": 203494,
+      "projected_completion_tokens_low": 167662,
+      "projected_cost_usd_high": 2.285508824402133,
+      "projected_cost_usd_low": 2.0705280000963446,
+      "projected_max_completion_tokens": 4024,
+      "projected_prompt_tokens": 851691
+    },
+    {
+      "batch_size": 48,
+      "call_count": 48,
+      "output_ceiling_risk": true,
+      "projected_completion_tokens_high": 203494,
+      "projected_completion_tokens_low": 130272,
+      "projected_cost_usd_high": 2.2154891833476946,
+      "projected_cost_usd_low": 1.7761800206629879,
+      "projected_max_completion_tokens": 6036,
+      "projected_prompt_tokens": 795675
+    },
+    {
+      "batch_size": 64,
+      "call_count": 36,
+      "output_ceiling_risk": true,
+      "projected_completion_tokens_high": 203494,
+      "projected_completion_tokens_low": 111578,
+      "projected_cost_usd_high": 2.180479362820475,
+      "projected_cost_usd_low": 1.6290120306344176,
+      "projected_max_completion_tokens": 8048,
+      "projected_prompt_tokens": 767667
+    }
+  ],
+  "bundle_hashes": {
+    "bundle_manifest": "8e5649ad43c03432de3f750baa4c8c8145518d1d889bebacf1bbce3d091e5087",
+    "token_cost_attribution": "240e19732f393ef8b585ace805b33714bb5a2abc39522a34af119146067dc5fa"
+  },
+  "model_calls_made": 0,
+  "provider_totals": {
+    "completion_tokens": 218068,
+    "cost_usd": 2.4602542,
+    "prompt_tokens": 962151,
+    "total_tokens": 1180219
+  },
+  "status": "ok",
+  "task_summaries": [
+    {
+      "call_count": 95,
+      "provider_completion_tokens": 203494,
+      "provider_cost_usd": 2.352609,
+      "provider_prompt_tokens": 905373,
+      "task": "qualitative_coding.xai_fungi.coverage_application",
+      "unobserved_completion_tokens": 148001,
+      "visible_response_tokens": 55493
+    },
+    {
+      "call_count": 1,
+      "provider_completion_tokens": 4179,
+      "provider_cost_usd": 0.0294917,
+      "provider_prompt_tokens": 44150,
+      "task": "qualitative_coding.xai_fungi.discovery",
+      "unobserved_completion_tokens": 429,
+      "visible_response_tokens": 3750
+    },
+    {
+      "call_count": 2,
+      "provider_completion_tokens": 10395,
+      "provider_cost_usd": 0.0781535,
+      "provider_prompt_tokens": 12628,
+      "task": "qualitative_coding.xai_fungi.semantic_alignment",
+      "unobserved_completion_tokens": 1710,
+      "visible_response_tokens": 8685
+    }
+  ]
+}

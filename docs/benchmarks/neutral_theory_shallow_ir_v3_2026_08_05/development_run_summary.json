@@ -1,0 +1,432 @@
+{
+  "compiled_theory": {
+    "authoritative_sources": [
+      "disclosed_pmt_development_control"
+    ],
+    "concepts": [
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "perceived_severity",
+        "kind": {
+          "namespace": "core",
+          "term": "construct"
+        },
+        "label": "Perceived severity"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "perceived_vulnerability",
+        "kind": {
+          "namespace": "core",
+          "term": "construct"
+        },
+        "label": "Perceived vulnerability"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "maladaptive_rewards",
+        "kind": {
+          "namespace": "core",
+          "term": "construct"
+        },
+        "label": "Maladaptive-response rewards"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "threat_appraisal",
+        "kind": {
+          "namespace": "core",
+          "term": "construct"
+        },
+        "label": "Threat appraisal"
+      }
+    ],
+    "id": "pmt_development_control_v1",
+    "propositions": [
+      {
+        "authoritative_statement": "Perceived severity and perceived vulnerability together constitute threat appraisal.",
+        "components": [
+          {
+            "component_type": "reference",
+            "id": "p1_reference_1",
+            "label": null,
+            "referent_kind": "concept",
+            "referent_ref": "perceived_severity"
+          },
+          {
+            "component_type": "reference",
+            "id": "p1_reference_2",
+            "label": null,
+            "referent_kind": "concept",
+            "referent_ref": "perceived_vulnerability"
+          },
+          {
+            "collection_kind": {
+              "namespace": "core",
+              "term": "conjunction"
+            },
+            "component_type": "collection",
+            "id": "p1_collection_3",
+            "members": [
+              {
+                "component_ref": "p1_reference_1",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "member"
+                }
+              },
+              {
+                "component_ref": "p1_reference_2",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "member"
+                }
+              }
+            ],
+            "minimum_satisfied": 2,
+            "ordered": false,
+            "semantic_force": {
+              "namespace": "core",
+              "term": "jointly_required"
+            }
+          },
+          {
+            "component_type": "reference",
+            "id": "p1_reference_4",
+            "label": null,
+            "referent_kind": "concept",
+            "referent_ref": "threat_appraisal"
+          },
+          {
+            "component_type": "relation",
+            "id": "p1_relation_5",
+            "modality": null,
+            "participants": [
+              {
+                "component_ref": "p1_collection_3",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "constituent"
+                }
+              },
+              {
+                "component_ref": "p1_reference_4",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "constituted"
+                }
+              }
+            ],
+            "polarity": null,
+            "predicate": {
+              "namespace": "core",
+              "term": "constitutes"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "constitutive"
+            },
+            "temporal_form": {
+              "namespace": "core",
+              "term": "atemporal"
+            }
+          }
+        ],
+        "epistemic_status": {
+          "namespace": "core",
+          "term": "asserted"
+        },
+        "id": "perceived_severity_and_perceived_vulnerability_constitute_threat_appraisal",
+        "provenance_refs": [
+          "disclosed_pmt_development_control"
+        ],
+        "root_component_ref": "p1_relation_5",
+        "scope_refs": [
+          "perceived_severity",
+          "perceived_vulnerability",
+          "threat_appraisal"
+        ]
+      },
+      {
+        "authoritative_statement": "Maladaptive-response rewards inhibit threat appraisal.",
+        "components": [
+          {
+            "component_type": "reference",
+            "id": "p2_reference_1",
+            "label": null,
+            "referent_kind": "concept",
+            "referent_ref": "maladaptive_rewards"
+          },
+          {
+            "component_type": "reference",
+            "id": "p2_reference_2",
+            "label": null,
+            "referent_kind": "concept",
+            "referent_ref": "threat_appraisal"
+          },
+          {
+            "component_type": "relation",
+            "id": "p2_relation_3",
+            "modality": null,
+            "participants": [
+              {
+                "component_ref": "p2_reference_1",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "influence"
+                }
+              },
+              {
+                "component_ref": "p2_reference_2",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "process"
+                }
+              }
+            ],
+            "polarity": null,
+            "predicate": {
+              "namespace": "core",
+              "term": "inhibits"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "functional"
+            },
+            "temporal_form": {
+              "namespace": "core",
+              "term": "atemporal"
+            }
+          }
+        ],
+        "epistemic_status": {
+          "namespace": "core",
+          "term": "asserted"
+        },
+        "id": "maladaptive_rewards_inhibit_threat_appraisal",
+        "provenance_refs": [
+          "disclosed_pmt_development_control"
+        ],
+        "root_component_ref": "p2_relation_3",
+        "scope_refs": [
+          "maladaptive_rewards",
+          "threat_appraisal"
+        ]
+      }
+    ],
+    "status": "draft",
+    "theory_id": "pmt_development_control",
+    "version": "1",
+    "vocabularies": [
+      {
+        "namespace": "core",
+        "terms": [
+          "construct",
+          "asserted",
+          "conjunction",
+          "jointly_required",
+          "member",
+          "constitutes",
+          "constitutive",
+          "constituent",
+          "constituted",
+          "atemporal",
+          "inhibits",
+          "functional",
+          "influence",
+          "process"
+        ]
+      }
+    ]
+  },
+  "corruption_failures": [],
+  "decision": "revise_before_heldout",
+  "executed_revision": "9b0e05f42e05b8141bb23b121ec5417999b6ec7e",
+  "extracted_ir": {
+    "authoritative_sources": [
+      "disclosed_pmt_development_control"
+    ],
+    "concepts": [
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "perceived_severity",
+        "kind": "construct",
+        "label": "Perceived severity"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "perceived_vulnerability",
+        "kind": "construct",
+        "label": "Perceived vulnerability"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "maladaptive_rewards",
+        "kind": "construct",
+        "label": "Maladaptive-response rewards"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "threat_appraisal",
+        "kind": "construct",
+        "label": "Threat appraisal"
+      }
+    ],
+    "propositions": [
+      {
+        "authoritative_statement": "Perceived severity and perceived vulnerability together constitute threat appraisal.",
+        "epistemic_status": "asserted",
+        "key": "perceived_severity_and_perceived_vulnerability_constitute_threat_appraisal",
+        "provenance_refs": [
+          "disclosed_pmt_development_control"
+        ],
+        "root": {
+          "modality": null,
+          "node_type": "relation",
+          "participants": [
+            {
+              "node": {
+                "collection_kind": "conjunction",
+                "members": [
+                  {
+                    "node": {
+                      "node_type": "reference",
+                      "qualifiers": [],
+                      "referent_key": "perceived_severity",
+                      "referent_kind": "concept"
+                    },
+                    "order": null,
+                    "role": "member"
+                  },
+                  {
+                    "node": {
+                      "node_type": "reference",
+                      "qualifiers": [],
+                      "referent_key": "perceived_vulnerability",
+                      "referent_kind": "concept"
+                    },
+                    "order": null,
+                    "role": "member"
+                  }
+                ],
+                "minimum_satisfied": 2,
+                "node_type": "collection",
+                "ordered": false,
+                "qualifiers": [],
+                "semantic_force": "jointly_required"
+              },
+              "order": null,
+              "role": "constituent"
+            },
+            {
+              "node": {
+                "node_type": "reference",
+                "qualifiers": [],
+                "referent_key": "threat_appraisal",
+                "referent_kind": "concept"
+              },
+              "order": null,
+              "role": "constituted"
+            }
+          ],
+          "polarity": null,
+          "predicate": "constitutes",
+          "qualifiers": [],
+          "relation_family": "constitutive",
+          "temporal_form": "atemporal"
+        },
+        "scope_concept_keys": [
+          "perceived_severity",
+          "perceived_vulnerability",
+          "threat_appraisal"
+        ]
+      },
+      {
+        "authoritative_statement": "Maladaptive-response rewards inhibit threat appraisal.",
+        "epistemic_status": "asserted",
+        "key": "maladaptive_rewards_inhibit_threat_appraisal",
+        "provenance_refs": [
+          "disclosed_pmt_development_control"
+        ],
+        "root": {
+          "modality": null,
+          "node_type": "relation",
+          "participants": [
+            {
+              "node": {
+                "node_type": "reference",
+                "qualifiers": [],
+                "referent_key": "maladaptive_rewards",
+                "referent_kind": "concept"
+              },
+              "order": null,
+              "role": "influence"
+            },
+            {
+              "node": {
+                "node_type": "reference",
+                "qualifiers": [],
+                "referent_key": "threat_appraisal",
+                "referent_kind": "concept"
+              },
+              "order": null,
+              "role": "process"
+            }
+          ],
+          "polarity": null,
+          "predicate": "inhibits",
+          "qualifiers": [],
+          "relation_family": "functional",
+          "temporal_form": "atemporal"
+        },
+        "scope_concept_keys": [
+          "maladaptive_rewards",
+          "threat_appraisal"
+        ]
+      }
+    ],
+    "status": "draft",
+    "theory_id": "pmt_development_control",
+    "version": "1",
+    "vocabulary_namespace": "core"
+  },
+  "passed": false,
+  "protocol_sha256": "700b6c01367ab98b50e2acfea5e5a73f34bc8b5b256c6826ab631fa73dd55a65",
+  "receipt": {
+    "billing_mode": "subscription_included",
+    "cost": 0.0,
+    "cost_source": "subscription_included",
+    "execution_model": "codex/gpt-5.6-terra",
+    "finish_reason": "stop",
+    "logical_call_id": "llmcall_dc2e4bf00ddc4ed18a0b213f96fd7bd3",
+    "marginal_cost": 0.0,
+    "model": "codex/gpt-5.6-terra",
+    "requested_model": "codex/gpt-5.6-terra",
+    "resolved_model": "codex/gpt-5.6-terra",
+    "usage": {
+      "input_tokens": 17869,
+      "output_tokens": 804,
+      "total_tokens": 18673
+    }
+  },
+  "schema_version": 1,
+  "semantic_failures": [
+    "Semantic contract failed: missing relation maladaptive_rewards -inhibits-> threat_appraisal; missing n-ary constitutes relation over ['perceived_severity', 'perceived_vulnerability', 'threat_appraisal']"
+  ],
+  "status": "completed",
+  "trace_id": "qualitative_coding/theory-shallow-ir-v3-development/encoder"
+}

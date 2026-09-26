@@ -1,0 +1,1957 @@
+{
+  "decision": "consider_adoption",
+  "encoder_runs": [
+    {
+      "failures": [],
+      "label": "A",
+      "output": {
+        "authoritative_sources": [
+          "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+        ],
+        "concepts": [
+          {
+            "aliases": [],
+            "definition": "A noticed or potentially noticeable change that may initiate sensemaking.",
+            "id": "ecological_change",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Ecological change"
+          },
+          {
+            "aliases": [],
+            "definition": "Bracketing and labeling aspects of noticed change through action.",
+            "id": "enactment",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Enactment"
+          },
+          {
+            "aliases": [],
+            "definition": "Social acceptance of a plausible interpretation.",
+            "id": "selection",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Selection"
+          },
+          {
+            "aliases": [],
+            "definition": "Storage of sense made from experience for later use.",
+            "id": "retention",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Retention"
+          },
+          {
+            "aliases": [],
+            "definition": "The contingent process through which circumstances become comprehensible and actionable.",
+            "id": "sensemaking_process",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Sensemaking process"
+          },
+          {
+            "aliases": [],
+            "definition": "The retained store of prior sensemaking.",
+            "id": "organizational_memory",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Organizational memory"
+          },
+          {
+            "aliases": [],
+            "definition": "Action guided by an explicitly comprehended situation.",
+            "id": "action",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Action"
+          },
+          {
+            "aliases": [],
+            "definition": "Enactment in a subsequent sensemaking episode that can draw on retained learning.",
+            "id": "later_enactment",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Later enactment"
+          },
+          {
+            "aliases": [],
+            "definition": "Circumstances whose meaning is ambiguous.",
+            "id": "ambiguous_circumstances",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Ambiguous circumstances"
+          },
+          {
+            "aliases": [],
+            "definition": "A situation made explicitly comprehensible through sensemaking.",
+            "id": "explicitly_comprehended_situation",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Explicitly comprehended situation"
+          },
+          {
+            "aliases": [],
+            "definition": "An ecological change that is noticed.",
+            "id": "noticed_change",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Noticed change"
+          },
+          {
+            "aliases": [],
+            "definition": "An interpretation accepted as plausible in selection.",
+            "id": "plausible_interpretation",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Plausible interpretation"
+          },
+          {
+            "aliases": [],
+            "definition": "Learning stored by retention in organizational memory.",
+            "id": "learning",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Learning"
+          }
+        ],
+        "id": "weick_sensemaking_process:encoder_a",
+        "propositions": [
+          {
+            "authoritative_statement": "Sensemaking turns ambiguous circumstances into an explicitly comprehended situation that can guide action.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_sensemaking",
+                "label": "sensemaking process",
+                "referent_kind": "concept",
+                "referent_ref": "sensemaking_process"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_ambiguous_circumstances",
+                "label": "ambiguous circumstances",
+                "referent_kind": "concept",
+                "referent_ref": "ambiguous_circumstances"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_comprehended_situation",
+                "label": "explicitly comprehended situation",
+                "referent_kind": "concept",
+                "referent_ref": "explicitly_comprehended_situation"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_action",
+                "label": "action",
+                "referent_kind": "concept",
+                "referent_ref": "action"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_transforms_circumstances",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_sensemaking",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_ambiguous_circumstances",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "input"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_comprehended_situation",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "outcome"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "transforms"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "transformation"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_situation_guides_action",
+                "modality": {
+                  "namespace": "core",
+                  "term": "possible"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_comprehended_situation",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_action",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "target"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "influences"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "directional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_sensemaking_transforms_circumstances",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "rel_transforms_circumstances",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "One established process account describes ecological change, enactment, selection, and retention in that order. The account is ordered but not inevitable.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_ecological_change",
+                "label": "ecological change",
+                "referent_kind": "concept",
+                "referent_ref": "ecological_change"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_enactment",
+                "label": "enactment",
+                "referent_kind": "concept",
+                "referent_ref": "enactment"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_selection",
+                "label": "selection",
+                "referent_kind": "concept",
+                "referent_ref": "selection"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_retention",
+                "label": "retention",
+                "referent_kind": "concept",
+                "referent_ref": "retention"
+              },
+              {
+                "collection_kind": {
+                  "namespace": "core",
+                  "term": "sequence"
+                },
+                "component_type": "collection",
+                "id": "col_process_sequence",
+                "members": [
+                  {
+                    "component_ref": "ref_ecological_change",
+                    "order": 1,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_enactment",
+                    "order": 2,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_selection",
+                    "order": 3,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_retention",
+                    "order": 4,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  }
+                ],
+                "minimum_satisfied": null,
+                "ordered": true,
+                "semantic_force": {
+                  "namespace": "core",
+                  "term": "ordered_only"
+                }
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "not_inevitable"
+                },
+                "id": "q_sequence_not_inevitable",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "inevitability"
+                },
+                "source_ref": null,
+                "target_ref": "col_process_sequence"
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_process_sequence_not_inevitable",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "col_process_sequence",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Ecological change is necessary but insufficient: not every change is noticed or provokes sensemaking.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_ecological_change",
+                "label": "ecological change",
+                "referent_kind": "concept",
+                "referent_ref": "ecological_change"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_noticed_change",
+                "label": "noticed change",
+                "referent_kind": "concept",
+                "referent_ref": "noticed_change"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_sensemaking",
+                "label": "sensemaking process",
+                "referent_kind": "concept",
+                "referent_ref": "sensemaking_process"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_necessary_condition",
+                "modality": {
+                  "namespace": "core",
+                  "term": "necessary"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_ecological_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "input"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_sensemaking",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "outcome"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "is_necessary_condition_for"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "conditional"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "insufficient"
+                },
+                "id": "q_condition_insufficient",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "sufficiency"
+                },
+                "source_ref": null,
+                "target_ref": "rel_necessary_condition"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_change_noticed",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_ecological_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "input"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_noticed_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "outcome"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "is_noticed"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "process_operation"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "not_universal"
+                },
+                "id": "q_not_all_changes_noticed",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "coverage"
+                },
+                "source_ref": null,
+                "target_ref": "rel_change_noticed"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_change_provokes_sensemaking",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_ecological_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "input"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_sensemaking",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "outcome"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "provokes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "causal"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "not_universal"
+                },
+                "id": "q_not_all_changes_provoke_sensemaking",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "coverage"
+                },
+                "source_ref": null,
+                "target_ref": "rel_change_provokes_sensemaking"
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_ecological_change_condition_and_limits",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "rel_necessary_condition",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Enactment brackets and labels noticed change.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_enactment",
+                "label": "enactment",
+                "referent_kind": "concept",
+                "referent_ref": "enactment"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_noticed_change",
+                "label": "noticed change",
+                "referent_kind": "concept",
+                "referent_ref": "noticed_change"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_enactment_brackets_and_labels",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_enactment",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_noticed_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "object"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "brackets_and_labels"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "process_operation"
+                },
+                "temporal_form": null
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_enactment_operation",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "rel_enactment_brackets_and_labels",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Selection accepts a plausible interpretation.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_selection",
+                "label": "selection",
+                "referent_kind": "concept",
+                "referent_ref": "selection"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_plausible_interpretation",
+                "label": "plausible interpretation",
+                "referent_kind": "concept",
+                "referent_ref": "plausible_interpretation"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_selection_accepts_interpretation",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_selection",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_plausible_interpretation",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "object"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "accepts"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "process_operation"
+                },
+                "temporal_form": null
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_selection_accepts_interpretation",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "rel_selection_accepts_interpretation",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Retention stores learning in organizational memory.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_retention",
+                "label": "retention",
+                "referent_kind": "concept",
+                "referent_ref": "retention"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_learning",
+                "label": "learning",
+                "referent_kind": "concept",
+                "referent_ref": "learning"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_organizational_memory",
+                "label": "organizational memory",
+                "referent_kind": "concept",
+                "referent_ref": "organizational_memory"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_retention_stores_learning",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_retention",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_learning",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "stored_item"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_organizational_memory",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "repository"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "stores"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "process_operation"
+                },
+                "temporal_form": null
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_retention_stores_learning",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "rel_retention_stores_learning",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Retention can guide later enactment in a subsequent sensemaking episode. Retention has a feedback role rather than being merely terminal.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_retention",
+                "label": "retention",
+                "referent_kind": "concept",
+                "referent_ref": "retention"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_later_enactment",
+                "label": "later enactment",
+                "referent_kind": "concept",
+                "referent_ref": "later_enactment"
+              },
+              {
+                "component_type": "relation",
+                "id": "rel_retention_feedback",
+                "modality": {
+                  "namespace": "core",
+                  "term": "possible"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_retention",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "later_process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_later_enactment",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "earlier_process"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "feeds_back_to"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "feedback"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "feedback"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_retention_feedback_to_later_enactment",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "rel_retention_feedback",
+            "scope_refs": [
+              "later_enactment"
+            ]
+          }
+        ],
+        "status": "draft",
+        "theory_id": "weick_sensemaking_process",
+        "version": "1.0.0",
+        "vocabularies": [
+          {
+            "namespace": "core",
+            "terms": [
+              "atemporal",
+              "causal",
+              "contributes_to",
+              "contributor",
+              "cycle",
+              "descriptive",
+              "directional",
+              "feedback",
+              "feeds_back_to",
+              "functional",
+              "influences",
+              "later_process",
+              "necessary",
+              "ordered",
+              "ordered_only",
+              "process",
+              "sequence",
+              "source",
+              "target",
+              "temporal",
+              "possible",
+              "earlier_process"
+            ]
+          },
+          {
+            "namespace": "case",
+            "terms": [
+              "ambiguous_circumstances",
+              "brackets_and_labels",
+              "conditional",
+              "coverage",
+              "effect",
+              "explicitly_comprehended_situation",
+              "inevitability",
+              "input",
+              "is_necessary_condition_for",
+              "is_noticed",
+              "learning",
+              "not_inevitable",
+              "not_universal",
+              "noticed_change",
+              "object",
+              "outcome",
+              "plausible_interpretation",
+              "process",
+              "process_operation",
+              "provokes",
+              "repository",
+              "stored_item",
+              "stores",
+              "sufficiency",
+              "transformation",
+              "transforms",
+              "concept",
+              "asserted",
+              "insufficient",
+              "accepts"
+            ]
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-terra",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_b925584592ca4dcd9804dff91532830b",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-terra",
+        "requested_model": "codex/gpt-5.6-terra",
+        "resolved_model": "codex/gpt-5.6-terra",
+        "usage": {
+          "input_tokens": 19484,
+          "output_tokens": 6101,
+          "total_tokens": 25585
+        }
+      }
+    },
+    {
+      "failures": [],
+      "label": "B",
+      "output": {
+        "authoritative_sources": [
+          "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+        ],
+        "concepts": [
+          {
+            "aliases": [],
+            "definition": "A noticed or potentially noticeable change that may initiate sensemaking.",
+            "id": "ecological_change",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Ecological change"
+          },
+          {
+            "aliases": [],
+            "definition": "Bracketing and labeling aspects of noticed change through action.",
+            "id": "enactment",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Enactment"
+          },
+          {
+            "aliases": [],
+            "definition": "Social acceptance of a plausible interpretation.",
+            "id": "selection",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Selection"
+          },
+          {
+            "aliases": [],
+            "definition": "Storage of sense made from experience for later use.",
+            "id": "retention",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Retention"
+          },
+          {
+            "aliases": [],
+            "definition": "The contingent process through which circumstances become comprehensible and actionable.",
+            "id": "sensemaking_process",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Sensemaking process"
+          },
+          {
+            "aliases": [],
+            "definition": "The retained store of prior sensemaking.",
+            "id": "organizational_memory",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Organizational memory"
+          },
+          {
+            "aliases": [],
+            "definition": "Action guided by an explicitly comprehended situation.",
+            "id": "action",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Action"
+          },
+          {
+            "aliases": [],
+            "definition": "Enactment in a subsequent sensemaking episode that can draw on retained learning.",
+            "id": "later_enactment",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Later enactment"
+          },
+          {
+            "aliases": [],
+            "definition": "Circumstances whose ambiguity is transformed through sensemaking.",
+            "id": "ambiguous_circumstances",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Ambiguous circumstances"
+          },
+          {
+            "aliases": [],
+            "definition": "A situation made explicitly comprehensible through sensemaking.",
+            "id": "explicit_comprehended_situation",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Explicitly comprehended situation"
+          },
+          {
+            "aliases": [],
+            "definition": "Ecological change that has been noticed.",
+            "id": "noticed_change",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Noticed change"
+          },
+          {
+            "aliases": [],
+            "definition": "An interpretation that selection may accept.",
+            "id": "plausible_interpretation",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Plausible interpretation"
+          },
+          {
+            "aliases": [],
+            "definition": "Learning retained from sensemaking experience.",
+            "id": "learning",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Learning"
+          }
+        ],
+        "id": "weick_sensemaking_process_encoder_b",
+        "propositions": [
+          {
+            "authoritative_statement": "Sensemaking turns ambiguous circumstances into an explicitly comprehended situation.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_process",
+                "label": "Sensemaking process",
+                "referent_kind": "concept",
+                "referent_ref": "sensemaking_process"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_circumstances",
+                "label": "Ambiguous circumstances",
+                "referent_kind": "concept",
+                "referent_ref": "ambiguous_circumstances"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_situation",
+                "label": "Explicitly comprehended situation",
+                "referent_kind": "concept",
+                "referent_ref": "explicit_comprehended_situation"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_transform",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_circumstances",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "input"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_process",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_situation",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "outcome"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "transformational"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "transformational"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_sensemaking_transforms_circumstances",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "r_transform",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "An explicitly comprehended situation can guide action.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_situation",
+                "label": "Explicitly comprehended situation",
+                "referent_kind": "concept",
+                "referent_ref": "explicit_comprehended_situation"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_action",
+                "label": "Action",
+                "referent_kind": "concept",
+                "referent_ref": "action"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_situation_influences_action",
+                "modality": {
+                  "namespace": "core",
+                  "term": "possible"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_situation",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_action",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "target"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "influences"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "directional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_comprehended_situation_guides_action",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "r_situation_influences_action",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Ecological change is necessary but insufficient: not every change is noticed or provokes sensemaking.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_ecological_change",
+                "label": "Ecological change",
+                "referent_kind": "concept",
+                "referent_ref": "ecological_change"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_sensemaking",
+                "label": "Sensemaking process",
+                "referent_kind": "concept",
+                "referent_ref": "sensemaking_process"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_ecological_change_enables_sensemaking",
+                "modality": {
+                  "namespace": "core",
+                  "term": "necessary"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_ecological_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "enabler"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_sensemaking",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "enabled"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "enables"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "does_not_guarantee_sensemaking"
+                },
+                "id": "q_insufficient",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "insufficiency"
+                },
+                "source_ref": "ref_ecological_change",
+                "target_ref": "r_ecological_change_enables_sensemaking"
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "does_not_make_each_change_noticed"
+                },
+                "id": "q_not_every_change_noticed",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "insufficiency"
+                },
+                "source_ref": null,
+                "target_ref": "ref_ecological_change"
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_ecological_change_necessary_insufficient",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "r_ecological_change_enables_sensemaking",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "The established process account describes ecological change, enactment, selection, and retention in that order; it is ordered but not inevitable.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_ecological_change",
+                "label": "Ecological change",
+                "referent_kind": "concept",
+                "referent_ref": "ecological_change"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_enactment",
+                "label": "Enactment",
+                "referent_kind": "concept",
+                "referent_ref": "enactment"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_selection",
+                "label": "Selection",
+                "referent_kind": "concept",
+                "referent_ref": "selection"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_retention",
+                "label": "Retention",
+                "referent_kind": "concept",
+                "referent_ref": "retention"
+              },
+              {
+                "collection_kind": {
+                  "namespace": "core",
+                  "term": "sequence"
+                },
+                "component_type": "collection",
+                "id": "col_process_sequence",
+                "members": [
+                  {
+                    "component_ref": "ref_ecological_change",
+                    "order": 1,
+                    "role": {
+                      "namespace": "case",
+                      "term": "stage"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_enactment",
+                    "order": 2,
+                    "role": {
+                      "namespace": "case",
+                      "term": "stage"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_selection",
+                    "order": 3,
+                    "role": {
+                      "namespace": "case",
+                      "term": "stage"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_retention",
+                    "order": 4,
+                    "role": {
+                      "namespace": "case",
+                      "term": "stage"
+                    }
+                  }
+                ],
+                "minimum_satisfied": null,
+                "ordered": true,
+                "semantic_force": {
+                  "namespace": "core",
+                  "term": "ordered_only"
+                }
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "does_not_make_each_stage_inevitable"
+                },
+                "id": "q_noninevitable",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "non_inevitability"
+                },
+                "source_ref": null,
+                "target_ref": "col_process_sequence"
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_ordered_noninevitable_account",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "col_process_sequence",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Enactment brackets and labels noticed change.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_enactment",
+                "label": "Enactment",
+                "referent_kind": "concept",
+                "referent_ref": "enactment"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_noticed_change",
+                "label": "Noticed change",
+                "referent_kind": "concept",
+                "referent_ref": "noticed_change"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_enactment_brackets",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_enactment",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "action"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_noticed_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "object"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "brackets"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              },
+              {
+                "component_type": "relation",
+                "id": "r_enactment_labels",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_enactment",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "action"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_noticed_change",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "object"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "labels"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_enactment_brackets_and_labels",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "r_enactment_brackets",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Selection accepts a plausible interpretation.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_selection",
+                "label": "Selection",
+                "referent_kind": "concept",
+                "referent_ref": "selection"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_interpretation",
+                "label": "Plausible interpretation",
+                "referent_kind": "concept",
+                "referent_ref": "plausible_interpretation"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_selection_accepts",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_selection",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_interpretation",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "acceptance"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "accepts"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_selection_accepts_interpretation",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "r_selection_accepts",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Retention stores learning in organizational memory.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_retention",
+                "label": "Retention",
+                "referent_kind": "concept",
+                "referent_ref": "retention"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_learning",
+                "label": "Learning",
+                "referent_kind": "concept",
+                "referent_ref": "learning"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_memory",
+                "label": "Organizational memory",
+                "referent_kind": "concept",
+                "referent_ref": "organizational_memory"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_retention_stores_learning",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_retention",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "process"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_learning",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "input"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_memory",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "repository"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "stores"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_retention_stores_learning",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "r_retention_stores_learning",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Retention can guide later enactment in a subsequent sensemaking episode; retention therefore has a feedback role rather than being merely terminal.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_retention",
+                "label": "Retention",
+                "referent_kind": "concept",
+                "referent_ref": "retention"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_later_enactment",
+                "label": "Later enactment",
+                "referent_kind": "concept",
+                "referent_ref": "later_enactment"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_retention_feedback",
+                "modality": {
+                  "namespace": "core",
+                  "term": "possible"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_retention",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_later_enactment",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "target"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "influences"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "feedback"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "feedback"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "source_asserted"
+            },
+            "id": "p_retention_feedback_to_later_enactment",
+            "provenance_refs": [
+              "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"
+            ],
+            "root_component_ref": "r_retention_feedback",
+            "scope_refs": []
+          }
+        ],
+        "status": "draft",
+        "theory_id": "weick_sensemaking_process",
+        "version": "1.0.0",
+        "vocabularies": [
+          {
+            "namespace": "core",
+            "terms": [
+              "atemporal",
+              "contributes_to",
+              "directional",
+              "effect",
+              "enabled",
+              "enabler",
+              "feedback",
+              "functional",
+              "influences",
+              "necessary",
+              "ordered_only",
+              "possible",
+              "process",
+              "sequence",
+              "source",
+              "target",
+              "enables"
+            ]
+          },
+          {
+            "namespace": "case",
+            "terms": [
+              "acceptance",
+              "accepts",
+              "action",
+              "brackets",
+              "does_not_guarantee_sensemaking",
+              "does_not_make_each_change_noticed",
+              "explicit_comprehended_situation",
+              "input",
+              "insufficiency",
+              "labels",
+              "non_inevitability",
+              "object",
+              "outcome",
+              "plausible_interpretation",
+              "process",
+              "repository",
+              "stage",
+              "stores",
+              "transformational",
+              "concept",
+              "source_asserted",
+              "does_not_make_each_stage_inevitable"
+            ]
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-terra",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_5715ebbde9bb4c4ea67626e21741d141",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-terra",
+        "requested_model": "codex/gpt-5.6-terra",
+        "resolved_model": "codex/gpt-5.6-terra",
+        "usage": {
+          "input_tokens": 19492,
+          "output_tokens": 6068,
+          "total_tokens": 25560
+        }
+      }
+    }
+  ],
+  "executed_revision": "bb28abce62dc32d2a1255884509f9580c1f1402a",
+  "passed": true,
+  "protocol_sha256": "824e2648d04553758ed6e51c27aa50e9b382a295ac3bfe8146c80d38f964bf5b",
+  "reviewer_runs": [
+    {
+      "failures": [],
+      "label": "A",
+      "output": {
+        "answers": [
+          {
+            "packet_id": "packet-1",
+            "question_id": "q1",
+            "rationale": "The representation explicitly sequences ecological change, enactment, selection, and retention in that order.",
+            "selected_option": "ordered_process"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q2",
+            "rationale": "Ecological change is encoded as necessary but insufficient; it does not guarantee noticing or sensemaking.",
+            "selected_option": "necessary_but_not_sufficient"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q3",
+            "rationale": "Retention can possibly influence later enactment in a subsequent sensemaking episode.",
+            "selected_option": "feeds_later_enactment"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q4",
+            "rationale": "The process is explicitly ordered but non-inevitable, and ecological change alone does not guarantee completion.",
+            "selected_option": "contingent_not_inevitable"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q1",
+            "rationale": "The four activities are represented as an unordered descriptive inventory.",
+            "selected_option": "unordered_inventory"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q2",
+            "rationale": "Ecological change is encoded as sufficient to cause the sensemaking process.",
+            "selected_option": "sufficient_cause"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q3",
+            "rationale": "Retention is defined as terminal storage, with no encoded feedback role.",
+            "selected_option": "terminal_storage_only"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q4",
+            "rationale": "Because ecological change is represented as sufficient to cause sensemaking, the full process is treated as inevitable whenever it occurs.",
+            "selected_option": "inevitable_full_process"
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-luna",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_00504e16e7c84b2ebeced07eec5c2556",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-luna",
+        "requested_model": "codex/gpt-5.6-luna",
+        "resolved_model": "codex/gpt-5.6-luna",
+        "usage": {
+          "input_tokens": 23499,
+          "output_tokens": 441,
+          "total_tokens": 23940
+        }
+      }
+    },
+    {
+      "failures": [],
+      "label": "B",
+      "output": {
+        "answers": [
+          {
+            "packet_id": "packet-1",
+            "question_id": "q1",
+            "rationale": "The four activities are encoded as an unordered descriptive bundle.",
+            "selected_option": "unordered_inventory"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q2",
+            "rationale": "Ecological change is encoded as a sufficient cause of sensemaking.",
+            "selected_option": "sufficient_cause"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q3",
+            "rationale": "Retention is described as terminal storage with no feedback role.",
+            "selected_option": "terminal_storage_only"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q4",
+            "rationale": "Ecological change is encoded as sufficient to cause sensemaking, without a contingency qualifier.",
+            "selected_option": "inevitable_full_process"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q1",
+            "rationale": "The activities are encoded as an ordered sequence.",
+            "selected_option": "ordered_process"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q2",
+            "rationale": "Ecological change is explicitly necessary and insufficient.",
+            "selected_option": "necessary_but_not_sufficient"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q3",
+            "rationale": "Retention is encoded as possibly feeding back to later enactment.",
+            "selected_option": "feeds_later_enactment"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q4",
+            "rationale": "The sequence is explicitly qualified as not inevitable, and not all changes provoke sensemaking.",
+            "selected_option": "contingent_not_inevitable"
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-terra",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_dc89011706ae42d8b1da0360f7e0dbc4",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-terra",
+        "requested_model": "codex/gpt-5.6-terra",
+        "resolved_model": "codex/gpt-5.6-terra",
+        "usage": {
+          "input_tokens": 24930,
+          "output_tokens": 507,
+          "total_tokens": 25437
+        }
+      }
+    }
+  ],
+  "schema_version": 1,
+  "stopped_before_reviewers": false
+}

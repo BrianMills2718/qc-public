@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "fixture_id": "entman-deductive-example-evidence-v1",
+  "research_synthesis_revision": "f51fc5be8d2b6c520cb318dc4e843590aa5e7f09",
+  "source_windows_sha256": "82693bfd821ee99f6b15ec9e7747ab4e70d16d3cef1428d64a7d7e410a6ed37f",
+  "resource_id": "odni-2024-08-19-joint",
+  "title": "Joint ODNI, FBI, and CISA Statement on Iranian Election Influence Efforts",
+  "publisher": "Office of the Director of National Intelligence; Federal Bureau of Investigation; Cybersecurity and Infrastructure Security Agency",
+  "issued_at": "2024-08-19",
+  "canonical_url": "https://www.odni.gov/index.php/newsroom/press-releases/press-releases-2024/3981-joint-odni-fbi-and-cisa-statement-on-iranian-election-influence-efforts",
+  "source_view_version_id": "view-odni-2024-08-19-normalized-text-v1",
+  "source_view_sha256": "d949dd2d7ff30d31eaf5e06726b4dd4af7f9e173f21ca6fd24b6633ca804dbda",
+  "rights_basis": "Bounded official U.S. government statement text approved for this research packet.",
+  "windows": [
+    {
+      "window_id": "odni-2024-08-19-joint-p04",
+      "extracted_text_sha256": "4bc14df194eb33fe913ac71b809bd1422570514dd183f6ee7c8486eed290802a",
+      "text": "“As each of us has indicated in prior public statements, Iran seeks to stoke discord and undermine confidence in our democratic institutions. Iran has furthermore demonstrated a longstanding interest in exploiting societal tensions through various means, including through the use of cyber operations to attempt to gain access to sensitive information related to U.S. elections. In addition to these sustained efforts to complicate the ability of any U.S. administration to pursue a foreign policy at odds with Iran’s interests, the IC has previously reported that Iran perceives this year’s elections to be particularly consequential in terms of the impact they could have on its national security interests, increasing Tehran’s inclination to try to shape the outcome. We have observed increasingly aggressive Iranian activity during this election cycle, specifically involving influence operations targeting the American public and cyber operations targeting Presidential campaigns."
+    },
+    {
+      "window_id": "odni-2024-08-19-joint-p05",
+      "extracted_text_sha256": "a44133b57d75772eb52fc4ebab14962c590cd5d2545b8179f958d6e43dc501eb",
+      "text": "This includes the recently reported activities to compromise former President Trump’s campaign, which the IC attributes to Iran. The IC is confident that the Iranians have through social engineering and other efforts sought access to individuals with direct access to the Presidential campaigns of both political parties. Such activity, including thefts and disclosures, are intended to influence the U.S. election process. It is important to note that this approach is not new. Iran and Russia have employed these tactics not only in the United States during this and prior federal election cycles but also in other countries around the world."
+    },
+    {
+      "window_id": "odni-2024-08-19-joint-p06",
+      "extracted_text_sha256": "cf569fc0b5a0f41c95a69a260b4a794eb1dcdaa9ceca704cf43f99a2e264fda1",
+      "text": "Protecting the integrity of our elections from foreign influence or interference is our priority. As the lead for threat response, the FBI has been tracking this activity, has been in contact with the victims, and will continue to investigate and gather information in order to pursue and disrupt the threat actors responsible. We will not tolerate foreign efforts to influence or interfere with our elections, including the targeting of American political campaigns. As an interagency we are working closely with our public and private sector partners to share information, bolster security, and identify and disrupt any threats. Just as this activity demonstrates the Iranians’ increased intent to exploit our online platforms in support of their objectives, it also demonstrates the need to increase the resilience of those platforms. Using strong passwords and only official email accounts for official business, updating software, avoiding clicking on links or opening attachments from suspicious emails before confirming their authenticity with the sender, and turning on multi-factor authentication will drastically improve online security and safety."
+    },
+    {
+      "window_id": "odni-2024-08-19-joint-p07",
+      "extracted_text_sha256": "348b0ae8c878c88ad03efce06f0119f93010bed2b42913f1ea2cbf768a06abd3",
+      "text": "The FBI and CISA encourage campaigns and election infrastructure stakeholders to report information concerning suspicious or criminal activity to their local Election Crime Coordinators via FBI field office ( https://www.fbi.gov/fieldoffices ), by calling 1-800-CALL-FBI (1-800-225-5324), or online at https://www.ic3.gov . Cyber incidents impacting election infrastructure can also be reported to CISA by calling 1-844-Say-CISA (1-844-729-2472), emailing This email address is being protected from spambots. You need JavaScript enabled to view it. , or reporting online at https://www.cisa.gov/report . Election infrastructure stakeholders and the public can find additional resources about how to protect against cyber and physical threats at CISA’s #PROTECT2024 ( https://www.cisa.gov/topics/election-security/protect2024 ).”"
+    }
+  ]
+}

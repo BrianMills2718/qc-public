@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "package_type": "sanitization_run_request",
+  "producer_commit": "cd13214b76427ed099738229123641d5ce89499c",
+  "generation_command": "make sanitize-run REQUEST=tests/fixtures/sanitization_synthetic/request.json WORKSPACE=test_output/plan243_sanitization_synthetic/restricted_workspace OUTPUT=test_output/plan243_sanitization_synthetic/package",
+  "protocol": {
+    "schema_version": 1,
+    "package_type": "sanitization_protocol",
+    "protocol_id": "plan243-synthetic-protocol-v1",
+    "revision_id": "plan243-synthetic-revision-v1",
+    "purpose": "Exercise sanitizer contracts on hand-authored synthetic identifiers",
+    "release_class": "local_only",
+    "source_authority_confirmed": true,
+    "source_authority_label": "synthetic-fixture-author",
+    "network_detection_allowed": false,
+    "approved_by": "synthetic-human-reviewer",
+    "approved_at": "2026-07-22T10:00:00Z"
+  },
+  "sources": [
+    {
+      "doc_id": "synthetic-interview-1",
+      "path": "tests/fixtures/sanitization_synthetic/raw/interview.txt",
+      "expected_sha256": "e9fdd40de34c32913177776f875f326ab112ea1eea1ca701099633c4b3762c66"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "synthetic-person-1",
+      "doc_id": "synthetic-interview-1",
+      "start_char": 0,
+      "end_char": 12,
+      "span_sha256": "ce3f9e5a5691c6198462bdbdc7855578d5fcd1a7cd11e36df5aa91508a917dae",
+      "category": "person_name",
+      "detector": "hand_authored_synthetic_fixture",
+      "reason": "Direct synthetic identifier"
+    },
+    {
+      "candidate_id": "synthetic-phone-1",
+      "doc_id": "synthetic-interview-1",
+      "start_char": 20,
+      "end_char": 28,
+      "span_sha256": "25e77e5a54d1dfcd640d3c5de2f5311ceffe45f2cb67ca265a9d0697aa0de998",
+      "category": "phone_number",
+      "detector": "hand_authored_synthetic_fixture",
+      "reason": "Direct synthetic identifier"
+    }
+  ],
+  "decisions": [
+    {
+      "candidate_id": "synthetic-person-1",
+      "action": "pseudonymize",
+      "replacement": "[PERSON]",
+      "rationale": "Remove the direct synthetic person name",
+      "reviewer": "synthetic-human-reviewer",
+      "reviewer_kind": "human",
+      "decided_at": "2026-07-22T10:05:00Z"
+    },
+    {
+      "candidate_id": "synthetic-phone-1",
+      "action": "redact",
+      "replacement": "[PHONE]",
+      "rationale": "Remove the direct synthetic phone number",
+      "reviewer": "synthetic-human-reviewer",
+      "reviewer_kind": "human",
+      "decided_at": "2026-07-22T10:06:00Z"
+    }
+  ],
+  "residual_risk": {
+    "record_id": "plan243-synthetic-risk-v1",
+    "risks": [
+      "Project name remains as hand-authored synthetic contextual detail"
+    ],
+    "mitigations": [
+      "Package remains local-only and is software-smoke evidence only"
+    ],
+    "accepted_by": "synthetic-human-reviewer",
+    "accepted_at": "2026-07-22T10:10:00Z"
+  }
+}

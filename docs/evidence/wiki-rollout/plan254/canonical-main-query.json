@@ -1,0 +1,38 @@
+{
+  "query": "Historical Evidence Ledger",
+  "results": [
+    {
+      "file_back": {
+        "path": "raw/sources/2026/src-repository-1a7ca9b14932/source.md",
+        "sha256": "dc6e751990df6a90ab8e8100c7864cb42b9f61c55af87720eadda20700a91834"
+      },
+      "path": "raw/sources/2026/src-repository-1a7ca9b14932/source.md",
+      "score": 70,
+      "snippet": "--- id: \"src-repository-1a7ca9b14932\" title: \"Qualitative Coding Historical Evidence Ledger\" type: source source_type: \"evidence-ledger\" adapter: \"repository\" classification: \"internal\" authority: \"evidence-ledger\" captured_at: \"2026-09-01T09:10:07Z\" sha256: \"1a7ca9b149325b03d8f38642e",
+      "title": "Qualitative Coding Historical Evidence Ledger"
+    },
+    {
+      "file_back": {
+        "path": "wiki/README.md",
+        "sha256": "a3185321fb7ce7131cab809b15c99606c3316bdb51a9b937383c7032a1d3a2f8"
+      },
+      "path": "wiki/README.md",
+      "score": 16,
+      "snippet": "t is derived navigation, not a new source of product, architecture, roadmap, or evidence authority. The native documents linked below continue to own those facts. The route is compiled against immutable, hashed captures under [`../raw/sources/`](../raw/sources/). Use the source IDs above and the ge",
+      "title": "Qualitative Coding project wiki"
+    }
+  ],
+  "telemetry": {
+    "budget_bytes": 4096,
+    "candidates_considered": 6,
+    "estimated_tokens": 276,
+    "excluded_by_budget": 0,
+    "excluded_by_limit": 0,
+    "matched_candidates": 2,
+    "selected_context_bytes": 1103,
+    "selected_results": 2,
+    "token_estimator": "utf8-bytes-ceil-div-4",
+    "truncated": false
+  }
+}
+

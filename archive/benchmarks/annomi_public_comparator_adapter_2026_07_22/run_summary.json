@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.annomi_public_comparator_adapter_summary",
+  "source": {
+    "repository_commit": "42936645ec3857a9c84ab296a36a3c34b779ef49",
+    "full_csv_sha256": "3b60fec5e9d83cbb18ade0e412fb9afaef3b81724748a5d715f844bdd7432c9f",
+    "simple_csv_sha256": "b178db3b0b9858a0fa4ed670dabeccd63e975ba67e141d7ae16f2e8214f78e61"
+  },
+  "selection": {
+    "transcript_ids": ["7", "27", "55", "56", "66", "109", "130"],
+    "transcript_count": 7,
+    "utterance_count": 428,
+    "annotator_count": 10,
+    "speaker_counts": {
+      "client": 212,
+      "therapist": 216
+    },
+    "modal_tie_counts": {
+      "client_talk_type": 10,
+      "main_therapist_behaviour": 4
+    },
+    "exact_unanimity_on_applicable_units": {
+      "client_talk_type": {
+        "unanimous_units": 58,
+        "applicable_units": 212,
+        "rate": 0.273585
+      },
+      "main_therapist_behaviour": {
+        "unanimous_units": 112,
+        "applicable_units": 216,
+        "rate": 0.518519
+      }
+    }
+  },
+  "outputs": {
+    "split": "public_comparator",
+    "corpus_sha256": "45923c11cb8cd4b87f8f0b5330da70c737db764a1cdf1ef6fd2c4bc02316b4cf",
+    "code_count": 7,
+    "segment_count": 428,
+    "application_gold_count": 428,
+    "validator_passed": true,
+    "local_file_sha256": {
+      "codebook.json": "43f639933ca25cbb245a64d5495aca21e694ff47fccb7b754ad21dff088f1571",
+      "corpus.json": "9f9c032b52f0222fcd2729227f4836e58f1bf9c4732995bf9a39854123783a13",
+      "d3_gold.json": "c2c4ba578f177742f9b1077b4b6dae24c145e4322bde2ffc170680b88439b0d8",
+      "segments.json": "cc60589d72d48b68f82fc74bb8af64c1db3ad924b0b8bfd16e634c87a5bf1598",
+      "source_manifest.json": "80c9484d53a58e24e79f9977138d52f45afa75320c12b35a181322e4e9a86108"
+    }
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "dialogue_text_committed": false,
+    "gold_quotes_committed": false
+  },
+  "claims": {
+    "model_score": false,
+    "held_out": false,
+    "d7_evidence": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "sota": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "plan": 329,
+  "date": "2026-07-24",
+  "decision": "semantic_rejection_preserved",
+  "model": "openrouter/openai/gpt-5.6-luna",
+  "provider_call_count": 2,
+  "retry_count": 0,
+  "fallback_count": 0,
+  "execution_path": "native_schema",
+  "combined_cost_usd": 0.0195515,
+  "synthesis": {"prompt_tokens": 3181, "completion_tokens": 1025, "cost_usd": 0.0101255},
+  "verifier": {"prompt_tokens": 2679, "completion_tokens": 1013, "cost_usd": 0.009426},
+  "dynamic_verifier_prompt_tokens_o200k": 2248,
+  "combined_ceiling_usd": 0.05,
+  "rejected_clause_disposition": "partial",
+  "input_state_unchanged": true,
+  "runtime_commit": "5c84ac0d49a193988fe65b00b6a5c18e95345076"
+}

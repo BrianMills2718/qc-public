@@ -1,0 +1,81 @@
+{
+  "arms": {
+    "nearest_question": {
+      "completion_tokens": 2053,
+      "cost_usd": 0.021116,
+      "execution_model": "openrouter/openai/gpt-5.6-luna",
+      "latency_seconds": 16.485,
+      "logical_call_count": 1,
+      "prompt_sha256": "933e0fa8c9adf33fe280ed7d1be3b249bcb3378665e56e322e3e50bd85064016",
+      "prompt_tokens": 7039,
+      "reasoning_tokens": 1485,
+      "trace_id": "qualitative_coding/open-science-context-plan298-v2-nearest-question"
+    },
+    "no_context": {
+      "completion_tokens": 1622,
+      "cost_usd": 0.016815,
+      "execution_model": "openrouter/openai/gpt-5.6-luna",
+      "latency_seconds": 11.407,
+      "logical_call_count": 1,
+      "prompt_sha256": "db49cb6d6dd00c6c27823809c6ce9c09d56aeb159e0f35ae4a6fca1bee44b8bf",
+      "prompt_tokens": 5667,
+      "reasoning_tokens": 1034,
+      "trace_id": "qualitative_coding/open-science-context-plan298-v2-no-context"
+    }
+  },
+  "claim_boundary": {
+    "coding_validity": false,
+    "default_change": false,
+    "general_effect": false,
+    "human_outcomes_opened": false,
+    "representative_replay_authorized": false,
+    "sota": false
+  },
+  "codebook": {
+    "code_count": 15,
+    "sha256": "b750f4e30c1a2c1eb7faa71657a18402b067d60b38fe621e2a02944e47ecfec3"
+  },
+  "controls": {
+    "context_leakage_count": 0,
+    "corruption_probe_passed": true,
+    "negative_control_passed": true,
+    "positive_control_passed": true
+  },
+  "decision": "revise",
+  "decision_counts": {
+    "baseline_code_applications": 48,
+    "coded_status_agreement_count": 19,
+    "context_code_applications": 44,
+    "exact_code_set_agreement_count": 8,
+    "target_count": 20
+  },
+  "disposition_counts": {
+    "context_supported_improvement": 3,
+    "context_supported_loss": 3,
+    "neutral_or_ambiguous": 6
+  },
+  "failed_preflight_attempt": {
+    "cost_usd": 0.0,
+    "reason": "explicit reasoning_effort none unsupported by current endpoints",
+    "response_present": false,
+    "tokens": 0,
+    "trace_id": "qualitative_coding/open-science-context-plan298-v1-no-context"
+  },
+  "package_type": "qualitative_coding.open_science_context_selection_plan298",
+  "plan": 298,
+  "schema_version": 1,
+  "selector_defect_count": 4,
+  "selector_kind_defect_count": 1,
+  "signoff": {
+    "decision": "revise_by_pausing_expansion",
+    "verdict": "SIGNED-OFF"
+  },
+  "source": {
+    "atom_count": 40,
+    "content_sha256": "3da1e3fd1c6df1cbc4ab8584ab1bc8754b3f740b1037fe65ee04f7e5b7170f9d",
+    "interviewer_non_target_count": 20,
+    "participant_target_count": 20
+  },
+  "status": "complete",
+  "total_cost_usd": 0.037931
+}

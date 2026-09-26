@@ -1,0 +1,22 @@
+{
+  "candidate_state_sha256": "7f6f672729333e037cbd91e3cd47f1f4584e73c4e8f9cc713b69ac03ded3a8d0",
+  "claim_boundary": "label-agnostic anchored-region integration diagnostic only",
+  "frozen_model_output_sha256": "7b24d10b4ade7e913d4ac85ef4270db714713954670e7d92ffe79b7c1e74e88a",
+  "observability_row_ids": [
+    11555,
+    11556
+  ],
+  "packet": "plan333-packet4.7b",
+  "result_sha256": "245c7ffde6244df3e6608701cacf4bb0e3cf49d1239089472934b44cc4621422",
+  "review_date": "2026-07-25",
+  "reviewer_id": "independent-agent/eval_signoff",
+  "schema_version": 1,
+  "trace_id": "qualitative_coding/open-science-packet4-7-v1",
+  "verdict": "SIGNED-OFF",
+  "verification": [
+    "execution artifact manifest and digests",
+    "complete exact-region comparison and frozen thresholds",
+    "source and control invariants",
+    "observability rows, route, cost, retries, and errors"
+  ]
+}

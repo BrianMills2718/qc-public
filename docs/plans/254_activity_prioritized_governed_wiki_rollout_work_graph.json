@@ -1,0 +1,161 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "P254-R03",
+      "initiative_id": "PLAN-254",
+      "goal_id": "activity-prioritized-governed-wiki-rollout",
+      "design_revision": "sha256:58f6a0ea2f02afaf01e15a6434daf1809d8cf23e950da11138b937484986ee15",
+      "spec_revision": "P254-R03@2",
+      "title": "Adopt governed wiki in Qualitative Coding",
+      "class": "integration",
+      "objective": "Execute first adoption at qualitative_coding's exact canonical default tip, preserving repository-local authority while proving immutable source custody, derived wiki lineage, bounded query/file-back, actionable lint, comparable measurement, and source-safe exit through the authentic project entrypoint.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "ready_for_execution",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "One claimed linked worktree at the revalidated canonical default tip",
+          "Bounded README/roadmap/decision/evidence source custody",
+          "Existing or one newly declared integrated wiki entrypoint",
+          "Provider-free rebuild, query/file-back, positive lint, injected negative control, measurement, and exit verification"
+        ],
+        "excluded": [
+          "Wholesale canonical documentation rewrite",
+          "Shared runtime or skill-suite copy into the consumer",
+          "Company repositories, real Parallax, deployment, publication, package release, and paid provider fallback"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "adopted_design",
+          "id": "project-meta/docs/plans/254_activity_prioritized_governed_wiki_rollout.md",
+          "revision": "sha256:58f6a0ea2f02afaf01e15a6434daf1809d8cf23e950da11138b937484986ee15"
+        },
+        {
+          "kind": "selection_evidence",
+          "id": "P254-PRIORITY01:activity-ranking",
+          "revision": "accepted"
+        },
+        {
+          "kind": "repository_revision",
+          "id": "qualitative_coding:canonical-default",
+          "revision": "17a7083ef1d063db62278f4b790c08d772b8428e"
+        },
+        {
+          "kind": "shared_foundation",
+          "id": "wiki_methodology:governed-karpathy-wiki",
+          "revision": "59fac1d8b3ff8d885f4fbba2d34e18b1a1004c09"
+        }
+      ],
+      "outputs": [
+        "qualitative_coding canonical-default commit containing or revalidating the governed wiki route",
+        "qualitative_coding before/after measurement and query/lint/source-integrity/exit receipts",
+        "Closed qualitative_coding claim, linked worktree, and task branch"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "P254-PRIORITY01",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "Repository selection and start-tip custody must be frozen before a target lane can claim work."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "qualitative_coding",
+          "target": ".company-planning",
+          "access": "exclusive",
+          "coordination_key": "plan254-qualitative_coding-cursor"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "qualitative_coding",
+          "target": ".wiki",
+          "access": "exclusive",
+          "coordination_key": "plan254-qualitative_coding-wiki"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "qualitative_coding",
+          "target": "raw/sources",
+          "access": "exclusive",
+          "coordination_key": "plan254-qualitative_coding-wiki"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "qualitative_coding",
+          "target": "wiki",
+          "access": "exclusive",
+          "coordination_key": "plan254-qualitative_coding-wiki"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "qualitative_coding",
+          "target": "README.md",
+          "access": "exclusive",
+          "coordination_key": "plan254-qualitative_coding-wiki"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "qualitative_coding",
+          "target": "docs/evidence/wiki-rollout/plan254",
+          "access": "exclusive",
+          "coordination_key": "plan254-qualitative_coding-wiki"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "wiki_methodology",
+          "target": "foundation/llm-wiki",
+          "access": "read",
+          "coordination_key": "plan254-shared-foundation"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "P254-R03-AC01",
+          "criterion": "qualitative_coding's authentic root route reaches one derived orientation page, native authority, and exact evidence in at most four documented hops without creating a competing authority.",
+          "evidence_required": [
+            "Before/after entrypoint measurement",
+            "Clean canonical-tip journey receipt"
+          ],
+          "negative_control": "A file that merely exists but is not reachable from the authentic entrypoint does not pass."
+        },
+        {
+          "id": "P254-R03-AC02",
+          "criterion": "qualitative_coding retains source SHA-256 custody, bidirectional reverse-manifest lineage, and one bounded query receipt with file-back and complete byte/token/exclusion/truncation telemetry.",
+          "evidence_required": [
+            "Source-integrity receipt",
+            "Reverse-manifest lookup",
+            "Query result and query receipt"
+          ],
+          "negative_control": "Any source mutation, missing derived-to-source edge, or unmetered context expansion fails the unit."
+        },
+        {
+          "id": "P254-R03-AC03",
+          "criterion": "qualitative_coding passes strict lint in known-good state and the isolated broken-link control fails with affected path, owning surface, and repair action; source-safe exit leaves Markdown and evidence readable.",
+          "evidence_required": [
+            "Positive strict-lint receipt",
+            "Injected negative-control receipt",
+            "Exit/removal verification"
+          ],
+          "negative_control": "Warning-only or non-actionable detection cannot satisfy the lint criterion."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "status": "ready",
+      "record_version": 2
+    }
+  ]
+}

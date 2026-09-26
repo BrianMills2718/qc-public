@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "qualitative_coding",
+  "implementation_revision": "bd46ed9ad3a82b963f3a7103625d98631baf9df5",
+  "disposable_root": "/tmp/plan254-qc-exit-dsffcN",
+  "removed_path": "/tmp/plan254-qc-exit-dsffcN/.wiki",
+  "removal_method": "validated exact target followed by find <target> -depth -delete",
+  "wiki_removed": true,
+  "immutable_sources_preserved": true,
+  "canonical_documents_preserved": true,
+  "hashes_match_before_after": true,
+  "preserved_hashes": {
+    "docs/HISTORICAL_EVIDENCE_LEDGER.md": "1a7ca9b149325b03d8f38642ed5b7d2645bc9d76411a325cdb2490ff3bb4f14d",
+    "raw/sources/2026/src-repository-1a7ca9b14932/original/HISTORICAL_EVIDENCE_LEDGER.md": "1a7ca9b149325b03d8f38642ed5b7d2645bc9d76411a325cdb2490ff3bb4f14d",
+    "docs/DOCUMENTATION_MAP.md": "22cf01ccf497d8042419dd7e8f3c531d38c70503be048d802a8a60bf20566a0a",
+    "docs/CURRENT_STATE_AND_ROADMAP.md": "34fd0dfbad9442b569bb8437606eee57c25bedf1216d8002dc951bbc7330a952",
+    "README.md": "6553a6ccc5626993783e319c7f03bbceeed67cb39da764b589b9e94b923cf925",
+    "docs/VISION_AND_ARCHITECTURE.md": "85d379f657baab5457c72bf133039ba7b15145df68877e67d20d4c6f203f0000",
+    "wiki/README.md": "a3185321fb7ce7131cab809b15c99606c3316bdb51a9b937383c7032a1d3a2f8"
+  }
+}

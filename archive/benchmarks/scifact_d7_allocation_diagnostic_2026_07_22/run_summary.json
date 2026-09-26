@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.scifact_d7_allocation_diagnostic_summary",
+  "input": {
+    "retrieval_mode": "lexical_bm25",
+    "target_claim_count": 64,
+    "candidates_per_claim": 50,
+    "candidate_count": 3200,
+    "max_budget": 0.0,
+    "prediction_file_sha256": "d5459f17a27d873f80a8b3b6b11001ab870f4e96d78669a02a8eabe8ce1618a0"
+  },
+  "cap_results": [
+    {
+      "document_cap": 1,
+      "claims_filled_to_five": 64,
+      "distinct_document_count_histogram": {"5": 64},
+      "original_top_five_retained_histogram": {"1": 2, "2": 5, "3": 8, "4": 12, "5": 37},
+      "deepest_input_rank_histogram": {"5": 37, "6": 9, "7": 5, "8": 4, "9": 2, "10": 4, "12": 1, "14": 1, "18": 1}
+    },
+    {
+      "document_cap": 2,
+      "claims_filled_to_five": 64,
+      "distinct_document_count_histogram": {"3": 7, "4": 20, "5": 37},
+      "original_top_five_retained_histogram": {"2": 2, "3": 2, "4": 10, "5": 50},
+      "deepest_input_rank_histogram": {"5": 50, "6": 6, "7": 3, "8": 4, "9": 1}
+    },
+    {
+      "document_cap": 3,
+      "claims_filled_to_five": 64,
+      "distinct_document_count_histogram": {"2": 3, "3": 12, "4": 12, "5": 37},
+      "original_top_five_retained_histogram": {"3": 2, "4": 2, "5": 60},
+      "deepest_input_rank_histogram": {"5": 60, "7": 3, "8": 1}
+    },
+    {
+      "document_cap": 4,
+      "claims_filled_to_five": 64,
+      "distinct_document_count_histogram": {"2": 7, "3": 8, "4": 12, "5": 37},
+      "original_top_five_retained_histogram": {"4": 2, "5": 62},
+      "deepest_input_rank_histogram": {"5": 62, "6": 2}
+    },
+    {
+      "document_cap": 5,
+      "claims_filled_to_five": 64,
+      "distinct_document_count_histogram": {"1": 2, "2": 5, "3": 8, "4": 12, "5": 37},
+      "original_top_five_retained_histogram": {"5": 64},
+      "deepest_input_rank_histogram": {"5": 64}
+    }
+  ],
+  "interpretation": "Caps 2 and 3 are a structural Pareto tradeoff; this gold-free diagnostic does not select or score either.",
+  "verification": {
+    "prediction_validation": "pass",
+    "all_report_checks": true,
+    "clean_rerun_byte_identical": true,
+    "aggregate_report_sha256": "230e166962d18b8caea5318c4d7564a18aa46b2554b409a696a2a9d49fdc4c28"
+  },
+  "cost": {
+    "network_calls": 0,
+    "embedding_calls": 0,
+    "llm_calls": 0,
+    "paid_api_cost_usd": 0.0
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "prediction_package_committed": false,
+    "source_or_claim_text_committed": false,
+    "unit_ids_or_rows_committed": false
+  },
+  "claims": {
+    "correctness_scored": false,
+    "held_out": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

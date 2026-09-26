@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "plan": 305,
+  "date": "2026-07-23",
+  "decision": "invalid",
+  "independent_signoff": "SIGNED-OFF",
+  "successful_call_count": 1,
+  "retry_count": 0,
+  "model": "openrouter/openai/gpt-5-mini",
+  "cost_usd": 0.05965075,
+  "prompt_tokens": 175427,
+  "completion_tokens": 7897,
+  "reasoning_tokens": 5056,
+  "total_tokens": 183324,
+  "key_finding_count": 6,
+  "cross_cutting_pattern_count": 3,
+  "support_row_count": 9,
+  "application_reference_count": 28,
+  "support_match_kinds": {
+    "exact": 6,
+    "declared_subset": 2,
+    "partial_overlap": 1
+  },
+  "unknown_reference_count": 0,
+  "direct_quotation_field_count": 0,
+  "output_promoted": false,
+  "article_reference_opened": false,
+  "human_analysis_opened": false,
+  "failure_boundary": "synthesis_support_code_application_consistency"
+}

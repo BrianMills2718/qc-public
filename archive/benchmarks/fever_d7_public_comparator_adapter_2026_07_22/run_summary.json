@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.fever_d7_public_comparator_adapter_summary",
+  "source": {
+    "wiki_zip_sha256": "4b06d95da6adf7fe02d2796176c670dacccb21348da89cba4c50676ab99665f2",
+    "claims_dev_jsonl_sha256": "e89865bfe1b4dd054e03dd57d7241a6fde24862905f31117cf0cd719f7c78df7",
+    "embedded_license_sha256": "eaddbd6e2854b45e6925bac9171fb6a2438492dc0efd4fda80144e836ae1ad05"
+  },
+  "selection": {
+    "shard_rule": "int(sha256(page_id), 16) % 64 == 0",
+    "shard_fixed_before_label_inspection": true,
+    "exact_page_id_membership": true,
+    "source_page_count": 5416537,
+    "empty_page_id_count": 1,
+    "unique_page_count": 5416536,
+    "selected_page_count": 84355,
+    "selected_empty_page_count": 337,
+    "document_count": 84018,
+    "segment_count": 388915,
+    "document_character_count": 44395783,
+    "auxiliary_continuation_line_count": 5,
+    "development_claim_count": 19998,
+    "development_refutes_count": 6666,
+    "eligible_claim_count": 116,
+    "complete_evidence_set_count": 202,
+    "contrary_evidence_count": 163,
+    "unique_source_sentence_count": 60
+  },
+  "outputs": {
+    "split": "public_comparator",
+    "validator_passed": true,
+    "project_store_reload_passed": true,
+    "all_segment_spans_round_trip": true,
+    "all_gold_spans_round_trip": true,
+    "gold_answers_present_in_state": false,
+    "project_state_sha256": "deaf958712c075243c603b55869f74fa05cfa6b53d925587d8bd01d0a32cdbdb",
+    "corpus_sha256": "6ec79261519f7a6d916dbc8b7daadcd93f78f2a40e946e25f38b36d6695e4fd1",
+    "local_file_sha256": {
+      "d7_gold.json": "2ce4a4e0d7cb138e1525a96593fdf36133e641680b35dbb51bbcc9a26de01fbe",
+      "projects/fever-d7-transfer-public-comparator-v1.json": "fa3d61b5af13fd6bb2d33d66eab720821b326502a8d4ac788f56a1e745bf498d",
+      "source_manifest.json": "785e9a9a7f04a792308b7554f562c80937e706ef5954e6ff079d0c3da1047e8d"
+    },
+    "clean_rebuild_byte_identical": true
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_text_committed": false,
+    "claim_text_committed": false,
+    "per_anchor_gold_committed": false,
+    "generated_project_state_committed": false
+  },
+  "claims": {
+    "retrieval_score": false,
+    "held_out": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

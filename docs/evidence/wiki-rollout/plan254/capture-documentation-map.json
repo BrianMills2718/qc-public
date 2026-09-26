@@ -1,0 +1,17 @@
+{
+  "event": ".wiki/events/20260901T091006993615Z-e2fcde5b.json",
+  "events": [
+    ".wiki/events/20260901T091006993615Z-e2fcde5b.json"
+  ],
+  "sources": [
+    {
+      "path": "raw/sources/2026/src-repository-22cf01ccf497",
+      "sha256": "22cf01ccf497d8042419dd7e8f3c531d38c70503be048d802a8a60bf20566a0a",
+      "source_id": "src-repository-22cf01ccf497",
+      "status": "created"
+    }
+  ],
+  "vault": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki",
+  "workspace": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki"
+}
+

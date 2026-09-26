@@ -1,0 +1,19 @@
+{
+  "adapter": "repository",
+  "authority": "native-canonical",
+  "capture_variant_of": null,
+  "captured_at": "2026-09-01T09:10:06Z",
+  "classification": "internal",
+  "external_key": null,
+  "id": "src-repository-1e9d07839100",
+  "mime": "text/markdown",
+  "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/README.md",
+  "original_path": "raw/sources/2026/src-repository-1e9d07839100/original/README.md",
+  "pointer_only": false,
+  "published_at": null,
+  "schema_version": 1,
+  "sha256": "1e9d078391008c57f06c59f14d5a4ed5ef46d48a5a606569d62219c6b6759d0c",
+  "source_type": "native-documentation",
+  "supersedes": [],
+  "title": "Super Qualitative Analysis README"
+}

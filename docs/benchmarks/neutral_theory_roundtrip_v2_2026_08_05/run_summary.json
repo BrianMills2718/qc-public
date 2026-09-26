@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "invalid_before_scoring",
+  "protocol_sha256": "592cc091c342c0d696dbdc10177419f440deda81ad582b244afbecc6d142e131",
+  "passed": false,
+  "decision": "invalid_evaluation_do_not_continue",
+  "attempt_artifacts": [
+    "invalid_attempt_1.json",
+    "invalid_attempt_2.json"
+  ],
+  "encoder_runs": [],
+  "reviewer_runs": [],
+  "conclusion": "The run provides no evidence for or against semantic sufficiency of the neutral core. Direct recursive TheoryVersion generation is an unverified failure hypothesis, not an evaluation-supported diagnosis.",
+  "recommended_next_test": "One plausible option is a shallow typed extraction IR and deterministic compiler/adapter into TheoryVersion, but v3 must preregister fresh heldouts and complete trace custody before comparing that interface.",
+  "independent_signoff": "REJECTED"
+}

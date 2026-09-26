@@ -1,0 +1,67 @@
+version: 1
+project: qualitative_coding
+publish:
+  - path: PROJECT.md
+    type: ProjectDossier
+    title: Qualitative Coding Project Dossier
+    tags: [portfolio, analysis, qualitative-coding, dossier]
+  - path: README.md
+    type: ProjectOverview
+    title: Qualitative Coding Overview
+    tags: [portfolio, analysis, qualitative-coding]
+  - path: docs/METHODOLOGY.md
+    type: Methodology
+    title: Qualitative Coding Methodology
+    tags: [portfolio, qualitative-coding, methodology]
+  - path: docs/LONG_TERM_EXECUTION_PLAN.md
+    type: Roadmap
+    title: Qualitative Coding Long-Term Execution Plan
+    tags: [qualitative-coding, roadmap, design-plan]
+  - path: docs/CAPABILITY_DEPENDENCY_GRAPH.md
+    type: Roadmap
+    title: Qualitative Coding Capability Dependency Graph
+    tags: [qualitative-coding, roadmap, dependencies, mixed-methods]
+  - path: docs/capability_dependency_graph.yaml
+    type: Data
+    title: Qualitative Coding Capability Dependency Graph YAML
+    tags: [qualitative-coding, roadmap, dependencies, machine-readable]
+  - path: docs/ARTIFACTS.md
+    type: ArtifactRegister
+    title: Qualitative Coding Artifact Register
+    tags: [portfolio, qualitative-coding, artifacts]
+  - path: docs/VALIDATION.md
+    type: Validation
+    title: Qualitative Coding Validation Register
+    tags: [portfolio, qualitative-coding, validation, evaluation]
+  - path: docs/CONCERNS.md
+    type: ConcernRegister
+    title: Qualitative Coding Concern Register
+    tags: [portfolio, qualitative-coding, concerns]
+  - path: docs/adr/0001_qualitative_coding_methodology_spine.md
+    type: ADR
+    title: ADR 0001 - Qualitative Coding Methodology Spine
+    tags: [portfolio, qualitative-coding, adr, methodology]
+  - path: docs/PORTFOLIO_REVIEWER_GUIDE.md
+    type: PortfolioGuide
+    title: Qualitative Coding Portfolio Reviewer Guide
+    tags: [portfolio, qualitative-coding, computational-social-science]
+  - path: docs/HISTORICAL_EVIDENCE_LEDGER.md
+    type: HistoricalEvidenceLedger
+    title: Qualitative Coding Historical Evidence Ledger
+    tags: [portfolio, qualitative-coding, evidence, history]
+  - path: docs/PROJECT_THEORY_AND_GOALS.md
+    type: Reference
+    title: Project Theory & Goals (Agent Orientation)
+    tags: [analysis, qualitative-coding, methodology]
+  - path: docs/EVALUATION_HARNESS.md
+    type: Reference
+    title: Evaluation Harness Design
+    tags: [analysis, qualitative-coding, evaluation]
+  - path: docs/plans/ACTIVE_SPRINT.md
+    type: Roadmap
+    title: Qualitative Coding Active Sprint
+    tags: [qualitative-coding, roadmap, evaluation]
+exclude:
+  - data/**
+  - .pytest_cache/**
+  - archive/**

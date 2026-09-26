@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "record_type": "plan_execution_cursor",
+  "cursor_id": "plan254-qualitative-coding-p254-r03-v1",
+  "cursor_revision": 3,
+  "goal_ref": "project-meta#254:P254-R03",
+  "plan_revision": "1a460d3c58b65742880509eb2b8853e80343b584",
+  "target": {
+    "repository": "qualitative_coding",
+    "branch": "plan254-governed-wiki",
+    "worktree": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki"
+  },
+  "lease": {
+    "status": "active",
+    "owner_session_id": "codex:01a05b16-b282-7861-b868-5bf405555690",
+    "lease_revision": 3,
+    "heartbeat_at": "2026-09-01T09:16:33Z"
+  },
+  "lifecycle_state": "active",
+  "active_slice": {
+    "slice_id": "P254-R03",
+    "description": "Measure, apply, and authentically verify the governed wiki in Qualitative Coding",
+    "status": "verifying",
+    "target_revision": "bd46ed9ad3a82b963f3a7103625d98631baf9df5",
+    "next_action": "Run final repository checks, push the coherent evidence checkpoint, and reverify canonical main.",
+    "requires_spend": false,
+    "requires_external_action": false
+  },
+  "observations": [
+    {
+      "observation_id": "obs-qc-first-strict-lint",
+      "kind": "verification_failure",
+      "boundary": "governed-wiki-strict-lint",
+      "outcome": "fail",
+      "evidence_ref": "docs/evidence/wiki-rollout/plan254/first-strict-lint.json"
+    },
+    {
+      "observation_id": "obs-qc-governed-wiki-vertical",
+      "kind": "authentic_result",
+      "boundary": "qualitative-coding-root-wiki-source-journey",
+      "outcome": "pass",
+      "evidence_ref": "docs/evidence/wiki-rollout/plan254/repository-verification.json"
+    }
+  ],
+  "failure_state": {
+    "boundary": null,
+    "same_boundary_failures": 0,
+    "last_failure_ref": null
+  },
+  "ready_alternatives": [],
+  "authority": {
+    "implementation_authorized": true,
+    "external_action_authorized": false,
+    "human_decision_required": false,
+    "human_decision": null,
+    "spend_cap_usd": 0,
+    "spend_used_usd": 0
+  },
+  "circuit_breakers": {
+    "max_same_boundary_failures": 3,
+    "runtime_integrity_valid": true,
+    "context_integrity_valid": true
+  },
+  "completion": {
+    "requested": false,
+    "verifier_outcome": null,
+    "receipt_ref": null,
+    "evidence_revision": null,
+    "remaining_ready_work": 1
+  }
+}

@@ -1,0 +1,1245 @@
+{
+  "appraisal": {
+    "proposition_appraisals": [
+      {
+        "added_scope_conditions": [],
+        "candidate_set_sha256": "3a5563385af7548c649aa01ac9899ef92171457da1f046f4708adba1d5aab285",
+        "challenging_evidence": [
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-a7295b7edc742dc92d85a9cd0d186fa0"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-b8ab899e1b87a74a352723b7b553d281"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-b2be23919783d017cb99dc3792417929"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-a75f75724fb626b6312ecb415ad54cdf"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-761acc660f4e3e699f3f7829128645ec"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-14391889b725d27c3fbd8511302ac62e"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-2b3124f1cf311680c181130ce3179e8a"
+          }
+        ],
+        "change_summary": "No change.",
+        "fit_rationale": "Multiple units explicitly distinguish openness from publication access and describe traceability through data, code, methods, documentation, analytic decisions, and preregistration. Terminological variation across open science, open research, and open scholarship qualifies the framing but does not contradict the proposition.",
+        "fit_status": "well_supported",
+        "proposition_index": 1,
+        "retained_logic": "Process-level traceability is associated with a broader conception of what must be made accessible than publication access alone.",
+        "review_complete": true,
+        "revised_statements": [
+          "When linguists define openness as traceability of the whole research process, rather than merely free access to publications, they are more likely to treat data, code, documentation, and analytic decisions as part of the relevant practice."
+        ],
+        "revision_action": "retain",
+        "revision_rationale": "The proposition fits the direct evidence, with terminology functioning as a qualifying variation rather than a contradiction.",
+        "stated_condition": "Linguists define openness as transparency or traceability of the whole research process rather than only free access to publications.",
+        "stated_consequence": "Openness is understood as enabling reproduction, replication, reuse, or critical evaluation of the research process.",
+        "stated_process_or_response": "They treat data, code, procedures, methodology, documentation, analytic decisions, and sometimes preregistration as part of the relevant openness practice.",
+        "supporting_source_unit_ids": [
+          "segment-0e07fd2fa3375632177c770161219f19",
+          "segment-7d81a8ad54d5a464accbe45e27036172",
+          "segment-1fad1f9a96ec1b6a7d8e3be33d2f21d7",
+          "segment-8c1fd9b6891ae70deb03e5dfcdf1af89",
+          "segment-b749f010af91e3873a781638674814e0",
+          "segment-c9907d22b184befcea9763643aaa8511",
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-86595e16bbe8824622c5f3ba387de358",
+          "segment-08e7401fe9b744072ba83cec99ee7009",
+          "segment-3361ec0cfdc9b42ae9afa4b15bc772e5"
+        ],
+        "variation_summary": "Some participants foreground raw data, scripts, or preregistration, while others emphasize documentation and analytic decisions. Terminological boundaries vary between open science, open research, open scholarship, and open education, including disciplinary ambiguity about whether linguistics is a science or humanities field.",
+        "workability_status": "complete_explanatory_proposition"
+      },
+      {
+        "added_scope_conditions": [],
+        "candidate_set_sha256": "d86331172ed41b042b8a160c0799dca874020606de1ff0a73f5e6aaaa334d749",
+        "challenging_evidence": [
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-d552ad8ce3342053f1a9574c6b7ab3d9"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-16591a558ff9b865dcbb4d0e9ff92977"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-db09bceef83405e3f874a245ea2ca553"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-4d64b3122795909325ad7ad17847cf8d"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-116ffeb346b9995b907506599a886e8b"
+          }
+        ],
+        "change_summary": "No change.",
+        "fit_rationale": "Participants describe peers, research groups, courses, conferences, workshops, online courses, videos, and visible repositories as routes into concrete practices. The evidence shows enablement rather than universal conversion: exposure may be selective, informal, misunderstood, or insufficient for competent implementation.",
+        "fit_status": "well_supported",
+        "proposition_index": 2,
+        "retained_logic": "Situated exposure provides models, motivation, and practical knowledge that can support movement from awareness to implementation.",
+        "review_complete": true,
+        "revised_statements": [
+          "Situated exposure through peers, research groups, courses, conferences, and online exemplars enables movement from awareness toward concrete open practices."
+        ],
+        "revision_action": "retain",
+        "revision_rationale": "The proposition is supported across several pathways; the qualifying evidence limits it to an enabling pathway rather than a sufficient or universal cause.",
+        "stated_condition": "Researchers encounter openness through peers, research groups, courses, conferences, workshops, and online exemplars.",
+        "stated_consequence": "Awareness can develop into concrete open practices and wider competence with those practices.",
+        "stated_process_or_response": "They observe, discuss, learn from, imitate, or receive encouragement to try practices such as sharing data, code, documentation, or teaching materials.",
+        "supporting_source_unit_ids": [
+          "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+          "segment-8ff3b264302e8fb057984087cd9c1591",
+          "segment-ad200321cf5e5a1878f94fce9e10e725",
+          "segment-ce2da839360030166dab08eab79641b2",
+          "segment-92d57d6e83551a0999500958f4a05921",
+          "segment-700237570deb052cd935273cd9566704",
+          "segment-c131fcf6c267e6de6b163ae611f149f7"
+        ],
+        "variation_summary": "Exposure ranges from informal peer modeling and reviewer prompts to formal courses and online materials. Some participants report direct uptake, while others observe open practices without independently using them, lack instruction, or misunderstand openness as requiring immediate disclosure of everything.",
+        "workability_status": "complete_explanatory_proposition"
+      },
+      {
+        "added_scope_conditions": [],
+        "candidate_set_sha256": "afaacf6cbf255eed09c3f5e122c9e497754693d26fc0c6266aab51340dfd5842",
+        "challenging_evidence": [
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-01ec0b4ffada95d2bcb0480da29a012b"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-749764f671e60dd66dd1d196599c921b"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-ab55f118d3d1bb26e25551962d0ddca8"
+          }
+        ],
+        "change_summary": "No change.",
+        "fit_rationale": "The pool repeatedly links optionality with uptake among already interested researchers and links nonadoption with time, funding, legal uncertainty, career metrics, fear of criticism, and risk of idea theft. Some participants see practices as technically accessible or intrinsically motivating, but these do not negate the reported unevenness under optional conditions.",
+        "fit_status": "well_supported",
+        "proposition_index": 3,
+        "retained_logic": "Optionality leaves adoption dependent on individual capacity and motivation, while individualized risks selectively discourage less-secure or less-engaged researchers.",
+        "review_complete": true,
+        "revised_statements": [
+          "Where openness is optional and career, time, funding, legal, or reputational risks remain individualized, uptake is likely to remain uneven and concentrated among already engaged researchers."
+        ],
+        "revision_action": "retain",
+        "revision_rationale": "The evidence directly supports the proposed relationship and supplies meaningful variation without a genuine negative case.",
+        "stated_condition": "Openness remains optional while career, time, funding, legal, reputational, and related risks are borne primarily by individual researchers.",
+        "stated_consequence": "Uptake remains uneven and is concentrated among researchers already interested, supported, or otherwise engaged.",
+        "stated_process_or_response": "Researchers weigh open practices against publication metrics, workload, costs, uncertainty, and exposure to criticism or appropriation, producing selective uptake.",
+        "supporting_source_unit_ids": [
+          "segment-16591a558ff9b865dcbb4d0e9ff92977",
+          "segment-36782832cbbd46e4d1beb4ed81c938d2",
+          "segment-db09bceef83405e3f874a245ea2ca553",
+          "segment-4d64b3122795909325ad7ad17847cf8d",
+          "segment-116ffeb346b9995b907506599a886e8b",
+          "segment-c131fcf6c267e6de6b163ae611f149f7",
+          "segment-eb09da0e914c28315ff98afa32f7daee",
+          "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "segment-ed38e9d1c738fa6697de30c47b163d6a",
+          "segment-f66f81089ec2b8d99baadc838ff0ece6",
+          "segment-150653e0a9c47066d9fffb82a5f38841",
+          "segment-c180e47148ae206ddd1a7602dda93371",
+          "segment-4dabcf9ffb4bb214759fac2485e1eac6",
+          "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "segment-49a53ecbd9191eed11e3dd3d2eb7d5ca",
+          "segment-d9b8f1e284ed34d30d4abc929f373a4c",
+          "segment-f513c36b283b4e2d67ac44e858bd4c75"
+        ],
+        "variation_summary": "Risks differ by career position, subdiscipline, quantitative or qualitative orientation, funding access, legal knowledge, and perceived criticism. Tenured researchers may have more latitude, while early-career researchers face stronger publication and reputational pressures. Some participants report that encouragement, accessibility, or intrinsic commitment can offset these barriers.",
+        "workability_status": "complete_explanatory_proposition"
+      },
+      {
+        "added_scope_conditions": [
+          "The need for funding or other resources depends on the infrastructure and publication context.",
+          "Protected, private, copyrighted, or method-sensitive materials may require restricted access or transformed outputs rather than unrestricted disclosure."
+        ],
+        "candidate_set_sha256": "c9c3d7fb3ae54d2fc220aa9434519ea5639689be343474781b40fc7de60f5c83",
+        "challenging_evidence": [
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-f66f81089ec2b8d99baadc838ff0ece6"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-749764f671e60dd66dd1d196599c921b"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-b3e9a05cfb172e01406f68f2cc2f2fc7"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+          }
+        ],
+        "change_summary": "Replaced the necessary-condition formulation with a probabilistic formulation and clarified that resources or funding are context-dependent.",
+        "fit_rationale": "The evidence supports institutional requirements, literacy, funding, legal certainty, and legitimate exceptions as mechanisms that can broaden participation. However, funding and extensive support are not presented as uniformly necessary in every case, and mandatory publication requirements appear more influential than mandatory courses alone. The absolute 'only if' formulation is therefore too strong.",
+        "fit_status": "qualified",
+        "proposition_index": 4,
+        "retained_logic": "Institutional accountability can broaden uptake when researchers have the competence, resources, legal clarity, and exceptions needed to implement requirements safely.",
+        "review_complete": true,
+        "revised_statements": [
+          "Institutional requirements are more likely to extend openness beyond the choir when accompanied by practical literacy, adequate resources or funding where needed, clear legal guidance, and legitimate exceptions for protected or method-sensitive data."
+        ],
+        "revision_action": "narrow",
+        "revision_rationale": "The core mechanism is supported, but the evidence does not warrant the absolute claim that all listed supports must accompany every institutional requirement.",
+        "stated_condition": "Institutional requirements are combined with practical literacy, funding or resource support, legal guidance, and recognized exceptions for protected or method-sensitive data.",
+        "stated_consequence": "Openness can extend beyond researchers already committed to it, while protected or method-sensitive data remain legitimately restricted.",
+        "stated_process_or_response": "Requirements and support reduce reliance on voluntary attendance, improve competence, clarify permissible disclosure, and allow researchers to share transformed or restricted materials appropriately.",
+        "supporting_source_unit_ids": [
+          "segment-eb09da0e914c28315ff98afa32f7daee",
+          "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "segment-ed38e9d1c738fa6697de30c47b163d6a",
+          "segment-f66f81089ec2b8d99baadc838ff0ece6",
+          "segment-01ec0b4ffada95d2bcb0480da29a012b",
+          "segment-150653e0a9c47066d9fffb82a5f38841",
+          "segment-749764f671e60dd66dd1d196599c921b",
+          "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "segment-1c6fdd892dd963cc58d7f8149ab27386",
+          "segment-3824e6efa0ce2756286b226b468aee1f",
+          "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "segment-c8d38c1782d4257dc5bca48c76e6e2dc",
+          "segment-dfcf4d9e6925fbb1b49ef5afe6ad4ab0",
+          "segment-51b823c9de446fa6457b12f814f45305"
+        ],
+        "variation_summary": "Participants distinguish effective publication requirements from courses that people may ignore when mandatory. Funding is important for some publishing and infrastructure contexts but some practices are described as inexpensive or technically accessible. Legal and privacy constraints require exceptions, anonymization, restricted access, or transformed data, especially for corpora, human subjects, and multimodal data.",
+        "workability_status": "complete_explanatory_proposition"
+      },
+      {
+        "added_scope_conditions": [],
+        "candidate_set_sha256": "9414205074a2b2aaf244ace0f019b642a69c5fda58f0a4c9d1a6e109f99ae9cc",
+        "challenging_evidence": [
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-5b30a7a4dc1e655f6178f6e0fbeca15e"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-0e07fd2fa3375632177c770161219f19"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-7d81a8ad54d5a464accbe45e27036172"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-1fad1f9a96ec1b6a7d8e3be33d2f21d7"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-8c1fd9b6891ae70deb03e5dfcdf1af89"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-b749f010af91e3873a781638674814e0"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-c9907d22b184befcea9763643aaa8511"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-86595e16bbe8824622c5f3ba387de358"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-08e7401fe9b744072ba83cec99ee7009"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-82668c1693aa9750da0e9462fa4b3fb4"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-517aaa383299a5fda9b26a32659fbf87"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-d552ad8ce3342053f1a9574c6b7ab3d9"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-8ff3b264302e8fb057984087cd9c1591"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-ad200321cf5e5a1878f94fce9e10e725"
+          }
+        ],
+        "change_summary": "No change.",
+        "fit_rationale": "The evidence directly describes openness as 'as open as possible but as closed as necessary' and shows that disclosure depends on subdiscipline, data type, privacy, copyright, and whether anonymization or transformation would damage the phenomenon. General process-traceability units support openness but do not establish unrestricted disclosure.",
+        "fit_status": "well_supported",
+        "proposition_index": 5,
+        "retained_logic": "Conditional disclosure reconciles transparency and reuse with ethical, legal, and methodological constraints.",
+        "review_complete": true,
+        "revised_statements": [
+          "In linguistics, openness is best implemented as conditional disclosure because the appropriate balance between sharing and restriction varies with subdiscipline, data type, privacy, copyright, and whether transformation would damage the phenomenon under study."
+        ],
+        "revision_action": "retain",
+        "revision_rationale": "The proposition closely matches the convergent evidence and its stated variation.",
+        "stated_condition": "The appropriate degree and form of openness varies by subdiscipline, data type, privacy, copyright, and methodological sensitivity.",
+        "stated_consequence": "Openness preserves ethical, legal, and methodological integrity while enabling as much reuse and verification as the material permits.",
+        "stated_process_or_response": "Researchers use conditional disclosure, such as anonymization, sharing measurements or transcripts instead of recordings, request-based access, or restriction where necessary.",
+        "supporting_source_unit_ids": [
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-1c6fdd892dd963cc58d7f8149ab27386",
+          "segment-3824e6efa0ce2756286b226b468aee1f",
+          "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "segment-dbf6cfe87191815ad34b00e003481635",
+          "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+        ],
+        "variation_summary": "Corpus data may be restricted by copyright; sociolinguistic and clinical data require privacy protection; multimodal recordings may lose prosodic or visual phenomena when altered; and subdisciplines inherit different disclosure norms. Some general materials, scripts, measurements, or anonymized data can be openly shared.",
+        "workability_status": "complete_explanatory_proposition"
+      },
+      {
+        "added_scope_conditions": [],
+        "candidate_set_sha256": "433700fd72b6d53c2e5cbf7e1bff31d0a6edb1b6ac6ca1070690ac4a7005a88a",
+        "challenging_evidence": [
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-1c6fdd892dd963cc58d7f8149ab27386"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-3824e6efa0ce2756286b226b468aee1f"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-43341fdfd125334019d14a8a55af35f7"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-36782832cbbd46e4d1beb4ed81c938d2"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-db09bceef83405e3f874a245ea2ca553"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-4d64b3122795909325ad7ad17847cf8d"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-116ffeb346b9995b907506599a886e8b"
+          },
+          {
+            "disposition": "qualifying",
+            "source_unit_id": "segment-c131fcf6c267e6de6b163ae611f149f7"
+          }
+        ],
+        "change_summary": "No change.",
+        "fit_rationale": "Preregistration is described as documenting hypotheses and planned analyses and as useful for making prior reasoning visible. The same evidence explicitly identifies problems when data diverge from expectations and supports retaining exploratory analysis with transparent handling. Limited prevalence is not needed for the proposition and is not inferred.",
+        "fit_status": "well_supported",
+        "proposition_index": 6,
+        "retained_logic": "Documented plans clarify what was anticipated, while explicit room for exploratory analysis preserves discovery when linguistic data do not conform to expectations.",
+        "review_complete": true,
+        "revised_statements": [
+          "Preregistration can strengthen transparency when treated as a documented plan, but a rigid interpretation becomes problematic when linguistic data diverge from expectations or exploratory analysis is substantively important."
+        ],
+        "revision_action": "retain",
+        "revision_rationale": "The proposition states both the benefit of documented planning and the limitation of rigid interpretation, matching the direct evidence.",
+        "stated_condition": "Preregistration is treated as a documented plan rather than an inflexible prohibition on unplanned analysis.",
+        "stated_consequence": "Transparency and interpretability are strengthened without excluding substantively important discovery from variable linguistic data.",
+        "stated_process_or_response": "Researchers record hypotheses and intended analyses, then distinguish or transparently report exploratory analyses when linguistic data diverge from expectations.",
+        "supporting_source_unit_ids": [
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-5b30a7a4dc1e655f6178f6e0fbeca15e",
+          "segment-dfcf4d9e6925fbb1b49ef5afe6ad4ab0",
+          "segment-51b823c9de446fa6457b12f814f45305"
+        ],
+        "variation_summary": "Preregistration can provide a useful record of planned reasoning, but participants report difficulty predicting analyses in advance, especially with variable language data and early-stage research. Divergent findings create uncertainty about additional analyses and how to present them, while strict preregistration is viewed as potentially suppressing exploration. The practice is also described as less widespread than putting data online.",
+        "workability_status": "complete_explanatory_proposition"
+      }
+    ],
+    "run": {
+      "model_name": "codex/gpt-5.6-luna",
+      "prompt_revision": "integrated-grounded-theory-appraisal-v1",
+      "reasoning_effort": "medium",
+      "trace_id": "qualitative_coding/plan345/open-science-five-interview-gt-appraisal"
+    }
+  },
+  "document_ids_in_order": [
+    "open-science-interview-a03",
+    "open-science-interview-a04",
+    "open-science-interview-a11",
+    "open-science-interview-a19",
+    "open-science-interview-a20"
+  ],
+  "proposal": {
+    "categories": [
+      {
+        "definition": "A research orientation that makes outputs, procedures, data, code, analytic decisions, and documentation sufficiently accessible for understanding, reuse, or evaluation.",
+        "dimensions": [
+          "publication to whole process",
+          "access to evaluability",
+          "sharing to reuse"
+        ],
+        "explanatory_role": "Defines the substantive object that participants variously call Open Science, Open Research, or Open Scholarship.",
+        "incident_indexes": [
+          1,
+          4,
+          12
+        ],
+        "name": "Process-traceable openness",
+        "properties": [
+          "transparency",
+          "accessibility",
+          "traceability",
+          "reusability",
+          "reproducibility"
+        ]
+      },
+      {
+        "definition": "Ongoing negotiation over whether openness should be named science, research, or scholarship and how far it should extend into education and social inclusion.",
+        "dimensions": [
+          "science to humanities",
+          "research to education",
+          "procedural to societal"
+        ],
+        "explanatory_role": "Explains why a shared commitment can coexist with divergent labels and emphases across linguistics.",
+        "incident_indexes": [
+          2,
+          3
+        ],
+        "name": "Terminological and disciplinary boundary work",
+        "properties": [
+          "hybrid disciplinary identity",
+          "humanities/science boundary",
+          "umbrella framing",
+          "social inclusion"
+        ]
+      },
+      {
+        "definition": "The development of awareness and practice through local groups, peer modelling, formal or informal teaching, conferences, repositories, and publicly available exemplars.",
+        "dimensions": [
+          "informal to formal",
+          "local to distributed",
+          "consumer to contributor"
+        ],
+        "explanatory_role": "Accounts for how participants move from encountering openness to using or teaching it.",
+        "incident_indexes": [
+          5,
+          11,
+          12
+        ],
+        "name": "Situated uptake pathways",
+        "properties": [
+          "network learning",
+          "curricular exposure",
+          "peer influence",
+          "online access",
+          "role modelling"
+        ]
+      },
+      {
+        "definition": "The conversion of openness from optional individual labour into supported expectations embedded in journals, editorial review, funders, training, and career systems.",
+        "dimensions": [
+          "optional to mandatory",
+          "individual to institutional",
+          "unfunded to supported"
+        ],
+        "explanatory_role": "Explains proposed mechanisms for extending practice beyond interested communities and protecting adopters from penalty.",
+        "incident_indexes": [
+          6,
+          11
+        ],
+        "name": "Institutionalized accountability and support",
+        "properties": [
+          "requirements",
+          "standards",
+          "editorial enforcement",
+          "funding",
+          "literacy"
+        ]
+      },
+      {
+        "definition": "The practical and affective calculation through which researchers weigh openness against prestige, tenure, time, fees, legal uncertainty, priority, and exposure to criticism.",
+        "dimensions": [
+          "benefit to risk",
+          "low to high cost",
+          "secure to precarious career position"
+        ],
+        "explanatory_role": "Explains uneven uptake even where participants endorse openness normatively.",
+        "incident_indexes": [
+          7,
+          10
+        ],
+        "name": "Career-resource-risk negotiation",
+        "properties": [
+          "career capital",
+          "resource scarcity",
+          "fear",
+          "copyright",
+          "prestige",
+          "labour"
+        ]
+      },
+      {
+        "definition": "The adaptation of openness to privacy, copyright, multimodal integrity, research design, and subdisciplinary conventions, including partial or mediated access.",
+        "dimensions": [
+          "open to closed as necessary",
+          "direct to mediated access",
+          "replication to interpretation"
+        ],
+        "explanatory_role": "Specifies the boundaries within which openness is considered ethically and epistemically appropriate.",
+        "incident_indexes": [
+          8,
+          9
+        ],
+        "name": "Conditional and method-sensitive disclosure",
+        "properties": [
+          "anonymization",
+          "restricted access",
+          "copyright negotiation",
+          "subdisciplinary fit",
+          "data integrity"
+        ]
+      },
+      {
+        "definition": "A socially supported form of openness in which visible materials enable critique, revision, and learning without turning transparency into punitive exposure.",
+        "dimensions": [
+          "punitive to developmental",
+          "fixed to exploratory",
+          "anonymous to credited"
+        ],
+        "explanatory_role": "Connects technical disclosure to the cultural conditions needed for sustained participation.",
+        "incident_indexes": [
+          9,
+          10,
+          11
+        ],
+        "name": "Constructive transparency",
+        "properties": [
+          "constructive review",
+          "psychological safety",
+          "developmental feedback",
+          "exploration",
+          "accountability"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "analytic_consequence": "The core category should be process traceability rather than open access alone.",
+        "comparison_type": "similarity",
+        "incident_indexes": [
+          1,
+          4,
+          8
+        ],
+        "observation": "Across A03, A04, and A11, openness is defined as more than free publication: participants connect access with procedures, data, code, or analyses that make research inspectable."
+      },
+      {
+        "analytic_consequence": "Terminology is analytically relevant as boundary work, but the categories should track meanings and functions rather than impose one label.",
+        "comparison_type": "variation",
+        "incident_indexes": [
+          2,
+          3
+        ],
+        "observation": "A03 distinguishes procedural rigor from social activism, while A04 and A11 accept open research or open science as overlapping pragmatic labels; A19 adds open education as the route into research openness."
+      },
+      {
+        "analytic_consequence": "Awareness, use, and production must be separated as distinct positions in the process.",
+        "comparison_type": "condition",
+        "incident_indexes": [
+          4,
+          5,
+          12
+        ],
+        "observation": "Concrete practice is enabled by repositories, examples, peers, courses, and online materials; however, A20 reports strong benefit from open learning while not yet publishing research materials."
+      },
+      {
+        "analytic_consequence": "Accountability and resources should be modeled as interacting conditions rather than collapsed into a single barrier.",
+        "comparison_type": "difference",
+        "incident_indexes": [
+          6,
+          7
+        ],
+        "observation": "A03 and A19 emphasize mandatory standards and publication leverage, whereas A20 foregrounds funding and prestige-journal economics; these are different institutional bottlenecks, not contradictory explanations."
+      },
+      {
+        "analytic_consequence": "Theoretical openness must be conditional and graduated, not synonymous with indiscriminate disclosure.",
+        "comparison_type": "condition",
+        "incident_indexes": [
+          7,
+          8
+        ],
+        "observation": "Career pressure, copyright, privacy, and data sensitivity narrow what can be made open. A11's corpus is shareable only partly and A20 notes that altering multimodal data can damage the phenomenon under study."
+      },
+      {
+        "analytic_consequence": "Adoption does not remove interpretive tensions; successful openness requires reflexive rules for deviation and social conditions for critique.",
+        "comparison_type": "negative_case",
+        "incident_indexes": [
+          9,
+          10
+        ],
+        "observation": "A11 practices preregistration and sharing yet questions strict preregistration when results diverge; A19 similarly supports criticism but reports that a constructive criticism culture is not assured."
+      },
+      {
+        "analytic_consequence": "Perceived diffusion depends on subdiscipline, career stage, and whether one is observing, using, or producing open materials.",
+        "comparison_type": "difference",
+        "incident_indexes": [
+          5,
+          11
+        ],
+        "observation": "A03 describes awareness as generational and locally developed, while A11 describes conference visibility and group norms as making sharing appear widespread; A20, still pre-publication, experiences openness mainly as an access pathway."
+      },
+      {
+        "analytic_consequence": "Reciprocal access is a consequence that helps explain why participants continue to endorse openness despite burdens.",
+        "comparison_type": "similarity",
+        "incident_indexes": [
+          11,
+          12
+        ],
+        "observation": "Participants across A04, A19, and A20 link openness with learning, reuse, contact, and reduced dependence on privileged networks."
+      }
+    ],
+    "core_process": {
+      "actions_or_responses": [
+        "define openness through traceability and access",
+        "share, document, preregister, teach, or plan to share materials",
+        "negotiate partial, delayed, anonymized, or request-based access",
+        "weigh openness against career, resource, and criticism risks",
+        "advocate curricular, editorial, funding, and community supports"
+      ],
+      "category_indexes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "conditions": [
+        "exposure through peers, teaching, conferences, repositories, or online materials",
+        "disciplinary and methodological variation",
+        "career and prestige incentives",
+        "time, funding, legal, privacy, and data-integrity constraints",
+        "presence or absence of standards and constructive feedback"
+      ],
+      "consequences": [
+        "greater ability to inspect, reuse, learn from, and build on research",
+        "redistribution of access beyond privileged networks",
+        "continued uneven uptake across subdisciplines and career stages",
+        "persistent tension between prespecification and discovery",
+        "openness becoming either reciprocal infrastructure or an insider practice"
+      ],
+      "explanation": "Linguists encounter openness through disciplinary networks, education, online examples, or personal commitments; they then select and adapt practices to their methods, data sensitivities, career incentives, and available resources. Where standards, support, and constructive cultures are present, openness expands from individual sharing toward reusable and reciprocal infrastructure. Where openness remains optional, costly, legally uncertain, or punitive, it stays concentrated in local bubbles, even when participants endorse its value.",
+      "name": "Negotiating situated transparency under uneven institutional conditions",
+      "source_unit_ids": [
+        "segment-0e07fd2fa3375632177c770161219f19",
+        "segment-b749f010af91e3873a781638674814e0",
+        "segment-eb09da0e914c28315ff98afa32f7daee",
+        "segment-16591a558ff9b865dcbb4d0e9ff92977",
+        "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+        "segment-dfcf4d9e6925fbb1b49ef5afe6ad4ab0",
+        "segment-db09bceef83405e3f874a245ea2ca553",
+        "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+        "segment-1eeb912b5a21dc66c30e3642252f50b2",
+        "segment-dbf6cfe87191815ad34b00e003481635",
+        "segment-8ff3b264302e8fb057984087cd9c1591",
+        "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+      ]
+    },
+    "incidents": [
+      {
+        "action_or_process": "Expanding access from the article to the research process and its evidentiary materials.",
+        "dimensions": [
+          "article-only to whole-process openness",
+          "available to traceable"
+        ],
+        "meaning": "Open Science is understood as making results, procedures, data, code, and decisions available so others can retrace and evaluate the research.",
+        "open_code": "Defining openness as traceable research infrastructure",
+        "properties": [
+          "accessibility",
+          "transparency",
+          "reproducibility",
+          "replicability",
+          "critical evaluation"
+        ],
+        "source_unit_ids": [
+          "segment-0e07fd2fa3375632177c770161219f19",
+          "segment-7d81a8ad54d5a464accbe45e27036172",
+          "segment-1fad1f9a96ec1b6a7d8e3be33d2f21d7",
+          "segment-8c1fd9b6891ae70deb03e5dfcdf1af89"
+        ]
+      },
+      {
+        "action_or_process": "Distinguishing empirical transparency from socially oriented dissemination and education.",
+        "dimensions": [
+          "narrow procedural to broad social",
+          "research-focused to education-inclusive"
+        ],
+        "meaning": "Open Science/Open Research terminology is unsettled because procedural rigor and broader commitments to equitable access are treated as related but distinct strands.",
+        "open_code": "Separating procedural rigor from social inclusion",
+        "properties": [
+          "terminological uncertainty",
+          "scientific rigor",
+          "social justice",
+          "open education"
+        ],
+        "source_unit_ids": [
+          "segment-a7295b7edc742dc92d85a9cd0d186fa0",
+          "segment-b8ab899e1b87a74a352723b7b553d281",
+          "segment-b2be23919783d017cb99dc3792417929",
+          "segment-a75f75724fb626b6312ecb415ad54cdf"
+        ]
+      },
+      {
+        "action_or_process": "Negotiating terminology through disciplinary identity, language background, and communicative usefulness.",
+        "dimensions": [
+          "humanities identification to science identification",
+          "terminological precision to communicative reach"
+        ],
+        "meaning": "The term Open Science is accepted when linguistics is viewed as occupying both humanities and science positions, or when the term is pragmatically familiar and broad.",
+        "open_code": "Accepting the umbrella term through disciplinary hybridity",
+        "properties": [
+          "hybrid disciplinary identity",
+          "pragmatic familiarity",
+          "linguistic-cultural framing"
+        ],
+        "source_unit_ids": [
+          "segment-761acc660f4e3e699f3f7829128645ec",
+          "segment-74df983e1980c76f2922ef476fd5e542",
+          "segment-14391889b725d27c3fbd8511302ac62e",
+          "segment-a75f75724fb626b6312ecb415ad54cdf",
+          "segment-2b3124f1cf311680c181130ce3179e8a"
+        ]
+      },
+      {
+        "action_or_process": "Uploading or planning to upload research materials and analytic procedures.",
+        "dimensions": [
+          "planned to enacted",
+          "partial to comprehensive"
+        ],
+        "meaning": "Participants describe open practices through concrete repositories, scripts, datasets, preregistrations, documentation, and accessible publications.",
+        "open_code": "Sharing code, data, and analytic records",
+        "properties": [
+          "OSF/GitHub use",
+          "open data",
+          "open code",
+          "preregistration",
+          "documentation",
+          "open access"
+        ],
+        "source_unit_ids": [
+          "segment-b749f010af91e3873a781638674814e0",
+          "segment-c9907d22b184befcea9763643aaa8511",
+          "segment-1fad1f9a96ec1b6a7d8e3be33d2f21d7",
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-86595e16bbe8824622c5f3ba387de358",
+          "segment-08e7401fe9b744072ba83cec99ee7009"
+        ]
+      },
+      {
+        "action_or_process": "Observing, borrowing, discussing, and adapting other people's practices.",
+        "dimensions": [
+          "informal to curricular",
+          "local network to open online access"
+        ],
+        "meaning": "Awareness develops through PhD groups, peers, conferences, visible repositories, online tutorials, MOOCs, and reviewers rather than consistently through formal instruction.",
+        "open_code": "Learning openness through situated examples and networks",
+        "properties": [
+          "peer modelling",
+          "mentorship",
+          "online learning",
+          "conference exposure",
+          "reviewer prompting"
+        ],
+        "source_unit_ids": [
+          "segment-16591a558ff9b865dcbb4d0e9ff92977",
+          "segment-ce2da839360030166dab08eab79641b2",
+          "segment-92d57d6e83551a0999500958f4a05921",
+          "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+          "segment-700237570deb052cd935273cd9566704",
+          "segment-ad200321cf5e5a1878f94fce9e10e725"
+        ]
+      },
+      {
+        "action_or_process": "Advocating standards, mandatory sharing or explanations for non-sharing, and publication-policy enforcement.",
+        "dimensions": [
+          "voluntary to required",
+          "individual responsibility to institutional responsibility"
+        ],
+        "meaning": "Participants regard openness as desirable but insufficiently institutionalized; journals, funders, editors, and training are asked to establish expectations and support compliance.",
+        "open_code": "Converting voluntary good practice into accountable infrastructure",
+        "properties": [
+          "optional practice",
+          "standards",
+          "editorial accountability",
+          "funding",
+          "training"
+        ],
+        "source_unit_ids": [
+          "segment-eb09da0e914c28315ff98afa32f7daee",
+          "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "segment-36782832cbbd46e4d1beb4ed81c938d2",
+          "segment-ed38e9d1c738fa6697de30c47b163d6a",
+          "segment-f66f81089ec2b8d99baadc838ff0ece6",
+          "segment-01ec0b4ffada95d2bcb0480da29a012b"
+        ]
+      },
+      {
+        "action_or_process": "Calculating whether additional openness is compatible with career advancement, available resources, and perceived risk.",
+        "dimensions": [
+          "low to high career exposure",
+          "low to high resource burden"
+        ],
+        "meaning": "Open practices compete with publication prestige, tenure metrics, time, processing fees, copyright uncertainty, and fear of losing priority or being criticized.",
+        "open_code": "Trading openness against career and resource economies",
+        "properties": [
+          "cultural capital",
+          "prestige journals",
+          "time cost",
+          "fees",
+          "copyright",
+          "idea theft concern"
+        ],
+        "source_unit_ids": [
+          "segment-b749f010af91e3873a781638674814e0",
+          "segment-150653e0a9c47066d9fffb82a5f38841",
+          "segment-c180e47148ae206ddd1a7602dda93371",
+          "segment-749764f671e60dd66dd1d196599c921b",
+          "segment-4dabcf9ffb4bb214759fac2485e1eac6",
+          "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "segment-49a53ecbd9191eed11e3dd3d2eb7d5ca"
+        ]
+      },
+      {
+        "action_or_process": "Sharing what can be shared while restricting, anonymizing, transforming, or providing access on request to protected materials.",
+        "dimensions": [
+          "fully open to conditionally accessible",
+          "replicable procedure to non-repeatable phenomenon"
+        ],
+        "meaning": "Open practice is delimited by human-subject privacy, copyright, multimodal integrity, and differences between quantitative, qualitative, corpus, and interpretive work.",
+        "open_code": "Adapting openness to data sensitivity and disciplinary method",
+        "properties": [
+          "privacy",
+          "anonymization",
+          "copyright",
+          "data integrity",
+          "subdisciplinary variation"
+        ],
+        "source_unit_ids": [
+          "segment-1c6fdd892dd963cc58d7f8149ab27386",
+          "segment-3824e6efa0ce2756286b226b468aee1f",
+          "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-5b30a7a4dc1e655f6178f6e0fbeca15e",
+          "segment-dbf6cfe87191815ad34b00e003481635",
+          "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+        ]
+      },
+      {
+        "action_or_process": "Reconciling preregistered commitments with justified additional or redirected analyses.",
+        "dimensions": [
+          "confirmatory to exploratory",
+          "fixed plan to adaptive inquiry"
+        ],
+        "meaning": "Preregistration can clarify planned analyses but becomes difficult when data diverge from expectations or when exploratory inquiry is central.",
+        "open_code": "Balancing prespecification with discovery",
+        "properties": [
+          "precommitment",
+          "unexpected data",
+          "exploration",
+          "analytic flexibility"
+        ],
+        "source_unit_ids": [
+          "segment-dfcf4d9e6925fbb1b49ef5afe6ad4ab0",
+          "segment-5b30a7a4dc1e655f6178f6e0fbeca15e",
+          "segment-51b823c9de446fa6457b12f814f45305"
+        ]
+      },
+      {
+        "action_or_process": "Reframing review and public critique as feedback, disciplinary contribution, and possible improvement.",
+        "dimensions": [
+          "attack/avoidance to dialogue/improvement",
+          "anonymous labour to visible contribution"
+        ],
+        "meaning": "Transparency exposes work to criticism, but openness is more viable when criticism is constructive, credited, and culturally supported.",
+        "open_code": "Making criticism developmental rather than punitive",
+        "properties": [
+          "fear of embarrassment",
+          "constructive criticism",
+          "reviewer recognition",
+          "psychological safety"
+        ],
+        "source_unit_ids": [
+          "segment-b6e0a47599922a9189d4ec47b4ed4c30",
+          "segment-42b389b413830f244de0cd6b49b86465",
+          "segment-d9b8f1e284ed34d30d4abc929f373a4c",
+          "segment-f513c36b283b4e2d67ac44e858bd4c75"
+        ]
+      },
+      {
+        "action_or_process": "Proposing early curriculum, workshops, outreach, accessible exemplars, and policy-linked encounters.",
+        "dimensions": [
+          "insider to outsider",
+          "awareness to competent use"
+        ],
+        "meaning": "Awareness and participation are concentrated among already interested people, while others may lack exposure, literacy, or incentives rather than holding an explicit opposition.",
+        "open_code": "Reaching beyond the openness bubble",
+        "properties": [
+          "preaching to choir",
+          "awareness gap",
+          "literacy",
+          "early training",
+          "outreach"
+        ],
+        "source_unit_ids": [
+          "segment-36782832cbbd46e4d1beb4ed81c938d2",
+          "segment-db09bceef83405e3f874a245ea2ca553",
+          "segment-4d64b3122795909325ad7ad17847cf8d",
+          "segment-116ffeb346b9995b907506599a886e8b",
+          "segment-c131fcf6c267e6de6b163ae611f149f7"
+        ]
+      },
+      {
+        "action_or_process": "Using or publishing freely accessible courses, tutorials, data, code, and educational materials to redistribute opportunity.",
+        "dimensions": [
+          "restricted network access to public access",
+          "consumption to reciprocal contribution"
+        ],
+        "meaning": "Open materials are valued because they reduce dependence on privileged networks and enable learning, reuse, contact, and wider participation.",
+        "open_code": "Valuing openness as reciprocal access",
+        "properties": [
+          "network reduction",
+          "reuse",
+          "learning access",
+          "research transfer",
+          "community benefit"
+        ],
+        "source_unit_ids": [
+          "segment-82668c1693aa9750da0e9462fa4b3fb4",
+          "segment-517aaa383299a5fda9b26a32659fbf87",
+          "segment-d552ad8ce3342053f1a9574c6b7ab3d9",
+          "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+          "segment-8ff3b264302e8fb057984087cd9c1591",
+          "segment-ad200321cf5e5a1878f94fce9e10e725"
+        ]
+      }
+    ],
+    "memos": [
+      {
+        "analytic_decision": "Retain terminology as a boundary-work category while using process-traceable openness as the central substantive category.",
+        "category_indexes": [
+          1,
+          2
+        ],
+        "comparison_indexes": [
+          1,
+          2
+        ],
+        "observation": "Participants use different labels, but their accounts repeatedly organize around access, traceability, education, and equity.",
+        "source_unit_ids": [
+          "segment-a7295b7edc742dc92d85a9cd0d186fa0",
+          "segment-b8ab899e1b87a74a352723b7b553d281",
+          "segment-b2be23919783d017cb99dc3792417929",
+          "segment-a75f75724fb626b6312ecb415ad54cdf",
+          "segment-d90fcf2d0a7da678100e3b40721d0e5a"
+        ],
+        "title": "Memo: Separate labels from analytic functions",
+        "uncertainty": "The interviews do not establish whether terminology produces practical differences beyond participants' stated associations."
+      },
+      {
+        "analytic_decision": "Code awareness, use, production, and teaching as distinct positions rather than treating endorsement as uptake.",
+        "category_indexes": [
+          3,
+          4
+        ],
+        "comparison_indexes": [
+          3,
+          6
+        ],
+        "observation": "A03 reports self-developed practice and A11 reports group-based practice; A20 strongly values open learning but has not yet released dissertation materials.",
+        "source_unit_ids": [
+          "segment-16591a558ff9b865dcbb4d0e9ff92977",
+          "segment-92d57d6e83551a0999500958f4a05921",
+          "segment-8ff3b264302e8fb057984087cd9c1591",
+          "segment-08e7401fe9b744072ba83cec99ee7009",
+          "segment-ad200321cf5e5a1878f94fce9e10e725"
+        ],
+        "title": "Memo: Awareness is not adoption",
+        "uncertainty": "The accounts do not permit a stable ordering of these positions across all subdisciplines."
+      },
+      {
+        "analytic_decision": "Treat accountability as an enabling institutional relationship only when paired with resources, guidance, and exceptions for justified restriction.",
+        "category_indexes": [
+          4,
+          5,
+          6
+        ],
+        "comparison_indexes": [
+          4,
+          5
+        ],
+        "observation": "Participants favor requirements but simultaneously describe fees, time, copyright, privacy, prestige, and fear of criticism.",
+        "source_unit_ids": [
+          "segment-eb09da0e914c28315ff98afa32f7daee",
+          "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "segment-749764f671e60dd66dd1d196599c921b",
+          "segment-ed38e9d1c738fa6697de30c47b163d6a",
+          "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+        ],
+        "title": "Memo: Make accountability conditional on support",
+        "uncertainty": "No interview specifies which governance design would be workable across all linguistic data types."
+      },
+      {
+        "analytic_decision": "Define high-quality openness as documented flexibility, distinguishing planned from exploratory analyses and encouraging constructive criticism.",
+        "category_indexes": [
+          6,
+          7
+        ],
+        "comparison_indexes": [
+          6
+        ],
+        "observation": "Preregistration clarifies plans but unexpected data can make strict adherence epistemically awkward; public critique can likewise be useful or harmful depending on culture.",
+        "source_unit_ids": [
+          "segment-dfcf4d9e6925fbb1b49ef5afe6ad4ab0",
+          "segment-5b30a7a4dc1e655f6178f6e0fbeca15e",
+          "segment-51b823c9de446fa6457b12f814f45305",
+          "segment-f513c36b283b4e2d67ac44e858bd4c75"
+        ],
+        "title": "Memo: Preserve exploration inside transparency",
+        "uncertainty": "The interviews do not provide a settled reporting format for deviations or a tested model of constructive review."
+      }
+    ],
+    "propositions": [
+      {
+        "category_indexes": [
+          1,
+          2
+        ],
+        "qualifying_source_unit_ids": [
+          "segment-a7295b7edc742dc92d85a9cd0d186fa0",
+          "segment-b8ab899e1b87a74a352723b7b553d281"
+        ],
+        "statement": "When linguists define openness as traceability of the whole research process, rather than merely free access to publications, they are more likely to treat data, code, documentation, and analytic decisions as part of the relevant practice.",
+        "supporting_source_unit_ids": [
+          "segment-0e07fd2fa3375632177c770161219f19",
+          "segment-7d81a8ad54d5a464accbe45e27036172",
+          "segment-1fad1f9a96ec1b6a7d8e3be33d2f21d7",
+          "segment-8c1fd9b6891ae70deb03e5dfcdf1af89",
+          "segment-3361ec0cfdc9b42ae9afa4b15bc772e5"
+        ]
+      },
+      {
+        "category_indexes": [
+          3,
+          1
+        ],
+        "qualifying_source_unit_ids": [
+          "segment-08e7401fe9b744072ba83cec99ee7009",
+          "segment-3e09d3dff94bd12b51d6d86239cd6a8f"
+        ],
+        "statement": "Situated exposure through peers, research groups, courses, conferences, and online exemplars enables movement from awareness toward concrete open practices.",
+        "supporting_source_unit_ids": [
+          "segment-ce2da839360030166dab08eab79641b2",
+          "segment-92d57d6e83551a0999500958f4a05921",
+          "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+          "segment-700237570deb052cd935273cd9566704",
+          "segment-ad200321cf5e5a1878f94fce9e10e725"
+        ]
+      },
+      {
+        "category_indexes": [
+          4,
+          5,
+          3
+        ],
+        "qualifying_source_unit_ids": [
+          "segment-ab55f118d3d1bb26e25551962d0ddca8",
+          "segment-ed38e9d1c738fa6697de30c47b163d6a"
+        ],
+        "statement": "Where openness is optional and career, time, funding, legal, or reputational risks remain individualized, uptake is likely to remain uneven and concentrated among already engaged researchers.",
+        "supporting_source_unit_ids": [
+          "segment-36782832cbbd46e4d1beb4ed81c938d2",
+          "segment-4dabcf9ffb4bb214759fac2485e1eac6",
+          "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "segment-f66f81089ec2b8d99baadc838ff0ece6",
+          "segment-49a53ecbd9191eed11e3dd3d2eb7d5ca"
+        ]
+      },
+      {
+        "category_indexes": [
+          4,
+          5,
+          6
+        ],
+        "qualifying_source_unit_ids": [
+          "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+        ],
+        "statement": "Institutional requirements can extend openness beyond the choir only if they are accompanied by funding, literacy, clear legal guidance, and legitimate exceptions for protected or method-sensitive data.",
+        "supporting_source_unit_ids": [
+          "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "segment-749764f671e60dd66dd1d196599c921b",
+          "segment-ed38e9d1c738fa6697de30c47b163d6a",
+          "segment-f66f81089ec2b8d99baadc838ff0ece6",
+          "segment-01ec0b4ffada95d2bcb0480da29a012b"
+        ]
+      },
+      {
+        "category_indexes": [
+          6,
+          1
+        ],
+        "qualifying_source_unit_ids": [
+          "segment-1c6fdd892dd963cc58d7f8149ab27386",
+          "segment-5b30a7a4dc1e655f6178f6e0fbeca15e"
+        ],
+        "statement": "In linguistics, openness is best implemented as conditional disclosure because the appropriate balance between sharing and restriction varies with subdiscipline, data type, privacy, copyright, and whether transformation would damage the phenomenon under study.",
+        "supporting_source_unit_ids": [
+          "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-dbf6cfe87191815ad34b00e003481635",
+          "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+        ]
+      },
+      {
+        "category_indexes": [
+          6,
+          7
+        ],
+        "qualifying_source_unit_ids": [
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-43341fdfd125334019d14a8a55af35f7"
+        ],
+        "statement": "Preregistration can strengthen transparency when treated as a documented plan, but a rigid interpretation becomes problematic when linguistic data diverge from expectations or exploratory analysis is substantively important.",
+        "supporting_source_unit_ids": [
+          "segment-dfcf4d9e6925fbb1b49ef5afe6ad4ab0",
+          "segment-5b30a7a4dc1e655f6178f6e0fbeca15e",
+          "segment-51b823c9de446fa6457b12f814f45305"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "explanation": "Terminological and disciplinary boundary work determines whether openness is framed narrowly as procedural transparency or broadly to include education and equity.",
+        "relationship_type": "condition",
+        "source_category_index": 2,
+        "source_unit_ids": [
+          "segment-a7295b7edc742dc92d85a9cd0d186fa0",
+          "segment-b8ab899e1b87a74a352723b7b553d281",
+          "segment-a75f75724fb626b6312ecb415ad54cdf",
+          "segment-d90fcf2d0a7da678100e3b40721d0e5a"
+        ],
+        "target_category_index": 1
+      },
+      {
+        "explanation": "Situated learning pathways provide the examples, skills, and encouragement needed to enact process-traceable openness.",
+        "relationship_type": "enables",
+        "source_category_index": 3,
+        "source_unit_ids": [
+          "segment-ce2da839360030166dab08eab79641b2",
+          "segment-92d57d6e83551a0999500958f4a05921",
+          "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+          "segment-700237570deb052cd935273cd9566704",
+          "segment-ad200321cf5e5a1878f94fce9e10e725"
+        ],
+        "target_category_index": 1
+      },
+      {
+        "explanation": "Career, resource, legal, and affective risks limit whether participants can make materials openly available and maintain them well.",
+        "relationship_type": "constrains",
+        "source_category_index": 5,
+        "source_unit_ids": [
+          "segment-b749f010af91e3873a781638674814e0",
+          "segment-c180e47148ae206ddd1a7602dda93371",
+          "segment-4dabcf9ffb4bb214759fac2485e1eac6",
+          "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "segment-49a53ecbd9191eed11e3dd3d2eb7d5ca"
+        ],
+        "target_category_index": 1
+      },
+      {
+        "explanation": "Privacy, copyright, multimodal integrity, and methodological differences produce graduated forms of disclosure rather than one uniform openness cycle.",
+        "relationship_type": "variation",
+        "source_category_index": 6,
+        "source_unit_ids": [
+          "segment-1c6fdd892dd963cc58d7f8149ab27386",
+          "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "segment-dbf6cfe87191815ad34b00e003481635",
+          "segment-c8d38c1782d4257dc5bca48c76e6e2dc"
+        ],
+        "target_category_index": 1
+      },
+      {
+        "explanation": "Curricular, editorial, funding, and accountability structures can move learning and practice beyond voluntary peer networks.",
+        "relationship_type": "enables",
+        "source_category_index": 4,
+        "source_unit_ids": [
+          "segment-eb09da0e914c28315ff98afa32f7daee",
+          "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "segment-db09bceef83405e3f874a245ea2ca553",
+          "segment-ed38e9d1c738fa6697de30c47b163d6a",
+          "segment-f66f81089ec2b8d99baadc838ff0ece6",
+          "segment-01ec0b4ffada95d2bcb0480da29a012b"
+        ],
+        "target_category_index": 3
+      },
+      {
+        "explanation": "Constructive transparency turns disclosed materials into opportunities for evaluation, revision, and reuse, making openness more durable.",
+        "relationship_type": "consequence",
+        "source_category_index": 7,
+        "source_unit_ids": [
+          "segment-b6e0a47599922a9189d4ec47b4ed4c30",
+          "segment-d9b8f1e284ed34d30d4abc929f373a4c",
+          "segment-51b823c9de446fa6457b12f814f45305",
+          "segment-f513c36b283b4e2d67ac44e858bd4c75"
+        ],
+        "target_category_index": 1
+      },
+      {
+        "explanation": "Fear of embarrassment, attack, idea theft, or career penalty can make transparency feel punitive and reduce willingness to disclose.",
+        "relationship_type": "constrains",
+        "source_category_index": 5,
+        "source_unit_ids": [
+          "segment-c180e47148ae206ddd1a7602dda93371",
+          "segment-d9b8f1e284ed34d30d4abc929f373a4c",
+          "segment-4dabcf9ffb4bb214759fac2485e1eac6",
+          "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "segment-116ffeb346b9995b907506599a886e8b"
+        ],
+        "target_category_index": 7
+      }
+    ]
+  },
+  "run": {
+    "model_name": "codex/gpt-5.6-luna",
+    "prompt_revision": "integrated-grounded-theory-development-v1",
+    "reasoning_effort": "medium",
+    "trace_id": "qualitative_coding/plan345/open-science-five-interview-gt"
+  },
+  "schema_version": 2,
+  "source_state_sha256": "c2d2f7caad36e97609b021eb23c16dfedf420489728427189b04e3a9f81e01a9",
+  "source_units_sha256": "3dc51ab31d59ab88f361ebd922b9f2d3c34d8440c56bb2337ed4231412123c0e"
+}

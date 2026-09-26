@@ -1,0 +1,1434 @@
+{
+  "schema_version": 1,
+  "source_state_sha256": "c2d2f7caad36e97609b021eb23c16dfedf420489728427189b04e3a9f81e01a9",
+  "analytic_goal_sha256": "cea8652e22b7b2d6a214dfb8b44dfd487d2009d3079cb25a67c10c96460f1f24",
+  "source_case_profiles_sha256": "a2352b912cedc9a92d57bcbf26b84bd713b77a12b13f20d64d81a3e704de9dde",
+  "model_name": "codex/gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "trace_id": "qualitative_coding/demo/participant-typology-v1",
+  "logical_call_id": "llmcall_400a38c0c39640e485e043e44228a4ac",
+  "prompt_revision": "participant-typology-v1",
+  "position_map_model_name": "codex/gpt-5.6-luna",
+  "position_map_reasoning_effort": "medium",
+  "position_map_trace_id": "qualitative_coding/demo/participant-position-maps-v4-complete-existing",
+  "position_map_logical_call_id": "llmcall_5119633eb3ea4b718709e5465af86875",
+  "position_map_prompt_revision": "participant-position-maps-v4-complete-existing",
+  "position_map_coverage_mode": "complete_terminal",
+  "proposal": {
+    "dimensions": [
+      {
+        "dimension_id": "research_orientation_and_data_type",
+        "label": "Research orientation and data type",
+        "description": "Differences in how participants describe the methodological and material conditions shaping Open Science applicability.",
+        "groups": [
+          {
+            "group_id": "data_intensive_corpus_or_computational",
+            "label": "Data-intensive, corpus, or computational researchers",
+            "description": "Participants who explicitly associate openness with corpus, computational, phonetic, or other data-intensive research and identify stronger sharing affordances in those settings.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a02",
+                "evidence_application_ids": [
+                  "6212bb54-e0e9-4dc9-8339-5ae4f7677f98",
+                  "5b32e17e-a46f-47df-8f4e-525598809dce"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a05",
+                "evidence_application_ids": [
+                  "c87b8f96-129d-4b89-94dc-17b95c44abc8",
+                  "ce4306cd-eb03-4eeb-b3f6-4a2a2577be5a"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a08",
+                "evidence_application_ids": [
+                  "6715bbdf-e8ea-461d-bf62-3de35b8790b2",
+                  "9001305b-ac0e-4a25-b212-4a120601b626"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a09",
+                "evidence_application_ids": [
+                  "602e1848-3928-44e7-b793-35f17657ac1f",
+                  "8a0760fd-4ada-4255-80cf-868296f71882"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a16",
+                "evidence_application_ids": [
+                  "2b58f368-43dc-45a8-ad7e-7ee891d97198",
+                  "e2ea1da2-1717-42c6-bb22-de7dc1b5676b"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "experimental_quantitative_preregistration_oriented",
+            "label": "Experimental, quantitative, or preregistration-oriented researchers",
+            "description": "Participants who explicitly emphasize experiments, quantitative analysis, preregistration, planned analyses, or reproducibility-oriented workflows.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a03",
+                "evidence_application_ids": [
+                  "c47ac861-e533-4f08-94eb-b5ae2aeb29df",
+                  "93fd3454-2232-43af-8dec-db9b04723af8"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a06",
+                "evidence_application_ids": [
+                  "3f214336-65e5-4208-b7dc-1a5485b651a5",
+                  "a12bf18a-6f73-4be1-86b6-61c3065944ca"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a11",
+                "evidence_application_ids": [
+                  "cae65afc-cbf4-430f-a748-62c17266a99b",
+                  "41ec72d7-657a-4178-bf5b-35471f5161cc"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a17",
+                "evidence_application_ids": [
+                  "c68b3d2f-ca5a-4f4d-b363-3d67821879cd",
+                  "2fa79fe3-e939-4a37-9b90-a4da23e68545"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a18",
+                "evidence_application_ids": [
+                  "17174a66-66cd-4967-8aa7-f127c6d5c894",
+                  "27aad8e4-05c2-4bda-8ed7-2d760bc8a68a"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "qualitative_applied_humanities_or_situated",
+            "label": "Qualitative, applied, humanities-oriented, or situated-data researchers",
+            "description": "Participants who explicitly foreground qualitative, applied, humanities-adjacent, situated, multimodal, or interpretive conditions that require adapted openness practices.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a03",
+                "evidence_application_ids": [
+                  "93fd3454-2232-43af-8dec-db9b04723af8",
+                  "4f2c67ed-5a7b-43b5-832f-ac2f822b2764"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a04",
+                "evidence_application_ids": [
+                  "dd25a9c3-6ac7-4181-88e2-11acc98b1841",
+                  "ca7b152c-2423-4ff6-a22b-90f2d3117717"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a13",
+                "evidence_application_ids": [
+                  "c440fcbf-4bea-40b2-9b66-3d78bb94765d",
+                  "02ab1e49-1109-4bf5-8830-2bad61b7edf4"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a17",
+                "evidence_application_ids": [
+                  "9f28822e-fdc6-4147-932c-112df9631287",
+                  "e9576131-22dd-45b7-9934-8f9e189817b9"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a26",
+                "evidence_application_ids": [
+                  "132e6347-c222-42c1-b653-f58ea2e7b3d7",
+                  "9a76b02a-8c49-495b-b223-d5ca45cdcae7"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "dimension_id": "route_into_open_science",
+        "label": "Route into Open Science",
+        "description": "Differences in the pathways through which participants report becoming aware of or engaging with Open Science.",
+        "groups": [
+          {
+            "group_id": "formal_curricular_or_library_pathway",
+            "label": "Formal curricular or library-mediated pathway",
+            "description": "Participants whose awareness or practice is explicitly linked to courses, workshops, curricula, library outreach, or institutional training.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a02",
+                "evidence_application_ids": [
+                  "6e42f81e-abc7-492e-9dd0-54584ddf4ddc",
+                  "6dc054ca-e15a-4d0a-872e-7fbf58a0cbd6"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a03",
+                "evidence_application_ids": [
+                  "4ed2c8ab-71d1-40fa-a4a2-0ab7f36c4674",
+                  "085ba07e-b9cd-40dc-8186-32ce2856f4ea"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a06",
+                "evidence_application_ids": [
+                  "dff01e2c-1992-4cf8-9be5-87b61c1ac046",
+                  "6a7eade9-44e8-4bd9-8280-7ce305b704ff"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a07",
+                "evidence_application_ids": [
+                  "2f93b78e-7105-47d2-ad41-5236bad8b338",
+                  "05141763-505a-44e9-934c-49303a01f8df"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a24",
+                "evidence_application_ids": [
+                  "7be8de69-778e-406e-9136-b51ef4999ebc",
+                  "25f5858d-919c-4a05-aeb8-bc73ae1a8615"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a25",
+                "evidence_application_ids": [
+                  "83602ceb-99ac-4d28-962a-aed5851e2ec2",
+                  "0a33ff25-a37f-4284-8fa3-ff9ee333d7a6"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "peer_network_or_supervisory_pathway",
+            "label": "Peer, research-group, or supervisory pathway",
+            "description": "Participants whose awareness or adoption is explicitly attributed to colleagues, supervisors, research groups, co-editors, or local professional networks.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a05",
+                "evidence_application_ids": [
+                  "377c3894-e7fb-4250-a764-6bbd7c93bae4",
+                  "6faf13da-fe90-40ef-9a1a-77c09cb630db"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a06",
+                "evidence_application_ids": [
+                  "c885ecbd-37b1-4b7f-85fc-13e4b64a510e",
+                  "337297e2-c0a2-4739-86f1-07df63ca1fd0"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a11",
+                "evidence_application_ids": [
+                  "ded081e2-3ed4-4b55-a459-553bb79d5c49",
+                  "27da44c0-d0e0-4444-bfef-4efcfa87ff9b"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a13",
+                "evidence_application_ids": [
+                  "447f55ba-fb0e-4cb6-92c2-04e423f02cb9",
+                  "cfef504e-9ed7-4312-b35a-5e00dc3c3ad5"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a17",
+                "evidence_application_ids": [
+                  "c0ad2dc5-2ab2-462b-a200-c11d21da2cde",
+                  "c68b3d2f-ca5a-4f4d-b363-3d67821879cd"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "self_directed_digital_or_open_source_pathway",
+            "label": "Self-directed, digital, or open-source pathway",
+            "description": "Participants whose route is explicitly described through online resources, open-source communities, social media, self-teaching, or publicly available digital materials.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a09",
+                "evidence_application_ids": [
+                  "602e1848-3928-44e7-b793-35f17657ac1f",
+                  "e6601183-6352-451e-9765-8137ee341730"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a12",
+                "evidence_application_ids": [
+                  "094067fb-a0dd-4e51-9e54-d6cb98899add",
+                  "537c3ea5-ba3c-4b70-b88b-b91606a089f9"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a20",
+                "evidence_application_ids": [
+                  "3e28a742-0ca5-4d0d-ac80-74a4afa9d5b4",
+                  "165a4d62-8e04-49fb-84db-0d87496b78b4"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a22",
+                "evidence_application_ids": [
+                  "b71251c4-c915-46d6-8658-a4a2d64f0f4d",
+                  "4f44a02f-a6d2-4214-9ff1-8fc8583e12ff"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a23",
+                "evidence_application_ids": [
+                  "21d57407-6d0d-4e51-b4a6-4998454578ef",
+                  "53f2c08b-9e3f-45e9-91b1-35034de1ec0e"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "contrasts": [
+      {
+        "contrast_id": "contrast_1",
+        "title": "Data affordances versus situated constraints",
+        "statement": "Participants oriented toward corpus, computational, and other data-intensive work describe more direct affordances for sharing and reuse, whereas qualitative, applied, humanities-oriented, and situated-data participants emphasize contextual interpretation, multimodality, privacy, or other conditions requiring adapted or partial openness.",
+        "dimension_id": "research_orientation_and_data_type",
+        "group_ids": [
+          "data_intensive_corpus_or_computational",
+          "qualitative_applied_humanities_or_situated"
+        ],
+        "supporting_application_ids": [
+          "c87b8f96-129d-4b89-94dc-17b95c44abc8",
+          "aeabda64-c2e2-451c-ba98-2a5740c898e1",
+          "93fd3454-2232-43af-8dec-db9b04723af8",
+          "ca7b152c-2423-4ff6-a22b-90f2d3117717"
+        ],
+        "qualifying_application_ids": [
+          "6715bbdf-e8ea-461d-bf62-3de35b8790b2",
+          "e1198be0-8565-4563-9f85-f53da031b7eb"
+        ]
+      },
+      {
+        "contrast_id": "contrast_2",
+        "title": "Preregistration and analytic planning",
+        "statement": "Experimental and quantitative participants more often present preregistration and planned analyses as central Open Science practices, while situated or qualitative-oriented participants emphasize documenting interpretive decisions and adapting openness to changing or context-dependent data conditions.",
+        "dimension_id": "research_orientation_and_data_type",
+        "group_ids": [
+          "experimental_quantitative_preregistration_oriented",
+          "qualitative_applied_humanities_or_situated"
+        ],
+        "supporting_application_ids": [
+          "3f214336-65e5-4208-b7dc-1a5485b651a5",
+          "41ec72d7-657a-4178-bf5b-35471f5161cc",
+          "ff1fc917-1186-4a71-b55e-c2db28e6d06b",
+          "4f7033f4-c7c9-4def-aa9b-a9fc2fc97335"
+        ],
+        "qualifying_application_ids": [
+          "3f93b75d-8614-4c6d-ab21-239624471ebb",
+          "8c8436c9-3ebf-47cf-857b-761a3af8910a"
+        ]
+      },
+      {
+        "contrast_id": "contrast_3",
+        "title": "Structured training versus relational learning",
+        "statement": "Formal curricular or library-mediated routes frame awareness through structured instruction and institutional support, whereas peer, research-group, or supervisory routes frame uptake through local modeling, encouragement, and collaborative practice.",
+        "dimension_id": "route_into_open_science",
+        "group_ids": [
+          "formal_curricular_or_library_pathway",
+          "peer_network_or_supervisory_pathway"
+        ],
+        "supporting_application_ids": [
+          "6dc054ca-e15a-4d0a-872e-7fbf58a0cbd6",
+          "4ed2c8ab-71d1-40fa-a4a2-0ab7f36c4674",
+          "377c3894-e7fb-4250-a764-6bbd7c93bae4",
+          "ded081e2-3ed4-4b55-a459-553bb79d5c49"
+        ],
+        "qualifying_application_ids": [
+          "c885ecbd-37b1-4b7f-85fc-13e4b64a510e",
+          "7be8de69-778e-406e-9136-b51ef4999ebc"
+        ]
+      },
+      {
+        "contrast_id": "contrast_4",
+        "title": "Digital self-direction versus institutional introduction",
+        "statement": "Self-directed, digital, or open-source routes often begin with publicly available tools, online resources, or open-source communities, while formal routes begin with courses, library outreach, or organized institutional instruction.",
+        "dimension_id": "route_into_open_science",
+        "group_ids": [
+          "self_directed_digital_or_open_source_pathway",
+          "formal_curricular_or_library_pathway"
+        ],
+        "supporting_application_ids": [
+          "b71251c4-c915-46d6-8658-a4a2d64f0f4d",
+          "3e28a742-0ca5-4d0d-ac80-74a4afa9d5b4",
+          "6e42f81e-abc7-492e-9dd0-54584ddf4ddc",
+          "dff01e2c-1992-4cf8-9be5-87b61c1ac046"
+        ],
+        "qualifying_application_ids": [
+          "537c3ea5-ba3c-4b70-b88b-b91606a089f9",
+          "337297e2-c0a2-4739-86f1-07df63ca1fd0"
+        ]
+      }
+    ],
+    "position_maps": [
+      {
+        "map_id": "map_openness_meaning",
+        "question": "What is the primary purpose or meaning of Open Science in linguistic research?",
+        "code_ids": [
+          "CONCEPTUALIZATIONS_OF_OPENNESS",
+          "TRANSPARENCY_REPRODUCIBILITY_AND_REVIEWABILITY",
+          "COLLABORATIVE_EQUITY_AND_PUBLIC_VALUE",
+          "DOCUMENTATION_OF_DECISIONS_AND_WORKFLOWS"
+        ],
+        "positions": [
+          {
+            "position_id": "reproducibility_traceability",
+            "label": "Reproducibility and traceability",
+            "description": "Open Science is primarily about making procedures, data, code, and analytic decisions inspectable so research can be checked, reproduced, or critically evaluated.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a03",
+                "position_statement": "Defines Open Science primarily as accessible results and procedures, data, and materials that allow research to be traced, reproduced, replicated, and evaluated.",
+                "evidence_application_ids": [
+                  "f1c2268e-31e5-4897-a84d-e7357b2a954a",
+                  "1b89f1a2-24c9-44ba-868b-63ff4fc2fef8"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a06",
+                "position_statement": "Centers Open Science on preregistration, transparent deviations from analytic plans, and sharing data and scripts where privacy permits.",
+                "evidence_application_ids": [
+                  "3f214336-65e5-4208-b7dc-1a5485b651a5",
+                  "66b43e35-3e68-435f-925e-3f8004fd69ee",
+                  "a12bf18a-6f73-4be1-86b6-61c3065944ca",
+                  "a3bc994a-c56b-4e8b-84a8-d149643918e4"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a16",
+                "position_statement": "Defines Open Science principally through the possibility that others can reproduce research with the same result.",
+                "evidence_application_ids": [
+                  "5d2a8367-e5c9-4a04-877d-ae04ec91b66d",
+                  "30172931-6199-47c0-8337-19c4680e3271"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a04",
+                "position_statement": "Open Science primarily means transparent, inspectable research in which data, methods, workflows, and tools are available for others to understand and evaluate, with accessibility as an important associated benefit.",
+                "evidence_application_ids": [
+                  "58fa9379-4568-42c9-a81d-81d1814583c9",
+                  "458e0faf-99c4-4f81-b1d6-a17c90ae0422"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a05",
+                "position_statement": "Open Science primarily means sharing datasets and coding sufficiently for reviewers and readers to inspect analyses, while recognizing that sharing depends on the data and available time.",
+                "evidence_application_ids": [
+                  "2d4c0358-34cf-4cc3-92f3-34508529c5de",
+                  "331d2722-3d8c-475f-b5a3-c90f1a1fc5e7"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a07",
+                "position_statement": "Open Science primarily means making research broadly inspectable: people should be able to access the data, understand how results were produced, and potentially replicate or reanalyse the work.",
+                "evidence_application_ids": [
+                  "abb283a9-e15b-49f6-9562-a9d811e6dfa6",
+                  "1fe3f086-eed9-450a-9193-b00b297a2858"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a08",
+                "position_statement": "Open Science primarily means making research materials and data shareable so that published results can be checked and reproduced, although copyright may prevent full release.",
+                "evidence_application_ids": [
+                  "c7d056cd-9e44-42f1-a789-b0843ae16b42",
+                  "6a94d316-4990-4a79-b3fe-5815fe541856"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a09",
+                "position_statement": "Open Science primarily means reproducible research supported by shareable analysis code, materials, and accessible publications.",
+                "evidence_application_ids": [
+                  "6006382e-3f58-4536-b604-a8ec8927fd8d"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a11",
+                "position_statement": "Open Science primarily means sharing raw data, analysis scripts, and preregistrations so the research process and analyses are inspectable.",
+                "evidence_application_ids": [
+                  "cae65afc-cbf4-430f-a748-62c17266a99b",
+                  "108199f7-118c-48db-81cd-7600b8a981e4"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a12",
+                "position_statement": "Open Science is primarily a requirement that all research components available for review, including materials and recordings where permissible, be made accessible for evaluation.",
+                "evidence_application_ids": [
+                  "010ad488-eaae-46a3-935d-774870f89c80",
+                  "786915c3-0c3b-4704-9423-a965f08d1772"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a18",
+                "position_statement": "Open Science primarily means making experimental methods, materials, scripts, and, where feasible, data publicly accessible so others can inspect and reuse the work.",
+                "evidence_application_ids": [
+                  "88236911-871d-4889-8470-d51c9015f18c",
+                  "17174a66-66cd-4967-8aa7-f127c6d5c894"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a20",
+                "position_statement": "Open Science primarily means making methodology and datasets accessible and transparent to support reproducibility, with open-access publication as a parallel component.",
+                "evidence_application_ids": [
+                  "8a03533a-c6a7-400e-8dce-55ff1a2ed972",
+                  "715ef9e5-c43e-4248-8068-9b93c9a9d63c"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a21",
+                "position_statement": "Open Science primarily means sharing data, analysis code, and computational background so readers can understand and reproduce analyses.",
+                "evidence_application_ids": [
+                  "3f7f6725-6598-4b54-bf44-8771b55f5a59",
+                  "68530e8b-f027-4065-880f-4478d4b114f4"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a23",
+                "position_statement": "Open Science primarily means systematic sharing of data and code that makes research transparent, rigorous, and available for reanalysis.",
+                "evidence_application_ids": [
+                  "a077bb46-11ee-4c69-a76d-a8eccb818ff5",
+                  "8af1fcd9-5021-496b-9f87-3ff71e16e6f6"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a24",
+                "position_statement": "Open Science primarily means openness and sharing that make the origins of results visible and allow studies to be reproduced.",
+                "evidence_application_ids": [
+                  "95b411b2-66ea-4bde-b928-f2e90a724e08",
+                  "b305eb12-b527-40f5-9417-28f391a2f95d"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a25",
+                "position_statement": "Open Science primarily means making ideas, research processes, thought processes, and resources available so others can understand and build on the work.",
+                "evidence_application_ids": [
+                  "7a12e163-3e18-4660-a113-1af3df68b632",
+                  "3eea411c-d4ec-4b72-849a-1d08b4748c71"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "equity_public_value",
+            "label": "Equity and public value",
+            "description": "Open Science is primarily a commitment to broad, fair, or democratic access and public benefit, extending beyond technical reproducibility.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a02",
+                "position_statement": "Defines Open Science as transparent, feasible-to-reproduce, and democratically accessible research, including data sharing and public value beyond publication access.",
+                "evidence_application_ids": [
+                  "df8b2129-2efe-4aea-b7e8-40b41a893786",
+                  "0ed1f3f8-12e1-4b24-bac5-41b06d638b77",
+                  "5d3bea8c-8fd2-49ea-ae19-36befc4609c8"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a14",
+                "position_statement": "Understands Open Science chiefly as making research and results accessible to the general public and professional users.",
+                "evidence_application_ids": [
+                  "26666215-044f-480d-bdba-a8ccbe2677ee"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a22",
+                "position_statement": "Emphasizes free access to scientific knowledge as a means of public education and better-informed public understanding.",
+                "evidence_application_ids": [
+                  "2d7d7dda-dc85-4044-a954-38e49dc87c7b",
+                  "c498d458-5b9b-443a-bcf3-7a119436621e"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a10",
+                "position_statement": "Open Science is primarily understood through open-access literature and public sharing of data, foregrounding whether research materials can be accessed by others.",
+                "evidence_application_ids": [
+                  "6e3ab384-fbec-4469-8f1e-a1dd33dda154",
+                  "6cf8e06e-7ade-4d1f-8ef0-5c215cd7131d"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a15",
+                "position_statement": "Open Science primarily means making linguistic data usable by others so that the labor of collecting and annotating data produces shared, cumulative benefits, alongside open publication.",
+                "evidence_application_ids": [
+                  "c0b8932a-6a9b-49c0-865d-aa4a8d02ff85",
+                  "ae21d712-7941-4eae-a4e8-dba7a5f55bbc"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a17",
+                "position_statement": "Open Science primarily aims to make research fairer by giving the scientific community broad access to publications, data, software, educational resources, and participation.",
+                "evidence_application_ids": [
+                  "a0f3d39b-06dd-416f-ae7a-56f426813743",
+                  "bed4eddc-0d23-4a68-a6a7-dec33099c893"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "situated_documentation",
+            "label": "Situated and process-explicit scholarship",
+            "description": "Open Science primarily requires documenting how data, annotations, interpretations, and contextual decisions were produced, including their limits and situated character.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a19",
+                "position_statement": "Defines Open Science as rigorous documentation across planning, research, and publication that supports transparency and reuse.",
+                "evidence_application_ids": [
+                  "20f73a2c-329f-46e0-842c-9f15b7407221",
+                  "e9fcbadd-5ea0-4a5b-9e94-cb898a336589"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a26",
+                "position_statement": "Associates openness with making annotation guidance, data-selection decisions, researcher positionality, and workflow exceptions reviewable.",
+                "evidence_application_ids": [
+                  "ff1fc917-1186-4a71-b55e-c2db28e6d06b",
+                  "4f7033f4-c7c9-4def-aa9b-a9fc2fc97335",
+                  "a89e911f-0cf1-4182-8a33-b3c9692bd597",
+                  "555eb508-6401-40e8-a277-e064ea29e9be"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a13",
+                "position_statement": "Understands Open Science as collaborative knowledge building through shared tools, datasets, and experience that later work can inspect, extend, and improve.",
+                "evidence_application_ids": [
+                  "49fd618a-593b-41a9-b28d-a4bc9cce3303"
+                ]
+              }
+            ]
+          }
+        ],
+        "excluded_cases": []
+      },
+      {
+        "map_id": "map_data_access_conditions",
+        "question": "When should linguistic research data and materials be made openly available?",
+        "code_ids": [
+          "DATA_CODE_MATERIALS_AND_REPOSITORY_SHARING",
+          "HUMAN_PARTICIPANT_PRIVACY_CONSENT_AND_ANONYMIZATION",
+          "PARTIAL_AND_CONTROLLED_DATA_ACCESS",
+          "CORPUS_COPYRIGHT_AND_TOOL_TRANSPARENCY",
+          "FIELDWORK_LABOR_OWNERSHIP_AND_RELEASE_TIMING"
+        ],
+        "positions": [
+          {
+            "position_id": "maximal_feasible_sharing",
+            "label": "Share as much as feasible",
+            "description": "Data, code, recordings, and materials should generally be shared whenever they can be made available for review, reuse, and learning.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a12",
+                "position_statement": "Treats making everything feasible for review as integral to scholarship and routinely shares code, data, recordings, elicitation materials, and study resources.",
+                "evidence_application_ids": [
+                  "010ad488-eaae-46a3-935d-774870f89c80",
+                  "786915c3-0c3b-4704-9423-a965f08d1772",
+                  "f4f37eb4-4fcf-4800-80df-c6b7d69108e1",
+                  "20fa9a31-0d06-4c12-b178-955f1c9f99f8"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a21",
+                "position_statement": "Routinely shares data, scripts, supplementary materials, and manuscript versions so others can inspect or reproduce analyses.",
+                "evidence_application_ids": [
+                  "3f7f6725-6598-4b54-bf44-8771b55f5a59",
+                  "111e04dd-dc38-45b8-bf70-2c9b0890d64c",
+                  "6a6cb3c5-7563-469b-b35b-b6675f20a30a"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a23",
+                "position_statement": "Strongly favors systematic sharing of data and code to enable transparent, rigorous reanalysis and collaboration.",
+                "evidence_application_ids": [
+                  "a077bb46-11ee-4c69-a76d-a8eccb818ff5",
+                  "8af1fcd9-5021-496b-9f87-3ff71e16e6f6",
+                  "befa002a-3982-4e0f-b963-f6ae45a34850"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a07",
+                "position_statement": "Research materials should be made as visible as feasible, including questionnaires, links to data, and explanations of how data were obtained and processed.",
+                "evidence_application_ids": [
+                  "6e209e4f-2357-4b0d-a77e-4e198cceab6d",
+                  "4e89166d-8a39-49fb-b420-6d36ef6cba97"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a15",
+                "position_statement": "Collected linguistic data should be prepared for complete public accessibility so others can reuse it and benefit from the labor invested in collection and annotation.",
+                "evidence_application_ids": [
+                  "4f45911b-2c40-4170-9ac8-84d25b074c7c",
+                  "65633658-e303-4695-925d-d7b20ee0fc3a"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a22",
+                "position_statement": "Raw linguistic data should generally be made accessible in machine-readable form alongside publications so others can inspect the evidence and understand analytic decisions.",
+                "evidence_application_ids": [
+                  "5ec6b0e6-c276-4dc3-af68-976525f5c63f",
+                  "0433cdd7-ad60-4129-aa43-b74af7dd3fd3"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a26",
+                "position_statement": "Research data and the processes behind selection and annotation should be made available where possible, including documentation that exposes decisions, restrictions, and exceptions.",
+                "evidence_application_ids": [
+                  "555eb508-6401-40e8-a277-e064ea29e9be"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "selective_controlled_access",
+            "label": "Selective or controlled access",
+            "description": "Openness should be adapted to privacy, consent, multimodality, and contextual sensitivity, using transcripts, derivatives, embargoes, or restricted access where necessary.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a04",
+                "position_statement": "Supports selective openness for privacy-sensitive linguistic data, including sharing transcripts or derived measures instead of sensitive recordings.",
+                "evidence_application_ids": [
+                  "ca7b152c-2423-4ff6-a22b-90f2d3117717",
+                  "966de1df-0fd2-4381-b2b8-77136ad7c8a3",
+                  "daed68f4-4097-4506-ae24-fc2c1acb4ead"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a18",
+                "position_statement": "Treats identifiable speech, video, judgments, and clinical data as potentially unsuitable for full release, favoring scripts, materials, transcripts, or other partial access.",
+                "evidence_application_ids": [
+                  "84964cf6-bf7d-400e-afa8-5cb9131c8b5b",
+                  "ac2f258a-f4fd-4e57-8a1a-61794a58d8f7",
+                  "2b106e8a-0048-430b-8776-1721f9267330",
+                  "1e3d64d2-d6c6-406a-9e07-89ab1d0b0008"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a24",
+                "position_statement": "Supports conditional openness in human-participant and corpus research, using partial access or selective disclosure when privacy, consent, copyright, or context restrict full release.",
+                "evidence_application_ids": [
+                  "19bc5421-bce9-432d-ab0e-e6a94fbda46a",
+                  "6c4ebd8b-7c23-4dfa-bc06-57cefb6f5c4c",
+                  "50b81fbc-05eb-46b0-aaeb-c0a7ebd27e2f",
+                  "b3dfae8c-9836-4713-92b1-6e6cb68e1e78",
+                  "a3693be8-47db-4b99-8d87-2942cd2f892c"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a02",
+                "position_statement": "Data should be openly available where written materials or anonymized speech-derived text can be released, but access should be adapted to sensitivity and privacy rather than treating all data alike.",
+                "evidence_application_ids": [
+                  "6a585f99-8cb3-4503-81c1-2d43e0e614a5",
+                  "e0da13e0-0298-4c2d-ad91-d9bcb6bb64c1"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a03",
+                "position_statement": "Human-subject and ethnographic materials require context-sensitive handling because privacy, ethics, and data protection may make full release inappropriate.",
+                "evidence_application_ids": [
+                  "4f2c67ed-5a7b-43b5-832f-ac2f822b2764"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a05",
+                "position_statement": "Corpus datasets and coding should generally be shared, but participant questionnaires collected under limited consent should not be posted publicly.",
+                "evidence_application_ids": [
+                  "45804b62-3796-4c4e-a109-ab217a8c7994",
+                  "ca128f18-e254-4a93-813c-c3a85d3023fe"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a10",
+                "position_statement": "Data sharing should account for participant data and the consent procedures required when working with other people's contributions.",
+                "evidence_application_ids": [
+                  "90fb9d93-d247-4e84-8bea-8329a841af00",
+                  "abbd9f15-3476-4863-8270-93d68ee881c7"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a13",
+                "position_statement": "Where full release is not possible, controlled investigation through an institutional application or sharing only part of the dataset is an appropriate form of access.",
+                "evidence_application_ids": [
+                  "e1198be0-8565-4563-9f85-f53da031b7eb"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a17",
+                "position_statement": "Data should be shared openly where possible, but release remains conditional on data protection, personal information, project criteria, and the sensitivity of the dataset.",
+                "evidence_application_ids": [
+                  "1d9a763d-f9ea-4432-b2a4-3cff1f475731",
+                  "0b173e17-c9f5-4095-b619-b84cfe753768"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a19",
+                "position_statement": "Data should be as open as possible but as closed as necessary, with consent and restricted handling for sensitive clinical and personal data.",
+                "evidence_application_ids": [
+                  "3acb4129-6129-4ed4-988e-b11bdb6aaa64",
+                  "ddfa46a2-b0e1-4ad1-8b9f-891689cbca78",
+                  "19c43aef-3704-4966-8676-5e99992f5ab2"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a20",
+                "position_statement": "Data should be openly accessible when personal information can be protected, but identifiable or multimodal audio-video data may require alteration, partial release, or restricted access because alteration can destroy relevant linguistic features.",
+                "evidence_application_ids": [
+                  "0eef932b-c2a7-4ee1-be71-639b4997cd27",
+                  "657f039e-ea83-429e-87b1-1850949856bb"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "legal_copyright_limits",
+            "label": "Legally constrained sharing",
+            "description": "Copyright, permissions, and platform or tool restrictions can prevent release of full corpora even when reproducibility and reuse are strongly valued.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a08",
+                "position_statement": "Reports that copyright restrictions on newspaper corpora can require deletion of compiled data, blocking later access, reanalysis, and full reproducibility.",
+                "evidence_application_ids": [
+                  "6715bbdf-e8ea-461d-bf62-3de35b8790b2",
+                  "d8b26b3e-6a7d-48a8-a537-2d53f983e5a4",
+                  "f111b9b8-ed82-4633-ae02-34705ad5f87c",
+                  "86b58dec-39fe-4bb4-8d73-2e77aa91ab59"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a11",
+                "position_statement": "Shares corpus materials where copyright permits, but limits public release to annotated elements and provides fuller access on request.",
+                "evidence_application_ids": [
+                  "41ec72d7-657a-4178-bf5b-35471f5161cc",
+                  "9f05c939-c1e9-4590-ade9-ac5f0c68ca21",
+                  "2ea1432e-eb14-4686-9937-53d9eb34f9fd",
+                  "a67fd6a1-0579-42cf-add7-befdbefcadc2"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a25",
+                "position_statement": "Wants dissertation corpora to be publicly usable but identifies copyright, permissions, participant concerns, and uncertain legal entitlement as constraints.",
+                "evidence_application_ids": [
+                  "7b262cc1-d7a2-4850-9aef-79fb716659a2",
+                  "f3db8bb7-8de1-4307-9387-34b4f1a1939f",
+                  "65e0b21a-cc60-42c8-bd8f-f64f112fea66",
+                  "96e8b7f1-b5f4-4ccb-bd37-059463b820af",
+                  "049fe3db-150f-4db7-95de-bc899d2f82de"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a03",
+                "position_statement": "Corpus data should be shared as far as possible, but copyright and unstable or restricted corpus platforms can prevent release of full corpora.",
+                "evidence_application_ids": [
+                  "4f640993-bfb6-4dc3-adcf-2f404fc14041",
+                  "5e6d9834-c508-40dd-8bb0-6e9a8d7ed797"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a05",
+                "position_statement": "Sharing should also depend on whether corpus materials are proprietary and legally reproducible.",
+                "evidence_application_ids": [
+                  "5a5bbd66-6071-41e2-9a3b-705e4802323c"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a13",
+                "position_statement": "Corpus data should be shared as much as possible, but copyright can limit release to an institutional interface or partial dataset rather than downloadable full texts.",
+                "evidence_application_ids": [
+                  "e6db409e-ec91-4f2d-937e-0ca8a5eaabee",
+                  "ff4b2808-13ba-434d-9075-b97fd216c22d"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "delayed_release_for_labor",
+            "label": "Delayed release for labor and ownership",
+            "description": "Sharing may appropriately be delayed when substantial collection, transcription, annotation, or curation labor has not yet received adequate recognition or use by the original researcher.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a06",
+                "position_statement": "Sees fieldwork data as potentially shareable but recognizes that collection, transcription, and translation labor can justify retaining data until the researcher completes planned analyses.",
+                "evidence_application_ids": [
+                  "2221d77d-34f5-4cf1-a8c9-840a94395a9d",
+                  "745a0727-4c27-46ab-8854-11f06615007e",
+                  "60ac4914-cde4-49c9-9725-20fb2b8d284d"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a16",
+                "position_statement": "Recognizes community benefits from opening long-collected data but contrasts them with labor, limited career incentives, and concern that others may publish before the collector.",
+                "evidence_application_ids": [
+                  "cd2d4993-9020-4d19-8609-2cae21303a63",
+                  "265f7897-abb9-488c-acbf-053b55e2b937",
+                  "54ad4b1f-3947-4476-99ea-5fbad31de198",
+                  "0e683a11-54d5-45de-8722-3c09e7fbba91"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a09",
+                "position_statement": "Supports feasible sharing but qualifies immediate release because documentation requires labor, consent may prevent release, and others could publish from a dataset intended for the interviewee’s own project.",
+                "evidence_application_ids": [
+                  "32886988-a627-44ce-bf70-22a160f51264",
+                  "614d03e9-a2c5-4fa5-8066-e12f1edcb81f",
+                  "4202a6f5-ddfb-4576-a58e-47e2c7225c86"
+                ]
+              }
+            ]
+          }
+        ],
+        "excluded_cases": []
+      },
+      {
+        "map_id": "map_uptake_variation",
+        "question": "How is Open Science uptake distributed across linguistic subfields and research settings?",
+        "code_ids": [
+          "UPTAKE_AND_SUBDISCIPLINARY_VARIATION",
+          "DATA_INTENSIVE_AND_COMPUTATIONAL_AFFORDANCES",
+          "QUALITATIVE_APPLIED_AND_HUMANITIES_VARIATION",
+          "GENERATIONAL_AND_INSTITUTIONAL_DIFFERENCES"
+        ],
+        "positions": [
+          {
+            "position_id": "data_intensive_leaders",
+            "label": "Stronger in data-intensive fields",
+            "description": "Computational, corpus, phonetic, experimental, or quantitatively oriented settings are described as having more visible or established openness.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a02",
+                "position_statement": "Perceives relatively stronger open-access and data-sharing activity in computational linguistics, digital humanities, and corpus linguistics.",
+                "evidence_application_ids": [
+                  "6212bb54-e0e9-4dc9-8339-5ae4f7677f98",
+                  "5b32e17e-a46f-47df-8f4e-525598809dce",
+                  "09bcb39b-cfc1-434f-890a-ce3f79f4f4af"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a06",
+                "position_statement": "Perceives greater openness in phonetics and some sociolinguistic contexts than in psycholinguistics, linked to quantitative methods, visible sharing, and local advocates.",
+                "evidence_application_ids": [
+                  "6c4fa49f-5dc0-4d58-905d-f44a1f9c2876",
+                  "e638a7e4-ec75-4c9e-9917-fef7ece54fb1",
+                  "46ce00c3-902a-4f68-858c-2300d02833bb",
+                  "5c019cf5-302e-4f5d-9cd8-9fa9696d39e3"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a05",
+                "position_statement": "Describes sharing as relatively common and straightforward in research-oriented corpus linguistics using public corpora.",
+                "evidence_application_ids": [
+                  "c87b8f96-129d-4b89-94dc-17b95c44abc8",
+                  "ce4306cd-eb03-4eeb-b3f6-4a2a2577be5a"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a09",
+                "position_statement": "Phonetics and corpus linguistics are identified as comparatively active or leading areas for Open Science practices.",
+                "evidence_application_ids": [
+                  "910e9e32-b4f3-40ae-90e1-c8936d5761d7",
+                  "d64996c0-b303-4627-a6b5-c793eff5e8e7"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a11",
+                "position_statement": "Data and materials sharing appears relatively widespread in the participant's research environment, especially for data-oriented studies, while preregistration is less common.",
+                "evidence_application_ids": [
+                  "a88f8cb7-a12e-4d65-a230-04632d24dbcc",
+                  "b699d083-aa5e-46bf-bcc7-71dfa95b475f",
+                  "33406b37-fd64-4d49-807c-e1be54dee32f"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a16",
+                "position_statement": "Corpus linguistics is described as relatively more open because corpora are intended for community use and data sharing is more established there.",
+                "evidence_application_ids": [
+                  "87f20e90-7c9a-4ea8-bb31-7501a0fce308",
+                  "d400de64-20b9-43c0-8e30-78bdb4b7fd9d"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a18",
+                "position_statement": "In the participant's subfield, especially psycholinguistic and experimental settings, supplementary materials and analysis scripts are described as very common, with preregistration encouraged locally.",
+                "evidence_application_ids": [
+                  "d2cedfe7-9c01-465e-a9f3-3b8e213f1950",
+                  "d63dd5a6-c004-472b-8bd3-f1b0f50cdfc2"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "lower_in_qualitative_applied_work",
+            "label": "Lower or less visible in qualitative and applied work",
+            "description": "Qualitative, applied, humanities-adjacent, and language-assessment settings are described as having less visible or less established uptake, often because data and methods differ.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a03",
+                "position_statement": "Contrasts reproducibility-oriented quantitative, experimental, and corpus work with ethnographic and other human-subject research requiring different practices.",
+                "evidence_application_ids": [
+                  "c47ac861-e533-4f08-94eb-b5ae2aeb29df",
+                  "93fd3454-2232-43af-8dec-db9b04723af8",
+                  "4f2c67ed-5a7b-43b5-832f-ac2f822b2764"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a04",
+                "position_statement": "Perceives Open Science as more established in computational linguistics and less established in qualitative work and language assessment.",
+                "evidence_application_ids": [
+                  "aeabda64-c2e2-451c-ba98-2a5740c898e1",
+                  "dd25a9c3-6ac7-4181-88e2-11acc98b1841",
+                  "71b66b34-7f22-410e-a590-128e2b1f9c19"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a17",
+                "position_statement": "Associates humanities work with costly monographs and less recognition of shareable data, while seeing stronger data and citizen-science affordances in digital humanities.",
+                "evidence_application_ids": [
+                  "9f28822e-fdc6-4147-932c-112df9631287",
+                  "e9576131-22dd-45b7-9934-8f9e189817b9",
+                  "b6220f32-ec78-4484-933e-cbc0e0438938"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a08",
+                "position_statement": "The case associates openness with disciplinary settings where collaboration and shared materials are easier to recognize, while humanities-oriented hiring and authorship norms make broader uptake more difficult.",
+                "evidence_application_ids": [
+                  "5282afb6-edb3-4519-93c5-81480e12a266",
+                  "851be6fd-7b18-4691-84d6-ca4d9d5d324f"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "broadly_low_or_limited",
+            "label": "Limited uptake overall",
+            "description": "Uptake is characterized as generally low, partial, or not yet widespread rather than concentrated in a clearly bounded subfield contrast.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a10",
+                "position_statement": "Perceives uptake in linguistics as still limited despite some recent availability of data, open-access articles, and shared materials.",
+                "evidence_application_ids": [
+                  "63821952-649c-46bf-82c1-b80cd605eb30",
+                  "d851c724-de4f-463a-b8db-a0a7810669bd",
+                  "21363582-34ec-4df5-be2a-ed0483a95105",
+                  "86b8879b-0e38-444a-8e25-ebe1519a0e12",
+                  "674d9a27-8b54-45c3-8451-e1e6cc2eee1f"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a15",
+                "position_statement": "Perceives open data and publication as central but not yet widespread in the contexts familiar to them.",
+                "evidence_application_ids": [
+                  "ae21d712-7941-4eae-a4e8-dba7a5f55bbc",
+                  "43eadced-bbf7-46b4-9f8f-77663a982829",
+                  "65475051-8365-4592-aa2a-7cfe692846c6",
+                  "e34189c7-dc58-40c3-a3fb-b122a5fe5a22",
+                  "b655ca54-23ca-441b-ac9e-31e2b594cc02"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a26",
+                "position_statement": "Characterizes Open Science practices in linguistics as insufficiently known, practiced, discussed, and incorporated into courses, while qualifying this as a subjective assessment.",
+                "evidence_application_ids": [
+                  "f256e71e-d7aa-42ac-9a34-78142147c3a1",
+                  "6f8ea36d-2748-4d61-905f-a1c6051e2703",
+                  "8b0a6493-d0f6-4c5e-836b-c9b68c226427",
+                  "bdcca03a-a736-49aa-89f8-b4a010bcc0d0"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a12",
+                "position_statement": "The participant characterizes linguistics as generally not very open because materials are often unavailable, while acknowledging that younger researchers and easily shareable data types may be more receptive.",
+                "evidence_application_ids": [
+                  "f0f6df2c-22bb-455a-9d38-29d310102f90",
+                  "6948ef72-420a-47d5-9914-205cee0b47af"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a16",
+                "position_statement": "Despite stronger pockets, much of linguistics remains only partially open and lacks widespread data publication or structured preprint access.",
+                "evidence_application_ids": [
+                  "da95a401-0d25-457c-b177-f1651c2b6cad",
+                  "a972bd0d-0ba7-43ad-8f7e-31462888ce81"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a20",
+                "position_statement": "Based on the participant's experience, open access to articles, datasets, and scripts is generally uncommon across the field.",
+                "evidence_application_ids": [
+                  "5c0ff3c2-eade-4d73-a9d2-db0e99f618f9"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "heterogeneous_no_single_prescription",
+            "label": "Too heterogeneous for one pattern",
+            "description": "Linguistics is treated as too varied for a single uptake assessment or disciplinary prescription; applicability depends on data type, infrastructure, and local practices.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a23",
+                "position_statement": "Considers linguistics too heterogeneous for one disciplinary prescription and calls for field-specific repositories, metadata, categorization, and interoperable data practices.",
+                "evidence_application_ids": [
+                  "7c771af6-8ae3-471e-b02d-44693505346c",
+                  "eb937aaa-f6d1-4fb6-8906-f4c390c9f431",
+                  "ca83a377-7ab6-4eb7-b4d5-fc5370550289",
+                  "bdaab1bb-5902-47ec-840b-d2af48066c1a",
+                  "93a698c8-6ef7-4078-87ec-37f817c0bd5a"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a13",
+                "position_statement": "Initially associates lower uptake with humanities-adjacent or qualitative areas but qualifies the assessment and links differences to disciplinary connections and copyright conditions.",
+                "evidence_application_ids": [
+                  "c440fcbf-4bea-40b2-9b66-3d78bb94765d",
+                  "02ab1e49-1109-4bf5-8830-2bad61b7edf4"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a19",
+                "position_statement": "Treats uptake and appropriate practice as subdiscipline-specific, with different expectations for psycholinguistics, data types, and adjacent disciplinary traditions.",
+                "evidence_application_ids": [
+                  "e9bb965e-46a8-4930-ba1a-96317112d5c1",
+                  "a1cc580e-6dd2-424e-bd24-e6555063a17c",
+                  "0327b0ab-8c35-43f7-ab88-81152fcdbb61",
+                  "052b7b2b-7b9a-44fb-878d-6df6512b7292",
+                  "80826915-d268-4fe8-8f34-9709cee06e49",
+                  "4291338f-3001-46af-985f-6045296e7cff",
+                  "c45bee5e-b4bc-4d78-9596-71f76d673770"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a07",
+                "position_statement": "Uptake varies primarily by university, institute, curriculum, and local research focus; data-oriented settings make openness more visible, but the case does not treat one subfield pattern as universal.",
+                "evidence_application_ids": [
+                  "71ce73af-1ef9-4bd0-8d21-86bd2bc6fa9a",
+                  "2fd98531-1f51-4279-a005-e727152eb974"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a21",
+                "position_statement": "Uptake is distributed unevenly through active individuals and research clusters, with pockets of strong practice but proper data publication remaining rare overall.",
+                "evidence_application_ids": [
+                  "25de42d1-e473-4603-87ea-5185a69d30c2",
+                  "60656887-0c8f-4375-9c30-7e5264ce8171"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a24",
+                "position_statement": "The participant describes uptake as dependent on subject area and data type, with open-science discussion advancing locally but without a single field-wide pattern.",
+                "evidence_application_ids": [
+                  "67b4515f-d8aa-4028-8a9c-16a808925cec",
+                  "6c4ebd8b-7c23-4dfa-bc06-57cefb6f5c4c"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a25",
+                "position_statement": "The participant sees sharing as relatively frequent in some small, qualitatively collected corpus settings, but does not generalize that pattern across linguistics.",
+                "evidence_application_ids": [
+                  "1fe5f424-cb45-40d5-a4d7-01243f60b0f1"
+                ]
+              }
+            ]
+          }
+        ],
+        "excluded_cases": [
+          {
+            "document_id": "open-science-interview-a14",
+            "reason": "The candidate evidence offers only speculative comparison about possible openness in theoretical versus cognitive or neural domains and does not establish a supported assessment of uptake distribution."
+          }
+        ]
+      },
+      {
+        "map_id": "map_uptake_interventions",
+        "question": "What kinds of interventions do participants see as most likely to expand Open Science uptake?",
+        "code_ids": [
+          "MANDATES_INCENTIVES_AND_FUNDING_ALIGNMENT",
+          "TRAINING_MENTORSHIP_AND_LOW_THRESHOLD_OUTREACH",
+          "SUPPORTIVE_CULTURE_AND_VISIBLE_MODELING",
+          "FORMAL_TRAINING_LIBRARY_AND_CURRICULAR_PATHWAYS",
+          "PEERS_MENTORS_AND_LOCAL_NETWORKS"
+        ],
+        "positions": [
+          {
+            "position_id": "requirements_incentives_resources",
+            "label": "Requirements with incentives and resources",
+            "description": "Adoption should be normalized through publication or funder requirements paired with funding, recognition, technical help, or other accommodations.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a03",
+                "position_statement": "Favors making data and code sharing an expected publication practice while pairing accountability with technical literacy and education.",
+                "evidence_application_ids": [
+                  "17c2e672-80ce-44ba-a4d1-4b2cd15db6bf",
+                  "c9c396d1-344d-424a-9bec-7d5fa72750e9",
+                  "70c372ad-cebf-4260-b4bd-1884c1ebfa80"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a12",
+                "position_statement": "Attributes low uptake mainly to inertia and weak incentives and supports conditional sharing requirements from conferences and publishers.",
+                "evidence_application_ids": [
+                  "f0f6df2c-22bb-455a-9d38-29d310102f90",
+                  "80128947-c2be-4e27-be6c-14cefc6bface",
+                  "766a5d9f-cecd-41da-827b-5931bcb9bd3c"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a18",
+                "position_statement": "Endorses mandatory Open Science supported by incentives and funds, while warning that time pressure may reduce practice to minimum compliance.",
+                "evidence_application_ids": [
+                  "cb872dc8-119b-4282-814e-1fd310136eb8",
+                  "1e260bb5-a3a8-4e01-9b22-7f28782a9de9",
+                  "da6cf65a-5c17-4b34-9e08-47565da0e96d",
+                  "2ce97324-237e-44c2-846c-f89b351429e7",
+                  "5ed9ca07-478c-4b4c-a76d-0e51ab6e6c9b"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a02",
+                "position_statement": "Uptake is most likely to expand when funders and publishers require openness while providing dedicated funding, especially for publication costs such as books.",
+                "evidence_application_ids": [
+                  "52b92a76-f16e-48fa-8427-b11f97bde56e",
+                  "7816d685-3551-4077-b363-78df278edb2f"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a11",
+                "position_statement": "Journal requirements and top-down accountability are seen as necessary complements to bottom-up community support.",
+                "evidence_application_ids": [
+                  "c212db22-15d4-4a8f-a519-eb49eda9344b"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a16",
+                "position_statement": "Journal-level expectations, structured publication of data and code, and incentives that recognize researchers' labor are identified as the strongest expansion mechanisms.",
+                "evidence_application_ids": [
+                  "3c967f74-c9f0-4784-ad9d-be0152fef030",
+                  "54ad4b1f-3947-4476-99ea-5fbad31de198",
+                  "02bda7d9-6622-4ab2-a827-27dba3ac1850"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a19",
+                "position_statement": "Mandatory publication expectations paired with recognition and protection against time, legal, and career risks are presented as the most effective way to expand uptake.",
+                "evidence_application_ids": [
+                  "e9754418-ac63-4807-ac04-85691e4560de",
+                  "64512768-28fd-4644-b0c8-862dc1eba5c9"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a21",
+                "position_statement": "Uptake is most likely to expand when journals and evaluation systems require or reward sharing and recognize it as scholarly quality rather than optional idealism.",
+                "evidence_application_ids": [
+                  "13378fab-3854-4a18-ba6d-bc168ea19844",
+                  "6f1c0220-9874-425c-b4d8-40586cde10d6"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a22",
+                "position_statement": "Expansion requires publisher and state support for hosting raw data and financing accessible publication, combined with practical technical infrastructure.",
+                "evidence_application_ids": [
+                  "f43d010e-0431-4b6f-8e7d-eb50d450977f",
+                  "3df9de28-b4ee-4be8-8fc4-77d1b0db2391"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "curricular_and_practical_training",
+            "label": "Early curricular and practical training",
+            "description": "The primary route is formal early exposure, hands-on workshops, accessible guidance, and practical support before time pressures and established habits intensify.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a10",
+                "position_statement": "Advocates introducing Open Science early in linguistics education with accessible lectures and hands-on workshops covering platforms, sharing decisions, and consent.",
+                "evidence_application_ids": [
+                  "dd667ea1-5cee-4a2a-b985-2dbe403b4bbc",
+                  "265ca38a-710a-4589-8491-50854e22c4a5",
+                  "d43d3d17-ea81-4c82-9070-68521a7cff18",
+                  "d4658637-69f8-431c-a919-2d5f319ba58b",
+                  "90fb9d93-d247-4e84-8bea-8329a841af00",
+                  "c54c30e6-f9bb-4d59-aca1-25ec54f565b8"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a06",
+                "position_statement": "Favors integrating Open Science into master's-level or statistics teaching, potentially as a required component, before PhD time pressures intensify.",
+                "evidence_application_ids": [
+                  "6c617b41-7f7a-48ea-9032-3fd5385daeac",
+                  "dff01e2c-1992-4cf8-9be5-87b61c1ac046",
+                  "6a7eade9-44e8-4bd9-8280-7ce305b704ff",
+                  "2d8a3de1-8db5-461f-810a-a9036f936645"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a26",
+                "position_statement": "Prioritizes bottom-up group work, courses, small projects, and demonstrations of benefits, with supportive policies as a complement.",
+                "evidence_application_ids": [
+                  "3ed31275-6505-463b-98f2-246623158a70",
+                  "c21a1459-d3b9-4ee5-ac55-ad32e4f29431",
+                  "3e1b086b-dfe1-4802-b2b3-fa8802893f29",
+                  "19349d63-a374-4f8e-a8bf-c3ce77924f5c"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a07",
+                "position_statement": "Early curricular exposure and hands-on workshops for students and supervisors are seen as the main route to making open practices familiar and usable.",
+                "evidence_application_ids": [
+                  "ae221cb8-6c69-4992-bc51-1579c82a650d",
+                  "f5569cba-4100-4e0a-aa9a-a38490da8abb"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a20",
+                "position_statement": "The participant prioritizes workshops and courses beginning at bachelor's or master's level, with continued awareness-building later in academic careers.",
+                "evidence_application_ids": [
+                  "9267e0ae-927e-4c88-b71e-c7fdbf1c27a3"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "visible_modeling_and_networks",
+            "label": "Visible modeling and peer networks",
+            "description": "Uptake is expected to grow through respected researchers, supervisors, peers, editors, conferences, and visible examples of simple, useful open practices.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a09",
+                "position_statement": "Favors incremental encouragement and visible modeling through journal guidance, editorials, repository links, and optional supplementary-material infrastructure.",
+                "evidence_application_ids": [
+                  "15c7d8c9-ba08-47e6-be0b-0c56a275df60",
+                  "ea05fb4a-845a-40e5-988e-542cd7da1caa",
+                  "2db2d609-cf42-4472-8260-883c26fc4588",
+                  "c6e3b25e-04df-43fb-a6eb-dcdb5faf9f79",
+                  "05a8200a-bf4c-46d0-b7e1-aae829a635cb",
+                  "034d4ad2-07ad-4812-856d-6edda6292bf1"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a17",
+                "position_statement": "Calls for visible tools and repositories, conference networking, respected researchers’ advocacy, and early-career encouragement by professors.",
+                "evidence_application_ids": [
+                  "391a2f04-31a2-433e-a174-887aa87d38a0",
+                  "308fefab-6ccf-48c5-99bf-e0e384153e82",
+                  "52dc2875-e009-4d37-bebc-b7fc34eb719e",
+                  "12ee19b2-6710-4d0f-b92a-97ed12769620",
+                  "3019a0c7-2ff0-423a-9acd-df6f86ce8b86",
+                  "2b2c306c-8fc3-4bf6-8d9c-80ee73945543"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a13",
+                "position_statement": "Calls for visible examples, journal and editor involvement, training, cross-institution mentorship, supportive communication, and explicit tool documentation.",
+                "evidence_application_ids": [
+                  "ee1c3d6a-caaa-4845-b5fc-661fbc500026",
+                  "0bf4fcc2-2672-4315-9e7b-b7450ca921d0",
+                  "96666a6f-d59c-4c5c-aa84-e2c04c00223e",
+                  "cea8f364-3561-4b86-b64c-88e43b6d0a51",
+                  "b790aa72-8830-4c31-aa0a-d887ae77747b",
+                  "20f16f9f-2951-429d-9e0f-a75cdb7936c3"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a04",
+                "position_statement": "Uptake is likely to grow through visible examples, peer networks, and local communities that demonstrate the practical benefits of open practices and normalize them.",
+                "evidence_application_ids": [
+                  "4b7aa415-8df9-4c63-af4f-808abd5ca103",
+                  "a32f09c7-6bd0-45ab-9544-fff9144dac07",
+                  "1e5faece-c422-49ab-aa4a-d5e4dcabaacd"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a08",
+                "position_statement": "The participant points toward local networks and peer assistance as practical ways to share methods and reusable resources in a field with limited centralized infrastructure.",
+                "evidence_application_ids": [
+                  "2eb83e22-e975-47a9-8e73-8601d4ca7cf7"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a11",
+                "position_statement": "Research groups, peers, conferences, and visible community discussion are also treated as important routes for learning and normalization.",
+                "evidence_application_ids": [
+                  "586f9383-1590-4846-9215-2ac29707213f",
+                  "ded081e2-3ed4-4b55-a459-553bb79d5c49"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a14",
+                "position_statement": "The participant sees public-value arguments and visible communication of the benefits of accessibility as the most plausible way to persuade wider audiences.",
+                "evidence_application_ids": [
+                  "b5e5d4f3-f70a-4ca8-8bc0-82e6272470a8"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a23",
+                "position_statement": "Visible senior researchers, public discussion, and examples that show openness in practice are seen as important for turning shared intentions into systematic habits.",
+                "evidence_application_ids": [
+                  "7e2f0a93-dd2b-4f30-989e-8d89e35c8858",
+                  "8777ba18-fe0f-4233-a30e-4775703eda8c",
+                  "1715cf90-76b0-4763-82f9-42c538c9d30d"
+                ]
+              }
+            ]
+          },
+          {
+            "position_id": "locally_supported_low_threshold",
+            "label": "Locally supported, low-threshold participation",
+            "description": "Broad uptake depends on accessible infrastructure, paid or local mentors, practical help, and support that reduces technical, legal, time, and communication barriers.",
+            "members": [
+              {
+                "document_id": "open-science-interview-a05",
+                "position_statement": "Favors locally supported, paid data-skilled mentors or advocates alongside publication-pipeline encouragement because time, technical capacity, and uneven training impede participation.",
+                "evidence_application_ids": [
+                  "377c3894-e7fb-4250-a764-6bbd7c93bae4",
+                  "6faf13da-fe90-40ef-9a1a-77c09cb630db",
+                  "ee31c2d0-4bfd-451b-b963-89164c852f6a",
+                  "71d5c849-9108-48de-8e83-503f6de6e1da"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a15",
+                "position_statement": "Favors easy-to-use platforms, team-based support, tool learning, long-term-benefit awareness, and institutional financial support for open publications and books.",
+                "evidence_application_ids": [
+                  "3f74400b-05fd-498f-a43b-5f322c2877e2",
+                  "b190680f-9980-4ad4-8055-8d34dafbf721",
+                  "f4213730-6330-4003-9a6a-0263d29bd361",
+                  "9d0bc5a5-b7f7-4b08-9e90-6ab67f99e066",
+                  "7dbd2b6d-0951-4cec-a131-6b902b3a51e7",
+                  "6a6deeeb-90ab-4c1a-a4e2-ccc4913cf717",
+                  "5bb98e04-d18c-4b4d-9565-06e07ebbc686"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a24",
+                "position_statement": "Favors continued community discussion, accessible forums, and libraries and publishing channels as outreach routes for practical Open Science support.",
+                "evidence_application_ids": [
+                  "7be8de69-778e-406e-9136-b51ef4999ebc",
+                  "25f5858d-919c-4a05-aeb8-bc73ae1a8615",
+                  "25e4a30f-ffc3-41e9-bbf3-013882211993",
+                  "5fabb4f7-b63e-4c09-8278-de05b8ff6a07",
+                  "067f7173-c8f8-45f0-8dad-3bb7401a9706",
+                  "ef1f89b8-f898-4518-8860-f5d5a6255820",
+                  "8d614291-1fce-4b47-b415-3b89e8199960"
+                ]
+              },
+              {
+                "document_id": "open-science-interview-a25",
+                "position_statement": "Qualified legal guidance translated into publicly available, field-specific guidelines is identified as a low-threshold intervention for reducing legal and consent barriers to sharing.",
+                "evidence_application_ids": [
+                  "30d3b8aa-1109-4a3f-8f07-5e3ca017c6d4"
+                ]
+              }
+            ]
+          }
+        ],
+        "excluded_cases": []
+      }
+    ]
+  }
+}

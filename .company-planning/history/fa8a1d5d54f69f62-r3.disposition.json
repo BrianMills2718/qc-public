@@ -1,0 +1,15 @@
+{
+  "archived_cursor_path": ".company-planning/history/fa8a1d5d54f69f62-r3.json",
+  "archived_cursor_sha256": "12b0822058b1624081072c800eab8aaebf1ca1bfb08d222e8f24a04cce47fecb",
+  "cursor_id": "fomc-exhaustive-reset-20260915",
+  "cursor_revision": 3,
+  "cursor_sha256": "12b0822058b1624081072c800eab8aaebf1ca1bfb08d222e8f24a04cce47fecb",
+  "disposition": "superseded",
+  "management_worktree": "/home/brian/code/qualitative_coding/worktrees/fix/fomc-exhaustive-preflight",
+  "operation": "retire",
+  "operator_session_id": "codex:01a0a7df-8b82-7b91-ae4d-5123243350ab",
+  "reason": "Execution must transfer to the FOMC repository claim to read the frozen corpus.",
+  "record_type": "plan_execution_disposition_receipt",
+  "schema_version": "1.0",
+  "successor_ref": "fomc-2008-synthesis:thematic-rerun"
+}

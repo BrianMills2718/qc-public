@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.scifact_d7_public_comparator_adapter_summary",
+  "source": {
+    "repository_commit": "68b98a56d93e0f9da0d2aab4e6c3294699a0f72e",
+    "corpus_jsonl_sha256": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+    "claims_dev_jsonl_sha256": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217"
+  },
+  "selection": {
+    "rule": "all public-development claims with at least one CONTRADICT rationale",
+    "document_count": 5183,
+    "segment_count": 45952,
+    "development_claim_count": 300,
+    "contradiction_claim_count": 64,
+    "contradiction_pair_count": 71,
+    "contradiction_rationale_count": 122,
+    "contrary_evidence_count": 131
+  },
+  "outputs": {
+    "split": "public_comparator",
+    "validator_passed": true,
+    "all_segment_spans_round_trip": true,
+    "all_gold_spans_round_trip": true,
+    "gold_answers_present_in_state": false,
+    "project_state_sha256": "fefe8b87e8ac55c00d7933e1ef4f676a973b0a3091fe7ce048a4c74fd30652ce",
+    "corpus_sha256": "d166c06ad8fa1e9f01c5a1ae2e6123f775e362ee5191b7e27786bf8a313362d2",
+    "local_file_sha256": {
+      "d7_gold.json": "73730d9607d89ec07fd1c62416d92feab6d80b89963c700f0d1eb8674f8985cd",
+      "projects/scifact-d7-public-comparator-v1.json": "e22f92c5d095c1082f43788f06200a678961f1797eba51f6d7ae48fe5e7bae8f",
+      "source_manifest.json": "ce5d405e8e583516fc1ca8c5ae417b815e8b7dc61f462acda329c758c03bf201"
+    },
+    "clean_rebuild_byte_identical": true
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_text_committed": false,
+    "claim_text_committed": false,
+    "per_anchor_gold_committed": false,
+    "generated_project_state_committed": false
+  },
+  "claims": {
+    "retrieval_score": false,
+    "held_out": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "source_state_sha256": "c2d2f7caad36e97609b021eb23c16dfedf420489728427189b04e3a9f81e01a9",
+  "analytic_goal_sha256": "cea8652e22b7b2d6a214dfb8b44dfd487d2009d3079cb25a67c10c96460f1f24",
+  "source_analytic_depth_sha256": "db188d56a9e9438eba13ad83beee7606bee14cd1c8b9942b0899ac3f840466e9",
+  "source_participant_typology_sha256": "2a338de7e6ab0623b9b4171ca083f2e77e867dea956f3c6e39b4b37e423379db",
+  "source_relationship_audit_sha256": "17f7f4c295ce79937f01ccf58561a9224e18f08886949f52afa3d6a95ef14ab5",
+  "run": {
+    "generation_mode": "deterministic_recovery",
+    "model_name": "accepted-semantic-recovery",
+    "reasoning_effort": "not_applicable",
+    "trace_id": "qualitative_coding/demo/candidate-grounded-theory-recovery-v1",
+    "logical_call_id": "no-live-call",
+    "prompt_revision": "accepted-semantic-recovery-v1",
+    "repair_note": "Integrated only previously accepted concept, mechanism, contrast, and exact evidence objects after live producer reference validation failed."
+  },
+  "proposal": {
+    "title": "Making openness workable: a candidate theory of situated adoption",
+    "central_process": "Researchers translate broad commitments to openness into practices that are feasible, legitimate, and useful within their local research conditions.",
+    "theory_in_one_sentence": "Open practice becomes sustainable when learning, local exemplars, and public-value motivation build capability, while researchers adapt disclosure to ethical, legal, disciplinary, labor, and risk conditions so shared materials remain genuinely reviewable.",
+    "categories": [
+      {
+        "name": "Conditional and situated openness",
+        "is_core": true,
+        "definition": "Openness is enacted as the most informative permissible form of access, documentation, or sharing rather than as universal immediate disclosure.",
+        "explanatory_role": "Integrates normative commitments with ethical, legal, disciplinary, and practical conditions.",
+        "properties": [
+          "Permissible layer of disclosure",
+          "Adaptation to data and method"
+        ],
+        "dimensions": [
+          "Public release to controlled or derived access",
+          "Uniform to situated practice"
+        ],
+        "evidence_application_ids": [
+          "2d4c0358-34cf-4cc3-92f3-34508529c5de",
+          "54175d09-a753-4b68-85bb-83111f0c84a8",
+          "8ead95a3-7ac2-4aeb-a26b-dc4cca57d391",
+          "c0bd88a5-c337-40c5-8883-8b5bd2e38d41"
+        ]
+      },
+      {
+        "name": "Practical awareness through learning",
+        "is_core": false,
+        "definition": "Researchers encounter open practices through workshops, courses, libraries, or self-directed learning. Participants learn what open practices involve and how to implement them; awareness develops incrementally through workshops, coursework, and online resources.",
+        "explanatory_role": "Awareness becomes a pathway into implementation, although limited prior instruction can leave technical competence incomplete.",
+        "properties": [
+          "Accessible instruction and opportunities to observe or practice relevant tools and concepts.",
+          "They begin using repositories, open data, accessible outputs, or more transparent methods."
+        ],
+        "dimensions": [
+          "Formal exposure may arrive late in training.",
+          "Awareness does not itself ensure competent implementation."
+        ],
+        "evidence_application_ids": [
+          "a59a4fac-6b9e-41f4-8673-8de1bfc8bb9f",
+          "f6b528a6-58d9-4744-82c5-75635f7048af",
+          "6c617b41-7f7a-48ea-9032-3fd5385daeac",
+          "8266f3a2-aa76-4b7d-953a-50c40401d178",
+          "6e42f81e-abc7-492e-9dd0-54584ddf4ddc"
+        ]
+      },
+      {
+        "name": "Social normalization through exemplars",
+        "is_core": false,
+        "definition": "Researchers work within departments, collaborations, conferences, or review networks where others display open practices. Participants infer how open practice is done by discussing it, observing others, and adapting examples they find useful; encouragement can also reduce reluctance.",
+        "explanatory_role": "Local networks can broaden uptake beyond already committed advocates.",
+        "properties": [
+          "Trusted peers, mentors, research-group norms, and visible examples of shared data, code, or materials.",
+          "They create repositories, share materials, or incorporate open practices into their own work."
+        ],
+        "dimensions": [
+          "Effects depend on access to knowledgeable exemplars.",
+          "Lack of supervision or review can leave participants unsure whether implementation is correct.",
+          "Some researchers act independently despite unaware supervisors."
+        ],
+        "evidence_application_ids": [
+          "ee31c2d0-4bfd-451b-b963-89164c852f6a",
+          "70518c5b-7e66-4b7b-a6cb-179ef59e796f",
+          "1392d4fd-30cf-443b-9081-56a2a6b82ab6",
+          "494f9979-3a5d-4f02-be6d-133fabea6113"
+        ]
+      },
+      {
+        "name": "Public-value motivation",
+        "is_core": false,
+        "definition": "Researchers interpret openness as transparency, accessibility, knowledge sharing, or correcting unequal access to scholarship. Seeing openness as a public and reciprocal good makes sharing appear integral to the purpose of academic work rather than merely an administrative requirement.",
+        "explanatory_role": "Conceptual clarity can motivate broader accessibility and public value.",
+        "properties": [
+          "A normative understanding that open outputs benefit under-resourced researchers, students, collaborators, or the public.",
+          "Researchers publish outputs openly, explain research beyond academic audiences, or make data reusable where possible."
+        ],
+        "dimensions": [
+          "Open does not mean immediate or universal disclosure.",
+          "Privacy, ethics, legal constraints, and unequal incentives limit what can be shared."
+        ],
+        "evidence_application_ids": [
+          "7d971bfa-4220-46bc-a2fd-609c2aa29bf4",
+          "c0b8932a-6a9b-49c0-865d-aa4a8d02ff85",
+          "5b9bca54-ec0f-4006-bbcb-ff80527e8c0c",
+          "d399f9ac-f215-4030-b70c-63134cd83423",
+          "4ff21f3a-7eeb-4aeb-94cf-11a30d722e49",
+          "0e683a11-54d5-45de-8722-3c09e7fbba91"
+        ]
+      },
+      {
+        "name": "Capacity, labor, and risk calculus",
+        "is_core": false,
+        "definition": "Researchers are under time pressure and must prepare, document, anonymize, and legally assess data, code, and materials. Extra preparation competes with publication demands; fear of criticism, appropriation, privacy breaches, or legal consequences makes non-sharing the lower-cost and safer option.",
+        "explanatory_role": "Implementation remains below participants' stated commitment to openness.",
+        "properties": [
+          "Insufficient time, technical capacity, curation labor, incentives, or confidence about legal and reputational risks.",
+          "Researchers delay deposits, share only partially, or omit documentation and materials."
+        ],
+        "dimensions": [
+          "Mandatory requirements or institutional support may counteract these barriers.",
+          "Fieldwork, clinical, multimodal, and other sensitive data require stronger restrictions."
+        ],
+        "evidence_application_ids": [
+          "5026f62c-d107-40b6-a207-6d7fe2db4ebe",
+          "4202a6f5-ddfb-4576-a58e-47e2c7225c86",
+          "54d68cea-e5d2-4708-8641-3145b200f733",
+          "587645cb-e4fa-415c-95a0-704302487e58",
+          "bc5f86a4-9042-4c67-a844-dfe2c04de4f4",
+          "88236911-871d-4889-8470-d51c9015f18c"
+        ]
+      },
+      {
+        "name": "Reviewability through documented sharing",
+        "is_core": false,
+        "definition": "Reviewers or researchers can inspect shared datasets, scripts, methods, or experimental materials relevant to their work. Access lets reviewers identify coding or methodological problems, reproduce analyses, learn from implementation choices, and reuse resources.",
+        "explanatory_role": "Sharing improves reviewability, reproducibility, learning, and potential reuse.",
+        "properties": [
+          "Publicly accessible and sufficiently documented materials that permit inspection or reanalysis.",
+          "Reviewers provide corrective feedback, authors revise analyses, and other researchers can implement or extend the work."
+        ],
+        "dimensions": [
+          "Benefits depend on documentation quality and users having time and substantive relevance.",
+          "Some tools conceal their processing and are not fully inspectable.",
+          "Sensitive materials may only be shareable in restricted or partial form."
+        ],
+        "evidence_application_ids": [
+          "a4d6fa3b-1f8d-4cf6-a8e0-0ac4e7048178",
+          "331d2722-3d8c-475f-b5a3-c90f1a1fc5e7",
+          "6fe5d9d2-2b60-4964-8188-c280a58038ca",
+          "128a3995-2027-4d00-984c-341aa7e2786e",
+          "54175d09-a753-4b68-85bb-83111f0c84a8",
+          "54d68cea-e5d2-4708-8641-3145b200f733"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "source_category": "Practical awareness through learning",
+        "relation_type": "enables",
+        "target_category": "Conditional and situated openness",
+        "explanation": "Participants learn what open practices involve and how to implement them; awareness develops incrementally through workshops, coursework, and online resources.",
+        "scope_conditions": [
+          "Formal exposure may arrive late in training.",
+          "Awareness does not itself ensure competent implementation."
+        ],
+        "supporting_application_ids": [
+          "a59a4fac-6b9e-41f4-8673-8de1bfc8bb9f",
+          "f6b528a6-58d9-4744-82c5-75635f7048af",
+          "6c617b41-7f7a-48ea-9032-3fd5385daeac"
+        ],
+        "qualifying_application_ids": [
+          "8266f3a2-aa76-4b7d-953a-50c40401d178",
+          "6e42f81e-abc7-492e-9dd0-54584ddf4ddc"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "source_category": "Social normalization through exemplars",
+        "relation_type": "enables",
+        "target_category": "Conditional and situated openness",
+        "explanation": "Participants infer how open practice is done by discussing it, observing others, and adapting examples they find useful; encouragement can also reduce reluctance.",
+        "scope_conditions": [
+          "Effects depend on access to knowledgeable exemplars.",
+          "Lack of supervision or review can leave participants unsure whether implementation is correct.",
+          "Some researchers act independently despite unaware supervisors."
+        ],
+        "supporting_application_ids": [
+          "ee31c2d0-4bfd-451b-b963-89164c852f6a",
+          "70518c5b-7e66-4b7b-a6cb-179ef59e796f",
+          "1392d4fd-30cf-443b-9081-56a2a6b82ab6"
+        ],
+        "qualifying_application_ids": [
+          "494f9979-3a5d-4f02-be6d-133fabea6113"
+        ],
+        "contradictory_application_ids": [
+          "d3dfa1e2-2496-4b63-ac41-8106b829505e"
+        ]
+      },
+      {
+        "source_category": "Public-value motivation",
+        "relation_type": "enables",
+        "target_category": "Conditional and situated openness",
+        "explanation": "Seeing openness as a public and reciprocal good makes sharing appear integral to the purpose of academic work rather than merely an administrative requirement.",
+        "scope_conditions": [
+          "Open does not mean immediate or universal disclosure.",
+          "Privacy, ethics, legal constraints, and unequal incentives limit what can be shared."
+        ],
+        "supporting_application_ids": [
+          "7d971bfa-4220-46bc-a2fd-609c2aa29bf4",
+          "c0b8932a-6a9b-49c0-865d-aa4a8d02ff85",
+          "5b9bca54-ec0f-4006-bbcb-ff80527e8c0c"
+        ],
+        "qualifying_application_ids": [
+          "d399f9ac-f215-4030-b70c-63134cd83423",
+          "4ff21f3a-7eeb-4aeb-94cf-11a30d722e49",
+          "0e683a11-54d5-45de-8722-3c09e7fbba91"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "source_category": "Capacity, labor, and risk calculus",
+        "relation_type": "constrains",
+        "target_category": "Conditional and situated openness",
+        "explanation": "Extra preparation competes with publication demands; fear of criticism, appropriation, privacy breaches, or legal consequences makes non-sharing the lower-cost and safer option.",
+        "scope_conditions": [
+          "Mandatory requirements or institutional support may counteract these barriers.",
+          "Fieldwork, clinical, multimodal, and other sensitive data require stronger restrictions."
+        ],
+        "supporting_application_ids": [
+          "5026f62c-d107-40b6-a207-6d7fe2db4ebe",
+          "4202a6f5-ddfb-4576-a58e-47e2c7225c86",
+          "54d68cea-e5d2-4708-8641-3145b200f733"
+        ],
+        "qualifying_application_ids": [
+          "587645cb-e4fa-415c-95a0-704302487e58",
+          "bc5f86a4-9042-4c67-a844-dfe2c04de4f4",
+          "88236911-871d-4889-8470-d51c9015f18c"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "source_category": "Conditional and situated openness",
+        "relation_type": "response",
+        "target_category": "Reviewability through documented sharing",
+        "explanation": "Access lets reviewers identify coding or methodological problems, reproduce analyses, learn from implementation choices, and reuse resources.",
+        "scope_conditions": [
+          "Benefits depend on documentation quality and users having time and substantive relevance.",
+          "Some tools conceal their processing and are not fully inspectable.",
+          "Sensitive materials may only be shareable in restricted or partial form."
+        ],
+        "supporting_application_ids": [
+          "a4d6fa3b-1f8d-4cf6-a8e0-0ac4e7048178",
+          "331d2722-3d8c-475f-b5a3-c90f1a1fc5e7",
+          "6fe5d9d2-2b60-4964-8188-c280a58038ca"
+        ],
+        "qualifying_application_ids": [
+          "128a3995-2027-4d00-984c-341aa7e2786e",
+          "54175d09-a753-4b68-85bb-83111f0c84a8",
+          "54d68cea-e5d2-4708-8641-3145b200f733"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "source_category": "Capacity, labor, and risk calculus",
+        "relation_type": "variation",
+        "target_category": "Reviewability through documented sharing",
+        "explanation": "Visible review histories allow readers to retrace decisions and make reviewer investment legible; however, fear of interpersonal conflict or later consequences may make reviewers less candid.",
+        "scope_conditions": [
+          "Public-facing revised reviews may be more useful than raw technical histories.",
+          "Small fields and strongly negative reviews heighten risks to candor."
+        ],
+        "supporting_application_ids": [
+          "0f72b429-d8d2-4edd-9d14-1f45e5072fed",
+          "157e07b3-c458-43c7-b737-7eaffa627a30"
+        ],
+        "qualifying_application_ids": [
+          "f5a951f9-333a-45a1-a778-ed24d18d56f5"
+        ],
+        "contradictory_application_ids": [
+          "c6b1fba7-c14b-4bb1-a9aa-5378323b806d"
+        ]
+      }
+    ],
+    "propositions": [
+      {
+        "statement": "Accessible training and repeated exposure make open practices actionable, but awareness alone does not ensure competent implementation.",
+        "category_names": [
+          "Practical awareness through learning",
+          "Conditional and situated openness"
+        ],
+        "supporting_application_ids": [
+          "a59a4fac-6b9e-41f4-8673-8de1bfc8bb9f",
+          "f6b528a6-58d9-4744-82c5-75635f7048af",
+          "6c617b41-7f7a-48ea-9032-3fd5385daeac"
+        ],
+        "qualifying_application_ids": [
+          "8266f3a2-aa76-4b7d-953a-50c40401d178",
+          "6e42f81e-abc7-492e-9dd0-54584ddf4ddc"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "statement": "Trusted peers and visible local examples turn abstract support for openness into practices researchers can adapt to their own work.",
+        "category_names": [
+          "Social normalization through exemplars",
+          "Conditional and situated openness"
+        ],
+        "supporting_application_ids": [
+          "ee31c2d0-4bfd-451b-b963-89164c852f6a",
+          "70518c5b-7e66-4b7b-a6cb-179ef59e796f",
+          "1392d4fd-30cf-443b-9081-56a2a6b82ab6"
+        ],
+        "qualifying_application_ids": [
+          "494f9979-3a5d-4f02-be6d-133fabea6113"
+        ],
+        "contradictory_application_ids": [
+          "d3dfa1e2-2496-4b63-ac41-8106b829505e"
+        ]
+      },
+      {
+        "statement": "When curation labor, legal uncertainty, reputational risk, or weak incentives raise the cost of sharing, implementation remains below stated commitment.",
+        "category_names": [
+          "Capacity, labor, and risk calculus",
+          "Conditional and situated openness"
+        ],
+        "supporting_application_ids": [
+          "5026f62c-d107-40b6-a207-6d7fe2db4ebe",
+          "4202a6f5-ddfb-4576-a58e-47e2c7225c86",
+          "54d68cea-e5d2-4708-8641-3145b200f733"
+        ],
+        "qualifying_application_ids": [
+          "587645cb-e4fa-415c-95a0-704302487e58",
+          "bc5f86a4-9042-4c67-a844-dfe2c04de4f4",
+          "88236911-871d-4889-8470-d51c9015f18c"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "statement": "Sufficiently documented materials convert disclosure into reviewability, learning, correction, and reuse.",
+        "category_names": [
+          "Reviewability through documented sharing",
+          "Conditional and situated openness"
+        ],
+        "supporting_application_ids": [
+          "a4d6fa3b-1f8d-4cf6-a8e0-0ac4e7048178",
+          "331d2722-3d8c-475f-b5a3-c90f1a1fc5e7",
+          "6fe5d9d2-2b60-4964-8188-c280a58038ca"
+        ],
+        "qualifying_application_ids": [
+          "128a3995-2027-4d00-984c-341aa7e2786e",
+          "54175d09-a753-4b68-85bb-83111f0c84a8",
+          "54d68cea-e5d2-4708-8641-3145b200f733"
+        ],
+        "contradictory_application_ids": []
+      }
+    ],
+    "analytic_memos": [
+      {
+        "title": "Data affordances versus situated constraints",
+        "category_names": [
+          "Conditional and situated openness",
+          "Capacity, labor, and risk calculus"
+        ],
+        "comparison": "Participants oriented toward corpus, computational, and other data-intensive work describe more direct affordances for sharing and reuse, whereas qualitative, applied, humanities-oriented, and situated-data participants emphasize contextual interpretation, multimodality, privacy, or other conditions requiring adapted or partial openness.",
+        "analytic_decision": "Treat adaptation to data type and research setting as part of openness, not as failure to implement a uniform ideal.",
+        "uncertainty": "The fixed interviews describe situated perceptions rather than measured prevalence or longitudinal change.",
+        "evidence_application_ids": [
+          "c87b8f96-129d-4b89-94dc-17b95c44abc8",
+          "aeabda64-c2e2-451c-ba98-2a5740c898e1",
+          "93fd3454-2232-43af-8dec-db9b04723af8",
+          "ca7b152c-2423-4ff6-a22b-90f2d3117717",
+          "6715bbdf-e8ea-461d-bf62-3de35b8790b2",
+          "e1198be0-8565-4563-9f85-f53da031b7eb"
+        ]
+      },
+      {
+        "title": "Structured training versus relational learning",
+        "category_names": [
+          "Conditional and situated openness",
+          "Social normalization through exemplars"
+        ],
+        "comparison": "Formal curricular or library-mediated routes frame awareness through structured instruction and institutional support, whereas peer, research-group, or supervisory routes frame uptake through local modeling, encouragement, and collaborative practice.",
+        "analytic_decision": "Keep formal instruction and relational learning as distinct but interacting routes into practice.",
+        "uncertainty": "The fixed interviews describe situated perceptions rather than measured prevalence or longitudinal change.",
+        "evidence_application_ids": [
+          "6dc054ca-e15a-4d0a-872e-7fbf58a0cbd6",
+          "4ed2c8ab-71d1-40fa-a4a2-0ab7f36c4674",
+          "377c3894-e7fb-4250-a764-6bbd7c93bae4",
+          "ded081e2-3ed4-4b55-a459-553bb79d5c49",
+          "c885ecbd-37b1-4b7f-85fc-13e4b64a510e",
+          "7be8de69-778e-406e-9136-b51ef4999ebc"
+        ]
+      }
+    ],
+    "adequacy_gaps": [
+      {
+        "category_names": [
+          "Practical awareness through learning",
+          "Social normalization through exemplars"
+        ],
+        "unresolved_question": "Which learning route produces practice that persists after local support disappears?",
+        "why_it_matters": "It distinguishes temporary exposure from durable capability and normalization.",
+        "suggested_next_case_or_data": "Compare longitudinal cases before and after a supervisor, course, library program, or research-group change."
+      },
+      {
+        "category_names": [
+          "Capacity, labor, and risk calculus",
+          "Conditional and situated openness"
+        ],
+        "unresolved_question": "When do controlled, derived, or partial forms of sharing resolve constraints rather than merely defer them?",
+        "why_it_matters": "It tests the boundary between workable adaptation and non-implementation.",
+        "suggested_next_case_or_data": "Seek contrasting projects with similar sensitive data but different consent, infrastructure, or institutional support."
+      }
+    ],
+    "integrative_narrative": "Participants most often construct Open Science as a research-wide commitment to accessible outputs and inspectable processes: sharing publications, data, code, methods, materials, and decisions so others can understand, review, reuse, or reproduce research. Open Access is treated as one component rather than the whole concept. Application is constrained by privacy, consent, copyright, funding, career incentives, and disciplinary differences; awareness commonly develops through supervisors, courses, workshops, examples, repositories, and online resources. Across the accepted mechanism analyses, movement from endorsement to practice depends on practical learning and locally visible examples, while equity and public value supply motivation. Time, curation labor, legal uncertainty, privacy, and reputational risk alter what can be shared and at what cost. The resulting process is not all-or-nothing disclosure: researchers seek a situated form of openness whose materials are documented enough to support inspection, correction, learning, and reuse."
+  }
+}

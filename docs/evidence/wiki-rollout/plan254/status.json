@@ -1,0 +1,15 @@
+{
+  "configured": true,
+  "events": 7,
+  "legacy_sources": 0,
+  "new_sources": 5,
+  "pages": 1,
+  "pages_by_type": {
+    "project": 1
+  },
+  "pending_sources": [],
+  "sources": 5,
+  "vault": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki",
+  "workspace": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki"
+}
+

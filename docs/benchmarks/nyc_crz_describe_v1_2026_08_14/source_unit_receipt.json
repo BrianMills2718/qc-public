@@ -1,0 +1,67 @@
+{
+  "accepted_anchor_context_sha256": "30fd25e04b5aea4999c09ad3d274ad54cc0636c5ae956e799c0753e7be1b2ff1",
+  "atom_set_sha256": "aff4dcf253647c811b2077530b61af1474715f8879884f94e7475ec8a6a9627d",
+  "corpus_id": "NYC-CRZ-MVP-v1-six-hearing-corpus",
+  "corpus_receipt_sha256": "20c38830ebaf5353442211c9eb91c4211b0f2ae0118a7848cacf2300cb7344e0",
+  "document_count": 6,
+  "documents": [
+    {
+      "artifact_id": "hearing_2022_08_25",
+      "atom_manifest_sha256": "79e294c73870adf1421bb3206bccefcd3f0a83f5492769fb4d2c1a494d142574",
+      "pages": 359,
+      "pages_with_printed_label": 358,
+      "printed_line_atoms": 8975,
+      "source_sha256": "e42cbffeec77b2392cc6e74b36ba8978c08a69f63cfa5a341ee512c6e7a67cf1"
+    },
+    {
+      "artifact_id": "hearing_2022_08_27",
+      "atom_manifest_sha256": "b53900941df87aeee51584a896150c4fd41cf40af09602982178ce2119c6f365",
+      "pages": 261,
+      "pages_with_printed_label": 260,
+      "printed_line_atoms": 6525,
+      "source_sha256": "27fd05d49801c01cce35b55a5b2c259c4eb695af5f1523e46b58720aaba2b7d8"
+    },
+    {
+      "artifact_id": "hearing_2022_08_28",
+      "atom_manifest_sha256": "a0cdc79a41e7eb5edebd8bdda99e916669a6f1936ee0f83fff2029167f64c86d",
+      "pages": 267,
+      "pages_with_printed_label": 266,
+      "printed_line_atoms": 6675,
+      "source_sha256": "c37786af710b9cca815e6ab8aa52108f2abba17e76e189f4be1918c1d7ad81c0"
+    },
+    {
+      "artifact_id": "hearing_2022_08_29",
+      "atom_manifest_sha256": "e38c4aabbb381c37589843be026a35598c90d7613677e030ebb8397c4c24cc3d",
+      "pages": 317,
+      "pages_with_printed_label": 316,
+      "printed_line_atoms": 7925,
+      "source_sha256": "f5f322b27c556f82eecfe153506ec89f32e6894305e0c9d54f7fde4073c0db5f"
+    },
+    {
+      "artifact_id": "hearing_2022_08_30",
+      "atom_manifest_sha256": "16bee26bc2125a924c615f5a4727b84c7d0eb3b9bbcab5cc2b5aae97c870a0a7",
+      "pages": 433,
+      "pages_with_printed_label": 432,
+      "printed_line_atoms": 10825,
+      "source_sha256": "f50fe89e5013ea3bbb18b8c42c69bf79994583d7a44b9d64b3afc6ac3af92842"
+    },
+    {
+      "artifact_id": "hearing_2022_08_31",
+      "atom_manifest_sha256": "205cbf0f4a398cc830778d4c2ba42d695d5bcc31e825e16f266f13c312d8e61b",
+      "pages": 542,
+      "pages_with_printed_label": 541,
+      "printed_line_atoms": 13550,
+      "source_sha256": "a52f3062fc7992a37bd8574a894df3685a3f333a239c5400416a5148895fc109"
+    }
+  ],
+  "extraction_engine": "pypdf",
+  "extraction_engine_version": "6.13.3",
+  "failures": [],
+  "page_line_validation": "exactly_1_through_25_on_every_page",
+  "schema_version": "qc.nyc_crz_source_unit_receipt.v1",
+  "source_text_persisted": false,
+  "speaker_identity_persisted": false,
+  "total_pages": 2179,
+  "total_printed_line_atoms": 54475,
+  "turn_derivation": "deferred_unlabelled_and_heterogeneous_speaker_boundaries"
+}

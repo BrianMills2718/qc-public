@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.open_science_interview_comparator_adapter_summary",
+  "source": {
+    "zenodo_version_doi": "10.5281/zenodo.17630137",
+    "zenodo_metadata_sha256": "771f11783fc2d3d9acd26df29883146cd1526354fbd881964912dfcb63f5e89c",
+    "coded_csv_md5": "42c16358b70e3d2c1d7dc517ec9e8c2e",
+    "article_doi": "10.3998/jep.7974",
+    "transcript_checksum_count": 25
+  },
+  "selection": {
+    "rule": "A02-A26 English transcripts; A01 excluded because it is German",
+    "document_count": 25,
+    "segment_count": 647,
+    "input_annotation_count": 799,
+    "human_category_count": 39,
+    "accepted_application_count": 758,
+    "exclusion_count": 41
+  },
+  "outputs": {
+    "bundle_verifier_passed": true,
+    "all_accepted_spans_round_trip": true,
+    "fuzzy_or_ambiguous_placements": 0,
+    "human_codes_present_in_state": 0,
+    "human_applications_present_in_state": 0,
+    "claims_present_in_state": 0,
+    "memos_present_in_state": 0,
+    "pipeline_has_run": false,
+    "project_state_sha256": "71766c373069ea5a6d124d68d3a10ad1703bc69bfb095a66daa59145ebd9d9a2",
+    "corpus_sha256": "ffde1b2d8aaafd46f3304e8ef8b8571b6358a7fa665f58976eceeef20a9f84d8",
+    "human_analysis_sha256": "5b6470b95573d489d2d7432ccbde40e8caf5b0b8bfdb7e64a97318553824b5b9",
+    "local_file_sha256": {
+      "human_analysis.json": "00d1c4cdcc093895ced460e5714476dea355fbc32cfd355a77bb433995b2891a",
+      "projects/open-science-interview-comparator-v1.json": "993e48bcafe506068af7989067b54df736c045330d6d56132edd6428bc148d71",
+      "source_manifest.json": "f2df108acb245df4ed3f81542691bdf5d872bf4211a1bf3102ca943720b2f119",
+      "bundle_manifest.json": "b0eb998584437022c734556a0aefdeae814dd5ef2f1b3946f92ec7a344893452"
+    },
+    "script_cli_make_surfaces_passed": true,
+    "clean_rebuild_byte_identical": true
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_text_committed": false,
+    "coded_passages_committed": false,
+    "per_unit_mappings_committed": false,
+    "generated_project_state_committed": false,
+    "local_manifests_committed": false
+  },
+  "claims": {
+    "d3_score": false,
+    "held_out": false,
+    "multi_coder_reliability": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "protocol_commit": "ae38cae1",
+  "implementation_freeze_commit": "98d8aed1",
+  "selection_after_freeze": true,
+  "cases": [
+    {
+      "case_id": "policy_feedback",
+      "assigned_class": "relation_precedence_and_nesting",
+      "theory": "Policy feedback theory",
+      "source": {
+        "authors": ["Paul Pierson"],
+        "title": "When Effect Becomes Cause: Policy Feedback and Political Change",
+        "year": 1993,
+        "doi": "10.2307/2950710",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EB310F82411B3E31406E03C1381E6740/S0043887100008911a.pdf/div-class-title-when-effect-becomes-cause-policy-feedback-and-political-change-div.pdf"
+      },
+      "bounded_source_claim": "Public policies can reshape later politics through two distinct mechanism families. They distribute resources and incentives to political actors, and they supply information and cues through which actors interpret the political world. These mechanisms can affect government elites, interest groups, and mass publics. The claim is feedback: an earlier policy outcome becomes a cause of later political patterns, while the strength and form of that feedback remain conditional rather than universal.",
+      "selection_reason": "The claim requires a causal feedback relation whose resource/incentive and interpretive mechanisms participate as nested alternatives or a non-conjunctive mechanism set; it also requires repeated actor roles and a conditional boundary.",
+      "known_selection_limit": "The bounded claim is an analyst paraphrase of the article abstract and organizing argument, not a complete encoding of every feedback pathway in the article."
+    },
+    {
+      "case_id": "prospect_theory",
+      "assigned_class": "formal_expression_structure",
+      "theory": "Prospect theory",
+      "source": {
+        "authors": ["Daniel Kahneman", "Amos Tversky"],
+        "title": "Prospect Theory: An Analysis of Decision under Risk",
+        "year": 1979,
+        "doi": "10.2307/1914185",
+        "url": "https://ideas.repec.org/a/ecm/emetrp/v47y1979i2p263-91.html"
+      },
+      "bounded_source_claim": "For a regular prospect with two nonzero outcomes, overall value is the sum of two products: each outcome's value relative to a reference point is multiplied by its decision weight, V = pi(p) times v(x) plus pi(q) times v(y). Decision weights replace objective probabilities in this evaluation. The value function is generally concave for gains, convex for losses, and steeper for losses than for gains.",
+      "selection_reason": "The claim requires nested multiplication expressions feeding a summation, stable result identity, and a reference-point qualifier. Replacing the operators with influence edges changes the theory's formal meaning.",
+      "known_selection_limit": "The bounded claim tests the original regular two-outcome formulation, not every editing rule, boundary case, or later cumulative prospect theory."
+    },
+    {
+      "case_id": "life_course",
+      "assigned_class": "configuration_and_temporal_process",
+      "theory": "Life course theory",
+      "source": {
+        "authors": ["Glen H. Elder Jr."],
+        "title": "The Life Course as Developmental Theory",
+        "year": 1998,
+        "doi": "10.1111/j.1467-8624.1998.tb06128.x",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-8624.1998.tb06128.x"
+      },
+      "bounded_source_claim": "Development unfolds across the life span through trajectories and transitions whose meaning depends on timing and on changing historical time and place. Individual agency operates within constraints, and lives are interdependent through linked relationships. Life-span development, timing, time and place, agency, and linked lives are complementary analytical principles; their appearance as a list does not assert that every observed transition is jointly caused by all five, nor does the theory impose one universal fixed stage sequence.",
+      "selection_reason": "The claim combines temporal process with a descriptive bundle of principles and explicit boundaries against conjunctive distribution and one inevitable fixed sequence.",
+      "known_selection_limit": "The final two boundary sentences make explicit the non-conjunctive and non-fixed-sequence interpretation used by this probe; they are an analyst-bounded reading informed by the source, not verbatim source text."
+    }
+  ],
+  "exclusions": [
+    {
+      "candidate": "Institutional Analysis and Development framework",
+      "reason": "Excluded because the preregistration omits analytical frameworks standing by themselves; selecting it would blur the substantive-theory population boundary."
+    },
+    {
+      "candidate": "Increasing-returns path dependence",
+      "reason": "Excluded to avoid assigning two of three small-sample cases to Paul Pierson and to retain a distinct life-span process with an explicit anti-fixed-sequence boundary."
+    }
+  ]
+}

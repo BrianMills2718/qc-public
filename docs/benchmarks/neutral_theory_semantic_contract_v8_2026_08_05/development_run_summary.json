@@ -1,0 +1,26 @@
+{
+  "decision": "revise_before_heldout",
+  "error": "CODEX_CLI_ERROR (model=codex/gpt-5.6-terra, returncode=1) diagnostics={\"phase\": \"codex_cli_exec\", \"returncode\": 1, \"stderr_tail\": \"WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \\\"/tmp\\\" (codex_home: AbsolutePathBuf(\\\"/tmp/codex_home_50z8fmr_/.codex\\\"))\\\\n\", \"stdout_tail\": \"{\\\"type\\\":\\\"thread.started\\\",\\\"thread_id\\\":\\\"019fd50d-a2ce-7983-9bca-5de399ca7b67\\\"}\\\\n{\\\"type\\\":\\\"turn.started\\\"}\\\\n{\\\"type\\\":\\\"error\\\",\\\"message\\\":\\\"{\\\\n  \\\\\\\"type\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n  \\\\\\\"error\\\\\\\": {\\\\n    \\\\\\\"type\\\\\\\": \\\\\\\"invalid_request_error\\\\\\\",\\\\n    \\\\\\\"code\\\\\\\": \\\\\\\"invalid_json_schema\\\\\\\",\\\\n    \\\\\\\"message\\\\\\\": \\\\\\\"Invalid schema for response_format 'codex_output_schema': In context=(), 'oneOf' is not permitted.\\\\\\\",\\\\n    \\\\\\\"param\\\\\\\": \\\\\\\"text.format.schema\\\\\\\"\\\\n  },\\\\n  \\\\\\\"status\\\\\\\": 400\\\\n}\\\"}\\\\n{\\\"type\\\":\\\"turn.failed\\\",\\\"error\\\":{\\\"message\\\":\\\"{\\\\n  \\\\\\\"type\\\\...(truncated)\"}",
+  "error_type": "RuntimeError",
+  "executed_revision": "4d2a97088b052919143d36849b4f6db7df5235dc",
+  "passed": false,
+  "preflight": {
+    "corruption_failures": [
+      "scoped positive state/non-occurrence pair is not exact"
+    ],
+    "equivalence_failures": [],
+    "passed": true,
+    "positive_equivalence_controls": [
+      "component IDs may change",
+      "component order may change",
+      "unordered assertoric_all member order may change"
+    ],
+    "proposition_reference_fields_exposed": true,
+    "semantic_failures": []
+  },
+  "protocol_sha256": "f4ef32f2e7bd35fa4c568321f5da8eaaf181c16bf75eea7bdbc8ec4a570b45f5",
+  "response_schema_sha256": "e55b5ba713263ed03538b7ee4473c207807421dbf5824eaa5bc5f09fa36f1cab",
+  "schema_version": 1,
+  "status": "invalid_before_scoring",
+  "trace_id": "qualitative_coding/theory-semantic-contract-v8-development/encoder"
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "package_type": "qualitative_coding.corrected_dialogue_context_plan301",
+  "plan": 301,
+  "status": "complete",
+  "revisions": {
+    "round2_registration": "b7f5ecc",
+    "onto_canon6": "9fde3c80b2100e386cce3655e3246132cd3c7e32"
+  },
+  "inputs": {
+    "source_sha256": "3da1e3fd1c6df1cbc4ab8584ab1bc8754b3f740b1037fe65ee04f7e5b7170f9d",
+    "reference_sha256": "0e2b4cc4d787c0dcafead0d6d250f112b062f2814b5e5f18121549b09ad82f29",
+    "judgment_sha256": "58885dd6813aea05eab60f9298d15673eacc729ff2b34b0243f1b5caecf5538f",
+    "codebook_sha256": "b750f4e30c1a2c1eb7faa71657a18402b067d60b38fe621e2a02944e47ecfec3",
+    "naive_bundle_id": "cfbundle1_f9f1912e15d3d6f30cc7519b",
+    "corrected_bundle_id": "cfbundle1_dcd8c97266c22cf112598986",
+    "complete_reviewed_target_count": 20,
+    "defect_target_count": 6,
+    "defect_target_ordinals": [2, 10, 14, 25, 36, 40],
+    "coding_control_target_ordinal": 6
+  },
+  "invalid_round1": {
+    "cost_usd": 0.0137185,
+    "raw_responses_identical": true,
+    "signoff": "REJECTED",
+    "reason": "coding-outcome sensitivity was not established"
+  },
+  "round2": {
+    "arms": {
+      "naive": {
+        "defect_context_counts": [1, 1, 1, 1, 1, 1],
+        "prompt_sha256": "05485cf36a2118d1d646acc77fc922607b0ffb3ff64e3005fb7360f61f02d5d9",
+        "rendered_prompt_tokens_o200k_base": 3377,
+        "provider_prompt_tokens": 3591,
+        "completion_tokens": 570,
+        "reasoning_tokens": 417,
+        "cost_usd": 0.007908,
+        "latency_seconds": 4.723,
+        "trace_id": "qualitative_coding/a02-context-defects-plan301-v2-naive",
+        "database_row_id": 10602
+      },
+      "corrected": {
+        "defect_context_counts": [0, 2, 2, 2, 0, 0],
+        "prompt_sha256": "31685f0edc3108ea11f946af54eb80f57375a104fc6fc353193e0b220c97e657",
+        "rendered_prompt_tokens_o200k_base": 4195,
+        "provider_prompt_tokens": 4409,
+        "completion_tokens": 509,
+        "reasoning_tokens": 366,
+        "cost_usd": 0.0085645,
+        "latency_seconds": 4.282,
+        "trace_id": "qualitative_coding/a02-context-defects-plan301-v2-corrected",
+        "database_row_id": 10603
+      }
+    },
+    "controls": {
+      "coding_positive_passed": true,
+      "coding_negative_passed": true,
+      "decision_sensitivity_passed": true,
+      "route_passed": true,
+      "spend_passed": true,
+      "trace_verification_passed": true,
+      "corruption_selfcheck_passed": true
+    },
+    "readout": {
+      "defect_exact_code_set_agreement_count": 6,
+      "defect_changed_target_count": 0,
+      "naive_defect_code_application_count": 5,
+      "corrected_defect_code_application_count": 5,
+      "semantic_review_required_count": 0,
+      "cost_usd": 0.0164725,
+      "decision": "stop-paid-expansion"
+    }
+  },
+  "total_plan_cost_usd": 0.030191,
+  "signoff": {
+    "verdict": "SIGNED-OFF",
+    "decision": "stop-paid-expansion",
+    "gate_1_validity": "PASS",
+    "gate_2_representativeness_for_narrow_screen": "PASS",
+    "gate_3_diagnosis": "N/A",
+    "gate_4_generalization": "N/A",
+    "gate_5_decision": "PASS"
+  },
+  "claim_boundary": {
+    "general_effect": false,
+    "heldout_validity": false,
+    "coding_validity": false,
+    "model_superiority": false,
+    "default_change": false,
+    "sota": false
+  }
+}

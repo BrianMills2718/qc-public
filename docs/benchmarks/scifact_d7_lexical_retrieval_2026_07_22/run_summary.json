@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.scifact_d7_lexical_retrieval_summary",
+  "protocol": {
+    "protocol_id": "scifact-d7-public-comparator-lexical-top5-v1",
+    "registered_before_run": true,
+    "protocol_file_sha256": "6b05482717b9d66610b4eb719fa8b60fc3fb777b105e9534dea29df7854f8e5f",
+    "metric_criteria_count": 0,
+    "interpretation": "descriptive baseline characterization without a promotion threshold"
+  },
+  "inputs": {
+    "project_id": "scifact-d7-public-comparator-v1",
+    "project_state_sha256": "fefe8b87e8ac55c00d7933e1ef4f676a973b0a3091fe7ce048a4c74fd30652ce",
+    "corpus_sha256": "d166c06ad8fa1e9f01c5a1ae2e6123f775e362ee5191b7e27786bf8a313362d2",
+    "gold_set_id": "scifact-development-contradiction-public-comparator-v1",
+    "gold_file_sha256": "73730d9607d89ec07fd1c62416d92feab6d80b89963c700f0d1eb8674f8985cd",
+    "gold_anchor_count": 131,
+    "target_claim_count": 64,
+    "gold_claim_document_pair_count": 71
+  },
+  "retrieval": {
+    "baseline_name": "retrieval_lexical_bm25_top5",
+    "retrieval_mode": "lexical_bm25",
+    "max_targets": 64,
+    "candidates_per_claim": 5,
+    "candidate_count": 320,
+    "claims_with_five_candidates": 64,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "contrary_cue_weight": 1.25,
+    "expanded_term_weight": 0.5,
+    "embedding_model": null,
+    "max_budget": 0.0,
+    "trace_id": "qualitative_coding/d7-retrieval/scifact-d7-public-comparator-v1/plan263-lexical-top5"
+  },
+  "exact_score": {
+    "true_positives": 29,
+    "false_positives": 291,
+    "false_negatives": 102,
+    "recall": 0.22137404580152673,
+    "recall_wilson_95": [0.15878843503871418, 0.2998350429446264],
+    "precision": 0.090625,
+    "precision_wilson_95": [0.06383984880428492, 0.12712229373884992],
+    "f1": 0.1286031042128603,
+    "f1_deterministic_bootstrap_95": [0.09049773755656108, 0.16919739696312364]
+  },
+  "aggregate_diagnostics": {
+    "exact_anchor_hit_claim_count": 24,
+    "gold_document_hit_claim_count": 41,
+    "gold_claim_document_pairs_retrieved": 41,
+    "exact_hits_by_rank": {
+      "1": 14,
+      "2": 10,
+      "3": 1,
+      "4": 3,
+      "5": 1
+    },
+    "span_overlap": {
+      "mean_best_gold_iou": 0.22137404580152673,
+      "mean_best_predicted_iou": 0.090625,
+      "mean_best_gold_modified_hausdorff_distance": 455.8780487804878,
+      "mean_best_predicted_modified_hausdorff_distance": 415.0
+    },
+    "interpretation": "Exploratory aggregate localization only; both document retrieval and sentence ranking contribute errors."
+  },
+  "verification": {
+    "gold_validation": "pass",
+    "prediction_validation": "pass",
+    "comparison_preflight": "pass",
+    "artifact_verification": "verified",
+    "clean_prediction_rerun_byte_identical": true,
+    "clean_report_rerun_byte_identical": true,
+    "prediction_file_sha256": "13a64c37d3cb4325ae263b4a496f795109c1d8061f4d22550ae282517a4136f0",
+    "report_file_sha256": "6be1156a29d8158f26fe58e6ee14c40787729987c751196d6d61297de7af9bc3",
+    "verified_artifact_manifest_sha256": "cc649dd5fd0011afeca8830e66eb34266efb03c25d8dc33bcae5cb16c6a472f6"
+  },
+  "cost": {
+    "network_calls": 0,
+    "embedding_calls": 0,
+    "llm_calls": 0,
+    "paid_api_cost_usd": 0.0
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_text_committed": false,
+    "claim_text_committed": false,
+    "project_state_committed": false,
+    "gold_or_predictions_committed": false,
+    "per_anchor_rows_committed": false,
+    "full_report_committed": false
+  },
+  "claims": {
+    "public_comparator": true,
+    "held_out": false,
+    "contamination_checked": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

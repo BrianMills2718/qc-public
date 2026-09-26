@@ -1,0 +1,132 @@
+{
+  "bundle_hashes": {
+    "bundle_manifest": "1dab31a007b67db23a5a6a1821454c6d7784759e3c2671b03c90c12e1fd13c89",
+    "failure_localization": "2efe61f09a63c4de306e5164b0e061b1357dd6468d86004ff0372c8b81ae6abb"
+  },
+  "component_shapes": [
+    {
+      "component_count": 5,
+      "edge_count_per_component": 1,
+      "human_code_count_per_component": 1,
+      "system_code_count_per_component": 1
+    },
+    {
+      "component_count": 4,
+      "edge_count_per_component": 2,
+      "human_code_count_per_component": 2,
+      "system_code_count_per_component": 1
+    }
+  ],
+  "coverage_dispositions": {
+    "human": {
+      "directional_only": 31,
+      "no_alignment": 11,
+      "reciprocal_partial": 27,
+      "reciprocal_strong": 13
+    },
+    "system": {
+      "directional_only": 1,
+      "no_alignment": 0,
+      "reciprocal_partial": 6,
+      "reciprocal_strong": 9
+    }
+  },
+  "denominator_strata": [
+    {
+      "evaluated_pair_participant_count": 429,
+      "false_negative": 39,
+      "false_positive": 90,
+      "pair_count": 11,
+      "specificity": 0.2682926829268293,
+      "stratum": "complete_39",
+      "true_negative": 33,
+      "true_positive": 267
+    },
+    {
+      "evaluated_pair_participant_count": 26,
+      "false_negative": 2,
+      "false_positive": 4,
+      "pair_count": 2,
+      "specificity": 0.2,
+      "stratum": "incomplete",
+      "true_negative": 1,
+      "true_positive": 19
+    }
+  ],
+  "input_hashes": {
+    "comparison_bundle_manifest": "fe648a87e73967cebb2791c96c23f3e870084485bf5336b7849143d68f7d12f0",
+    "preflight_bundle_manifest": "ddf2b66bd631b259c9320f1268170dd9d9cfc029d9db87ca68a983db5136a2b4",
+    "semantic_checkpoint": "3b14e53e19fe513b21c28c3032a766222725fab5852ffe2b99f630bda78cd93a",
+    "source_bundle_manifest": "59a72d99d039def1ef460dbdab9474e48be182951410e544b0f24425eb37ba96",
+    "system_bundle_manifest": "59271a71235af37f4b9316a73247af5d527d50551e34ba1618804d4c87b22908"
+  },
+  "model_calls_made": 0,
+  "prevalence_gap_strata": [
+    {
+      "false_negative": 29,
+      "false_positive": 12,
+      "pair_count": 3,
+      "recall": 0.6881720430107527,
+      "specificity": 0.5,
+      "stratum": "human_higher_0_05_to_0_25",
+      "true_negative": 12,
+      "true_positive": 64
+    },
+    {
+      "false_negative": 3,
+      "false_positive": 3,
+      "pair_count": 2,
+      "recall": 0.96,
+      "specificity": 0.0,
+      "stratum": "near_equal_abs_le_0_05",
+      "true_negative": 0,
+      "true_positive": 72
+    },
+    {
+      "false_negative": 7,
+      "false_positive": 24,
+      "pair_count": 4,
+      "recall": 0.8870967741935484,
+      "specificity": 0.42857142857142855,
+      "stratum": "system_higher_0_05_to_0_25",
+      "true_negative": 18,
+      "true_positive": 55
+    },
+    {
+      "false_negative": 2,
+      "false_positive": 55,
+      "pair_count": 4,
+      "recall": 0.979381443298969,
+      "specificity": 0.06779661016949153,
+      "stratum": "system_higher_gt_0_25",
+      "true_negative": 4,
+      "true_positive": 95
+    }
+  ],
+  "status": "ok",
+  "topology_strata": [
+    {
+      "false_negative": 9,
+      "false_positive": 31,
+      "pair_count": 5,
+      "specificity": 0.3404255319148936,
+      "stratum": "one_to_one",
+      "true_negative": 16,
+      "true_positive": 87
+    },
+    {
+      "false_negative": 32,
+      "false_positive": 63,
+      "pair_count": 8,
+      "specificity": 0.2222222222222222,
+      "stratum": "system_one_to_many",
+      "true_negative": 18,
+      "true_positive": 199
+    }
+  ],
+  "trace_unchanged": {
+    "cost_usd": 2.4602542,
+    "logical_call_count": 98,
+    "trace_id": "qualitative_coding/xai-fungi-transfer-plan289-v2"
+  }
+}

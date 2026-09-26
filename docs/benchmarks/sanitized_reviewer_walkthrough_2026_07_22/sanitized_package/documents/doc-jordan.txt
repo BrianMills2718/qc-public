@@ -1,0 +1,3 @@
+Jordan: The board helped nurses coordinate handoffs during rushes.
+Jordan: We still keep a paper fallback because network outages stop the board.
+Jordan: Staff accept the tool when supervisors use it to unblock work, not to score people.

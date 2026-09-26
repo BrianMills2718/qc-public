@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.annomi_d3_prompt_experiment_aggregate_summary",
+  "run_date": "2026-07-22",
+  "model_name": "deepseek/deepseek-chat",
+  "prompt_profile": "annomi_other_reflection_boundary_v2",
+  "baseline_name": "fixed_codebook_deepseek_deepseek_chat_annomi_other_reflection_boundary_v2",
+  "inputs": {
+    "corpus_sha256": "45923c11cb8cd4b87f8f0b5330da70c737db764a1cdf1ef6fd2c4bc02316b4cf",
+    "gold_file_sha256": "a327caf09fe90702823734c5c7db30174053a735136213f16f926d0c5ae0e682",
+    "original_predictions_file_sha256": "3f71134b93d043e07ebc10e6d32e42bbba0609b58d90b0d3998c03ee3ec731e9",
+    "variant_prompt_set_sha256": "09a41cc674435e00c65b1910aa42b1b644985f0529adcb18351d65170b1f82b1"
+  },
+  "outputs": {
+    "variant_predictions_file_sha256": "afbf73739aa481a479efaa8ba4d830462ce3e59c57887ecbabe0f5bc48b6d7fe",
+    "comparison_protocol_file_sha256": "afdbff9331b19f55b0206dbf268ad63f007c299955203a9685f15d506ac39e9c",
+    "run_report_file_sha256": "3670e57e85267746153a777ba03a0e8750c4fdc332954e353317c0e8b113dd89",
+    "checkpoint_file_sha256": "b5b14d1449f1607aff04efb0d981ac435a1a7ef7d9619f24cf18493dc0b7570d",
+    "scorecard_file_sha256": "7c6c8afd0420a3334bd3fa09c13d41924d4ef0e0e1c46e96bdfbb85499620bde",
+    "baseline_package_validation_status": "pass",
+    "comparison_preflight_status": "pass"
+  },
+  "comparison": {
+    "original": {
+      "correct_unit_count": 346,
+      "gold_unit_count": 428,
+      "accuracy": 0.808411214953271,
+      "unanimous_correct_count": 155,
+      "unanimous_unit_count": 170,
+      "non_unanimous_correct_count": 191,
+      "non_unanimous_unit_count": 258,
+      "unanimous_gold_other_correct_count": 28,
+      "unanimous_gold_other_unit_count": 40,
+      "unanimous_therapist_non_other_correct_count": 70,
+      "unanimous_therapist_non_other_unit_count": 72
+    },
+    "variant": {
+      "correct_unit_count": 362,
+      "gold_unit_count": 428,
+      "accuracy": 0.8457943925233645,
+      "unanimous_correct_count": 168,
+      "unanimous_unit_count": 170,
+      "non_unanimous_correct_count": 194,
+      "non_unanimous_unit_count": 258,
+      "unanimous_gold_other_correct_count": 40,
+      "unanimous_gold_other_unit_count": 40,
+      "unanimous_therapist_non_other_correct_count": 71,
+      "unanimous_therapist_non_other_unit_count": 72,
+      "macro_f1": 0.8185754590999624,
+      "balanced_accuracy": 0.8241706927712961
+    }
+  },
+  "frozen_criteria": {
+    "unanimous_gold_other_improves_by_at_least_5": {
+      "minimum_gain": 5,
+      "observed_gain": 12,
+      "status": "pass"
+    },
+    "unanimous_therapist_non_other_declines_by_at_most_2": {
+      "maximum_decline": 2,
+      "observed_decline": -1,
+      "status": "pass"
+    },
+    "overall_correct_exceeds_346": {
+      "minimum_exclusive": 346,
+      "observed": 362,
+      "status": "pass"
+    },
+    "complete_valid_run_within_budget": {
+      "required_prediction_count": 428,
+      "observed_prediction_count": 428,
+      "budget_usd": 0.25,
+      "checkpoint_bound_cost_usd": 0.07692858,
+      "package_validation_status": "pass",
+      "comparison_preflight_status": "pass",
+      "status": "pass"
+    },
+    "overall_status": "pass"
+  },
+  "live_run_accounting": {
+    "checkpoint_bound": {
+      "observed_call_count": 428,
+      "successful_call_count": 428,
+      "failed_call_count": 0,
+      "total_tokens": 216558,
+      "observed_cost_usd": 0.07692858,
+      "trace_count": 2
+    },
+    "all_experiment_attempts": {
+      "observed_call_count": 682,
+      "successful_call_count": 643,
+      "failed_call_count": 39,
+      "total_tokens": 341473,
+      "observed_cost_usd": 0.118206219,
+      "trace_count": 6
+    },
+    "setup_and_aborted_attempt_overhead": {
+      "observed_call_count": 254,
+      "successful_call_count": 215,
+      "failed_call_count": 39,
+      "total_tokens": 124915,
+      "observed_cost_usd": 0.041277639
+    }
+  },
+  "publication_boundary": {
+    "committed": [
+      "aggregate comparison metrics",
+      "aggregate cost and call accounting",
+      "artifact hashes",
+      "frozen criteria outcomes",
+      "claim caveats"
+    ],
+    "local_only": [
+      "dialogue corpus",
+      "per-unit gold and vote metadata",
+      "per-unit predictions and labels",
+      "model rationales",
+      "checkpoint and detailed run report",
+      "temporary project state",
+      "full scorecard"
+    ]
+  },
+  "caveats": [
+    "Prompt tuned and evaluated on the same public comparator; not held out.",
+    "Model-training contamination is not ruled out.",
+    "Passing exploratory criteria nominates a candidate for held-out evaluation only.",
+    "No causal, expert-parity, methodological-validity, superiority, or SOTA claim."
+  ]
+}

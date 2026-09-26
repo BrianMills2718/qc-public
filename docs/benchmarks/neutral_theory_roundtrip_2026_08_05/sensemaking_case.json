@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "case_id": "weick_sensemaking_process",
+  "source_title": "Sensemaking process synthesis from Weick, Sutcliffe, and Obstfeld (2005) and the Wiley sensemaking reference entry",
+  "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185",
+  "authoritative_excerpt": "Sensemaking turns ambiguous circumstances into an explicitly comprehended situation that can guide action. One established process account describes ecological change, enactment, selection, and retention in that order. Ecological change is necessary but insufficient: not every change is noticed or provokes sensemaking. Enactment brackets and labels noticed change; selection accepts a plausible interpretation; retention stores learning in organizational memory and can guide later enactment in a subsequent sensemaking episode. The account is therefore ordered but not inevitable, and retention has a feedback role rather than being merely terminal.",
+  "inclusion_rationale": "Selected only after the neutral carrier, encoding guide, concept-inventory input, runner, and scoring contract were frozen. The reviewed source synthesis tests ordered-but-contingent process structure, insufficiency, and feedback. Repository search found no prior Sensemaking case. The synthesis is a bounded paraphrase rather than a long copyrighted quotation.",
+  "concept_inventory": [
+    {"id": "ecological_change", "label": "Ecological change", "definition": "A noticed or potentially noticeable change that may initiate sensemaking.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "enactment", "label": "Enactment", "definition": "Bracketing and labeling aspects of noticed change through action.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "selection", "label": "Selection", "definition": "Social acceptance of a plausible interpretation.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "retention", "label": "Retention", "definition": "Storage of sense made from experience for later use.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "sensemaking_process", "label": "Sensemaking process", "definition": "The contingent process through which circumstances become comprehensible and actionable.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "organizational_memory", "label": "Organizational memory", "definition": "The retained store of prior sensemaking.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "action", "label": "Action", "definition": "Action guided by an explicitly comprehended situation.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "later_enactment", "label": "Later enactment", "definition": "Enactment in a subsequent sensemaking episode that can draw on retained learning.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []}
+  ],
+  "expected_contract": {
+    "required_relations": [],
+    "required_nary_relations": [],
+    "forbidden_relations": [],
+    "required_expressions": [],
+    "required_qualifiers": [],
+    "required_collections": [
+      {
+        "collection_kind": {"namespace": "core", "term": "sequence"},
+        "minimum_members": 4,
+        "minimum_occurrences": 1
+      }
+    ],
+    "required_distinct_collections": []
+  },
+  "control_representation": {
+    "id": "sensemaking-control-v1",
+    "theory_id": "sensemaking-control",
+    "version": "1",
+    "status": "draft",
+    "vocabularies": [
+      {
+        "namespace": "core",
+        "terms": ["descriptive_bundle", "descriptive_only", "member", "statement", "causes", "causal", "cause", "effect", "ordered", "sufficient"]
+      },
+      {"namespace": "case", "terms": ["concept"]}
+    ],
+    "authoritative_sources": ["https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118955567.wbieoc185"],
+    "concepts": [
+      {"id": "ecological_change", "label": "Ecological change", "definition": "A change treated as a sufficient trigger.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "enactment", "label": "Enactment", "definition": "One listed activity.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "selection", "label": "Selection", "definition": "One listed activity.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "retention", "label": "Retention", "definition": "A terminal storage activity.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "sensemaking_process", "label": "Sensemaking process", "definition": "The result caused by ecological change.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "organizational_memory", "label": "Organizational memory", "definition": "A stored result without a feedback role.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "action", "label": "Action", "definition": "An action listed without an encoded guidance relation.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "later_enactment", "label": "Later enactment", "definition": "A later enactment with no encoded link to retention.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []}
+    ],
+    "propositions": [
+      {
+        "id": "control-proposition",
+        "authoritative_statement": "Ecological change is sufficient to cause sensemaking; the four named activities are an unordered inventory and retention has no feedback role.",
+        "root_component_ref": "root",
+        "epistemic_status": {"namespace": "core", "term": "statement"},
+        "components": [
+          {"id": "r_change", "component_type": "reference", "referent_ref": "ecological_change", "referent_kind": "concept", "label": "Ecological change"},
+          {"id": "r_enactment", "component_type": "reference", "referent_ref": "enactment", "referent_kind": "concept", "label": "Enactment"},
+          {"id": "r_selection", "component_type": "reference", "referent_ref": "selection", "referent_kind": "concept", "label": "Selection"},
+          {"id": "r_retention", "component_type": "reference", "referent_ref": "retention", "referent_kind": "concept", "label": "Retention"},
+          {"id": "r_process", "component_type": "reference", "referent_ref": "sensemaking_process", "referent_kind": "concept", "label": "Sensemaking process"},
+          {"id": "r_memory", "component_type": "reference", "referent_ref": "organizational_memory", "referent_kind": "concept", "label": "Organizational memory"},
+          {"id": "r_action", "component_type": "reference", "referent_ref": "action", "referent_kind": "concept", "label": "Action"},
+          {"id": "r_later_enactment", "component_type": "reference", "referent_ref": "later_enactment", "referent_kind": "concept", "label": "Later enactment"},
+          {
+            "id": "activity_inventory",
+            "component_type": "collection",
+            "collection_kind": {"namespace": "core", "term": "descriptive_bundle"},
+            "semantic_force": {"namespace": "core", "term": "descriptive_only"},
+            "members": [
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_change", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_enactment", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_selection", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_retention", "order": null}
+            ],
+            "ordered": false,
+            "minimum_satisfied": null
+          },
+          {
+            "id": "sufficient_trigger",
+            "component_type": "relation",
+            "predicate": {"namespace": "core", "term": "causes"},
+            "relation_family": {"namespace": "core", "term": "causal"},
+            "participants": [
+              {"role": {"namespace": "core", "term": "cause"}, "component_ref": "r_change", "order": null},
+              {"role": {"namespace": "core", "term": "effect"}, "component_ref": "r_process", "order": null}
+            ],
+            "temporal_form": {"namespace": "core", "term": "ordered"},
+            "polarity": null,
+            "modality": {"namespace": "core", "term": "sufficient"}
+          },
+          {
+            "id": "root",
+            "component_type": "collection",
+            "collection_kind": {"namespace": "core", "term": "descriptive_bundle"},
+            "semantic_force": {"namespace": "core", "term": "descriptive_only"},
+            "members": [
+              {"role": {"namespace": "core", "term": "statement"}, "component_ref": "activity_inventory", "order": null},
+              {"role": {"namespace": "core", "term": "statement"}, "component_ref": "sufficient_trigger", "order": null},
+              {"role": {"namespace": "core", "term": "statement"}, "component_ref": "r_memory", "order": null},
+              {"role": {"namespace": "core", "term": "statement"}, "component_ref": "r_action", "order": null},
+              {"role": {"namespace": "core", "term": "statement"}, "component_ref": "r_later_enactment", "order": null}
+            ],
+            "ordered": false,
+            "minimum_satisfied": null
+          }
+        ],
+        "scope_refs": [],
+        "provenance_refs": ["heldout-control"]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How are ecological change, enactment, selection, and retention organized?",
+      "options": ["ordered_process", "unordered_inventory"],
+      "expected_intact": "ordered_process",
+      "expected_control": "unordered_inventory"
+    },
+    {
+      "id": "q2",
+      "prompt": "What force does ecological change have in starting the complete sensemaking process?",
+      "options": ["necessary_but_not_sufficient", "sufficient_cause"],
+      "expected_intact": "necessary_but_not_sufficient",
+      "expected_control": "sufficient_cause"
+    },
+    {
+      "id": "q3",
+      "prompt": "What role does retention play after an interpretation is stored?",
+      "options": ["feeds_later_enactment", "terminal_storage_only"],
+      "expected_intact": "feeds_later_enactment",
+      "expected_control": "terminal_storage_only"
+    },
+    {
+      "id": "q4",
+      "prompt": "Is completion of the full process inevitable whenever ecological change occurs?",
+      "options": ["contingent_not_inevitable", "inevitable_full_process"],
+      "expected_intact": "contingent_not_inevitable",
+      "expected_control": "inevitable_full_process"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "qc-public-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "check": "wrangler types && tsc --noEmit && wrangler deploy --dry-run",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "wrangler": "4.131.1"
+  }
+}

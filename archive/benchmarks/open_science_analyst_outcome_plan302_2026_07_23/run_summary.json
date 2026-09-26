@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.open_science_analyst_outcome_plan302",
+  "plan": 302,
+  "input_hashes_verified": true,
+  "article_finding_count": 8,
+  "article_finding_exclusion_count": 0,
+  "disposition_counts": {
+    "recovered_supported": 2,
+    "partial_supported": 5,
+    "missed_despite_available_evidence": 1,
+    "system_overreach_or_contradiction": 0
+  },
+  "plan277": {
+    "document_count": 25,
+    "application_count": 20,
+    "claim_count": 111,
+    "verified_claim_anchor_count": 308,
+    "mixed_speaker_application_count": 0,
+    "interviewer_only_application_count": 0
+  },
+  "plan286": {
+    "document_count": 25,
+    "application_count": 885,
+    "claim_count": 994,
+    "verified_claim_anchor_count": 11452,
+    "mixed_speaker_application_count": 882,
+    "interviewer_only_application_count": 3
+  },
+  "controls": {
+    "complete_denominator": true,
+    "source_anchor_verification": true,
+    "decision_mutations": true,
+    "zero_call": true
+  },
+  "api_call_count": 0,
+  "cost_usd": 0,
+  "decision": "preprocessing_or_context",
+  "decision_detail": "representative target-only source-unit replay",
+  "claim_boundary": {
+    "representative_vertical": true,
+    "heldout": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "default_change": false,
+    "sota": false
+  }
+}

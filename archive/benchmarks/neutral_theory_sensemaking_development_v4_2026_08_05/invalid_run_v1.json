@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "decision": "invalid_run",
+  "protocol_trace_prefix": "qualitative_coding/neutral-theory-sensemaking-development-v4",
+  "reason": "Terra intentionally returned an invalid sentinel because the closed concept-inventory rule prevented a lossless encoding; Luna was canceled after the peer failure.",
+  "observed_issue": "A required stable concept inventory should constrain identity for supplied concepts without prohibiting additional source-explicit meaning-bearing concepts.",
+  "encoder_events": [
+    {
+      "label": "A",
+      "model": "codex/gpt-5.6-terra",
+      "logical_call_id": "llmcall_b3797adeffbc49a88e989fe9235e1033",
+      "terminal_state": "intentional_invalid_output"
+    },
+    {
+      "label": "B",
+      "model": "codex/gpt-5.6-luna",
+      "logical_call_id": "llmcall_c8fc0f68c6a7472e842c999d91a21d74",
+      "terminal_state": "canceled_after_peer_failure"
+    }
+  ],
+  "reviewer_calls_started": 0,
+  "case_disposition": "development_case",
+  "claim_boundary": "This is not a semantic evaluation result."
+}

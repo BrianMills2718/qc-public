@@ -1,0 +1,1024 @@
+{
+  "model_name": "openrouter/openai/gpt-5.6-terra",
+  "prompt_revision": "proposition-evidence-audit-v10-corpus-counterevidence",
+  "proposition_audits": [
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": "commonly",
+          "qualifying_passage_ids": [
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:468eeae808f82298d5c1d22e68450a4d36d4927ae2415871cb56e216dcfa8c82",
+            "passage:73a9cb5e9d4d7bf0600553bc5ac9258b1141b3f20b028b5d777843e8ebd2f64c",
+            "passage:7c609d555dc84be0ef2a0c83393c35ee438b86c7e4972d7ec84ded5cc2b4616f",
+            "passage:835ee5b251d37f8b66c2e43b681b929ca335158b1ba410a9f4fd724373e1b899",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:da42ca1ae18253bed039e568d0445f747c74fa0d683a7c9dc7d2055e2b59fc21"
+          ],
+          "supporting_passage_ids": [
+            "passage:032501045ca779b6b4fffd009a77812edaa0445aded79dffe80c969f8f82a5cd",
+            "passage:2ae98ce236eabbfababb4bf119398289bfd7e3b1339fc67ac7d743c10ecfeb4b",
+            "passage:4f2f3c74bf3995424a0c3ea97a5eff4be74495b9cb8b9a170d184bc010f126fc",
+            "passage:5ca7074e804dc06b9bd3336c800c16b1d4725a017b55d7346a5ef29acd513887",
+            "passage:63a4af7b360148559a61231a1b70a62bbda06683b6c0afcd0fc10a945117f854",
+            "passage:6c59b44a4b902a4ae6aede627631ee34705957028550998d106f6bece2a9ae97",
+            "passage:7304590e78246a41132a835a2ee7dcb98c51290c34a6c65784a741405d2543fe",
+            "passage:9bc03753d0c000040864f79a232f375bb9ca6772cc490e4855841b5dc55f4395",
+            "passage:d2cc6c3f69ed69561ca586589eef05c56f3fd81a83c75317e24a41ed29650d77",
+            "passage:d98630d0af0f4c84a6f619435946e437ca17563dce43f65e6389da2dc739dc8e",
+            "passage:da42ca1ae18253bed039e568d0445f747c74fa0d683a7c9dc7d2055e2b59fc21",
+            "passage:ddcd8efd1a302cd8c11733edfdd0d712c20ae5083f076742faacfb7f3f1ac281",
+            "passage:f2459f49bf7035dcffa9036adcbd80b1de36200114ac890df7e723832ceafd60"
+          ],
+          "text": "Participants commonly characterized open science as public accessibility to research outputs and underlying materials, including publications, methods, data, code, and sometimes software."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:531cb74c3ca97de2ff523f794a7a2bdba3d08616274da47285faecb77724e36f",
+            "passage:e0df6099519f635739d9b3ada91dbcc88ba1e6a22fa529c9be0a51ef08b952ff"
+          ],
+          "supporting_passage_ids": [
+            "passage:093d393a698ddbf3fdff95ce6b9d24823442f656faec016130273795b797c6e4",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:ddcd8efd1a302cd8c11733edfdd0d712c20ae5083f076742faacfb7f3f1ac281"
+          ],
+          "text": "Interviewee 03 treated reproducibility as making procedures, data, and code available so that others can trace and critically evaluate research steps and reproduce results."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:7bc414db09e529861a649120c13b44c3e6650925587f62ffbe6228b87bd3efc3",
+            "passage:7c609d555dc84be0ef2a0c83393c35ee438b86c7e4972d7ec84ded5cc2b4616f",
+            "passage:ae00d912f799ed131730e644433ebb69b5968c4c8bb9dde6f738fececf2c9e6d",
+            "passage:b016dfa5dcaf234760e60611441dd4836a9d0203dc97c6540d583c5701b734a9"
+          ],
+          "text": "Interviewee 19 treated rigorous documentation of corpus-annotation decisions—including what was annotated, how, why, and which issues the team discussed—as making research reusable by others and by the researcher later."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:5ca7074e804dc06b9bd3336c800c16b1d4725a017b55d7346a5ef29acd513887"
+          ],
+          "text": "Interviewee 04 characterized openness as access to detailed methodology, including the research systems or software used, alongside datasets and published outputs."
+        }
+      ],
+      "candidate_set_sha256": "ef63ff9c2887c8e6f311596fee72da2061a273973edb0e52b50d04147d01b78a",
+      "proposition_id": "finding:0"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [
+            "passage:7304590e78246a41132a835a2ee7dcb98c51290c34a6c65784a741405d2543fe"
+          ],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:060167a04e19cbe776bcd7d1f6be51a2265b0943441ad024e3feb8bb433930e1",
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:6128cfad793f6cb379369a8695979efc4454c4daceb220951974d86803ce641c",
+            "passage:73a9cb5e9d4d7bf0600553bc5ac9258b1141b3f20b028b5d777843e8ebd2f64c",
+            "passage:781db351af206ed24b49c5394cfc3b8829b6da6e3d0a6ed96c98efc21508416d",
+            "passage:7bc414db09e529861a649120c13b44c3e6650925587f62ffbe6228b87bd3efc3",
+            "passage:7c609d555dc84be0ef2a0c83393c35ee438b86c7e4972d7ec84ded5cc2b4616f",
+            "passage:8300b2ae10cea695fbebb522a9a465a8da69aa51941b784df34f7b55a6aadc44",
+            "passage:eb409bbc69d657ba24f71e7ead55ee7fdc5e656c311aa2396d253579084df58b"
+          ],
+          "text": "Interviewees framed open practice as conditional rather than as requiring universal, immediate public disclosure."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:531cb74c3ca97de2ff523f794a7a2bdba3d08616274da47285faecb77724e36f",
+            "passage:71c9d74d0ddf0fea725627c214e11de622f7d1fa4f3663718b47b7c52dc46186",
+            "passage:8fecd7fa085df8a1548468ec46f9f56ec531542f41da2129f92663aab7e15e5d",
+            "passage:eb409bbc69d657ba24f71e7ead55ee7fdc5e656c311aa2396d253579084df58b"
+          ],
+          "supporting_passage_ids": [
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:47fbda60ef0a4071997a88205f7187ecce502b16f98e9691c56d43aecb20bc04",
+            "passage:531cb74c3ca97de2ff523f794a7a2bdba3d08616274da47285faecb77724e36f",
+            "passage:73a9cb5e9d4d7bf0600553bc5ac9258b1141b3f20b028b5d777843e8ebd2f64c",
+            "passage:793ee0049da884e940e130246a052c61fe5d754a3ec752499f1ba672609981e2",
+            "passage:7bc414db09e529861a649120c13b44c3e6650925587f62ffbe6228b87bd3efc3",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:bebdff652943950a170be145e375901017997bcbd4a9779586eed0ac5c79cb61"
+          ],
+          "text": "Privacy, consent, and the identifiability of recordings, video, and other human-subject data were described as constraints on public sharing, especially where anonymization would compromise relevant vocal or multimodal features."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:278b3aa74224f82b21d61a960f7e081fedf0ed8a4188b4bbec06fe571bfdf13e",
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:ad34067a52fbaa30f536953c590903462c5d66b9cf75c1243e25be7630af99b8",
+            "passage:c702b7a64162105725ea682b29b08c0ba88f0efc1f26dd191c60f2fbda92fd81"
+          ],
+          "text": "Copyright was described as limiting the public release of full corpus texts."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:502f544ead0e1ea5bf0e698e1ad81d4e001e7dd51ed61c3571acf739b6c9118f",
+            "passage:cbcfc790a9c698e4bd9a8010573e215c8d8259653f9b91799d0dfe4798ca4013",
+            "passage:dda0874afdb91efb68748ea9a289cb0c109bf3da02c6f92d188a8e3459c8719b"
+          ],
+          "supporting_passage_ids": [
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:278b3aa74224f82b21d61a960f7e081fedf0ed8a4188b4bbec06fe571bfdf13e",
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:5684487c20318cfcb58469d4502a13f1bf47b14c9edcdf21d5b007a63873d7b6",
+            "passage:82018f04ef8d55ac57635be162877c56073c463c64d1a2403784821d0193a495",
+            "passage:ad34067a52fbaa30f536953c590903462c5d66b9cf75c1243e25be7630af99b8",
+            "passage:bebdff652943950a170be145e375901017997bcbd4a9779586eed0ac5c79cb61",
+            "passage:cbcfc790a9c698e4bd9a8010573e215c8d8259653f9b91799d0dfe4798ca4013",
+            "passage:dda0874afdb91efb68748ea9a289cb0c109bf3da02c6f92d188a8e3459c8719b",
+            "passage:eb409bbc69d657ba24f71e7ead55ee7fdc5e656c311aa2396d253579084df58b"
+          ],
+          "text": "Interviewees described sharing derived measures, annotations, or transcripts, and providing access through applications, registration, institutional systems, or requests, as ways to share resources without unrestricted release of full source data."
+        }
+      ],
+      "candidate_set_sha256": "538431f40b0deb2be8309a746f00286e5b3f82f20b0745a7bc984f86a8aed99f",
+      "proposition_id": "finding:1"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": "widely",
+          "qualifying_passage_ids": [
+            "passage:6128cfad793f6cb379369a8695979efc4454c4daceb220951974d86803ce641c",
+            "passage:9ac40164761726f5495683634605639dae22136d1dd9156cc021a384966f341e",
+            "passage:e54718404a841c80f24bb6593534fc38942e29b022d332e6af8031a1f0bdcd17"
+          ],
+          "supporting_passage_ids": [
+            "passage:04bacfce2353ecdf852856780150bbf0a94ef83e6a4225b5387574281ab21f58",
+            "passage:0983c65d82f1a1486b44049bd77412d30ef0fdfd450ba41b86bf20d1fa7774d1",
+            "passage:25e53eff826000f391c24c93ceac68af2ed571f562fc76a8ba41d3fc863a8df5",
+            "passage:2ae98ce236eabbfababb4bf119398289bfd7e3b1339fc67ac7d743c10ecfeb4b",
+            "passage:2ec97ee82b229c825234e94f61e8388932c2f7f1facfef919f4563b385b18b8e",
+            "passage:4447f3710361926089a7d4dcc85047d97573e4feee06af109b00d9051f3df452",
+            "passage:46e1b754646bcddc46ab9188cf4e036e5b271d0db923c74ed105c23dbb3d1203",
+            "passage:521f6118cb548265e3ab7ff6b246622034192e92d66ddd1169a603f87dcb61ef",
+            "passage:5ca7074e804dc06b9bd3336c800c16b1d4725a017b55d7346a5ef29acd513887",
+            "passage:6c59b44a4b902a4ae6aede627631ee34705957028550998d106f6bece2a9ae97",
+            "passage:749904785181831f6a9a050d1edd0bb279646d6ed8f6f15efa2fab9d222e637e",
+            "passage:8523865103c0d2fda161ac20dc8e2f900cad94e085e099c4a2da1a934bb4df16",
+            "passage:feb611451dc35576e66540dc9d35bfff3db00b322bbf683089869257bb611600"
+          ],
+          "text": "Open-access publishing was widely valued in the interviews for making scholarship more equitable and accessible to the public, students, and researchers without institutional access."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": "repeatedly",
+          "qualifying_passage_ids": [
+            "passage:2a0fbf7a5c0feb72a7147c576985b9d1e0697bcb6866e578169281730e9173a5",
+            "passage:8523865103c0d2fda161ac20dc8e2f900cad94e085e099c4a2da1a934bb4df16",
+            "passage:ffd9e7afcc013cf06fd10024665e6ee269e80c553a269a4458c3b3e0c218d577"
+          ],
+          "supporting_passage_ids": [
+            "passage:055b91b3cc84de9e95a664509ba07df9c50a3cc2edb6957da2cfe9998b133709",
+            "passage:070b2827e80b124263d05bc1df6267807f01e087cda099a23550a51893b769e1",
+            "passage:08c1b376f29009886d406720d53da4605dc1b4858ea5bee4c86ad3f87687ec8a",
+            "passage:28c894fd5baa9712b2b58175d94bd0909e5ea9fbb720481aae7385fb4e03bf0d",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:4b276602139b65756888d07daf801d66d451a0f89e1b460c01b3d0180057bc4b",
+            "passage:7d0929841a2617a12af7d7605f97b5464839a957167e2c416c7902809013c164",
+            "passage:835ee5b251d37f8b66c2e43b681b929ca335158b1ba410a9f4fd724373e1b899",
+            "passage:8e81a0027a9120b09599335f5b73349cd70600c423b67fbec2565f2752e10e59",
+            "passage:995e4cf579f5cb8a829b6e86814d296c81773e71821b32b6a76f070f533fcf3b",
+            "passage:9d364778968538bb727a54223272585c190ac2db78a72663fc2fb66cc9a5d5e2",
+            "passage:b06d16f6763184f797d874fbf6bc5c16592b629b4983929abef29462b14359e8",
+            "passage:cab3241154c8c513108abfc309f0a72da331fc72b552baa860c940b855ceb13a",
+            "passage:e02ecb5f698a407944b72395aae1d6a11a720bb655e18e5c6675948b718d36e1",
+            "passage:f227a20b42481e0fd0e3d89f9b0ccf13d7e641d796ab0d1ac107a21863acabbf"
+          ],
+          "text": "APCs and the funding required for open-access publication were repeatedly described as financial barriers to open publishing, particularly for books and monographs."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:28c894fd5baa9712b2b58175d94bd0909e5ea9fbb720481aae7385fb4e03bf0d"
+          ],
+          "text": "Interviewee 02 had to seek funding from about ten funders and combine support from three sources to publish a short monograph open access."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:2c444a4cab77d1817eb75e2a29a6abd60b84e73eb577a12c044c3bb41e9a3134"
+          ],
+          "supporting_passage_ids": [
+            "passage:07e03d6a2b908eef143d9849a135476dd70832683c27d166e70df7b6b3fc3537",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:4b276602139b65756888d07daf801d66d451a0f89e1b460c01b3d0180057bc4b"
+          ],
+          "text": "Interviewees 03 and 08 portrayed commercial publishing arrangements as exploitative: Interviewee 03 objected to publishers retaining copyright over publicly funded research, while Interviewee 08 criticized high prices maintained through publisher concentration and unpaid academic labour."
+        }
+      ],
+      "candidate_set_sha256": "56cfa0365a9be34866f3fda1d7d5e603cc714e056bea6129c05ba09dd94111d8",
+      "proposition_id": "finding:2"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:b936a13e556da96d9e7b930b09be983365f0e5db7408d00f8701c3d955123790"
+          ],
+          "supporting_passage_ids": [
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:2a0fbf7a5c0feb72a7147c576985b9d1e0697bcb6866e578169281730e9173a5",
+            "passage:36c1d604b32d95767999f61260d3e92ba5982b1d37e69683d647c47b1dc6cf0a",
+            "passage:9085655ca3f0bdb8e753436b5e7fb28202b91b7d4b60c3e4408765ac681dbe11",
+            "passage:ad34067a52fbaa30f536953c590903462c5d66b9cf75c1243e25be7630af99b8",
+            "passage:af4dea506119eee4a1f04520af5e3a4fe1dbbb2ba1af77ce97f216b95cd450e5",
+            "passage:c59687db4007363996bb778768e84667306a24fe22383ad721ede983969eb070",
+            "passage:ce0c766e915aca485c08b38152846fe9f625b908458ebc89fd0760eae59b1401"
+          ],
+          "text": "For Interviewees 06, 11, and 17, supervisors, project members, and peers encouraged preregistration and the sharing of data or research materials as ordinary research practices."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:537ef15107fe4c8097bffeef7b22c12217ab1dbc4a09355c4ebdf363500e7289"
+          ],
+          "supporting_passage_ids": [
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:378504525c7dc79bc4e037ca4235db43027d7c9ef1cfa9841034c8337ba9a00b",
+            "passage:508ba12b07ff21e821a1f4b8937c4b303ea0afd57b6a653678dbcee4f78ed7b1",
+            "passage:537ef15107fe4c8097bffeef7b22c12217ab1dbc4a09355c4ebdf363500e7289",
+            "passage:619b56cfc116b756c70f1008419c6bbab63173682893106bf360c07c6d9f139e",
+            "passage:6378d54eb27d648876a57287ae8cd41c226adbb863e84eec932f61f16e9432bb",
+            "passage:6438cd8c7e1113d91477ad30ca303007e37589f40969fbfd8f01a6ff67e89cde",
+            "passage:72681b4fdf4a86158f8bbace4318e6df8c4a924a95a8cf2eb9677cbbb2ecec77",
+            "passage:7f62367f4672330b6eed1674d27ddb6a25cf84abf84b1bd9781972c0af974cda",
+            "passage:a648a390f32cc0c3295a6b2e0e371d41bb646e25878c265032cea12d6fcc8ef0",
+            "passage:b016dfa5dcaf234760e60611441dd4836a9d0203dc97c6540d583c5701b734a9",
+            "passage:ce0c766e915aca485c08b38152846fe9f625b908458ebc89fd0760eae59b1401",
+            "passage:d4076ee276407127e166ebb7fa90dee511d00c3481e92d49d3bb18e3fcd925c6",
+            "passage:d99c9fbb9513f79f399e31e89ef7f91173e403bea59b5f212ddfa95296a4b9a2"
+          ],
+          "text": "Interviewees also developed awareness and practical knowledge of open research through libraries, doctoral or other courses, workshops, conference sessions, and research-group discussions."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:18ea32d404d2101707de201484f4a7a948dbfe52be63bc68fe61a3e94f4d4a67",
+            "passage:65f0784d8723ac25929f70277c942176824b946318c5228a8a67cf8f259b4c05",
+            "passage:87ae84cd0be92ffd980dab32bbe40a512aefbdf0e65661497ae8b96dd542cf86",
+            "passage:a648a390f32cc0c3295a6b2e0e371d41bb646e25878c265032cea12d6fcc8ef0"
+          ],
+          "text": "Interviewee 07 found it difficult to understand a study when its code was unavailable, and Interviewee 13 described frustration when authors would not provide data needed to replicate or understand an analysis."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:619b56cfc116b756c70f1008419c6bbab63173682893106bf360c07c6d9f139e",
+            "passage:6438cd8c7e1113d91477ad30ca303007e37589f40969fbfd8f01a6ff67e89cde",
+            "passage:72681b4fdf4a86158f8bbace4318e6df8c4a924a95a8cf2eb9677cbbb2ecec77",
+            "passage:b016dfa5dcaf234760e60611441dd4836a9d0203dc97c6540d583c5701b734a9",
+            "passage:d4076ee276407127e166ebb7fa90dee511d00c3481e92d49d3bb18e3fcd925c6"
+          ],
+          "supporting_passage_ids": [
+            "passage:093d393a698ddbf3fdff95ce6b9d24823442f656faec016130273795b797c6e4",
+            "passage:1db92a408cacf184aaf2155a98dfa1dd66908fe807a76613238e7ae1b8a96bba",
+            "passage:537ef15107fe4c8097bffeef7b22c12217ab1dbc4a09355c4ebdf363500e7289",
+            "passage:5a3a7c3fa873ecb4f01e081edbf140f53885cb46a4577e3ce4338545af7932a7",
+            "passage:600ef572640be2df1e860e1b9f995a0412796a28533ee53394d5b0dcd55d14f5",
+            "passage:6aec8fbe27082683ec5dda9eec80fb93e1a2a94aa22d962992cfc7c5297025a7",
+            "passage:8300b2ae10cea695fbebb522a9a465a8da69aa51941b784df34f7b55a6aadc44",
+            "passage:8815e796979f8ab8201f20fca60769a843182630331941309147d17aa240028b",
+            "passage:8ddc69524506b9d379400cea759a7f8d5292fa9098e4721511c960040cf7a296",
+            "passage:e2df8eafe31dc5a9c717b99ae45ce6430c29b802678cb07c3714efaae28a1ed4",
+            "passage:f2459f49bf7035dcffa9036adcbd80b1de36200114ac890df7e723832ceafd60"
+          ],
+          "text": "Awareness of open research did not consistently originate in standard formal disciplinary training: several interviewees described no, limited, or late exposure in their studies, or learned through reviewers, self-directed activity, publications, online resources, or external initiatives."
+        }
+      ],
+      "candidate_set_sha256": "bcac326317a85b51640eb2da69c22251b66b58b43f0daddcbd683e1c8ec8d64f",
+      "proposition_id": "finding:3"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:2c06c77f787e6bd500ecd2cd81e789469c66d3e395974d5016612ecc92c885d8",
+            "passage:459eef255a858a0c97887414eda66d01594cdeb5ae3476736343c9765441d0d1",
+            "passage:e8b5cc8b199e84f88769e8c693dacaa89aec32ee932ea2346572123ae05ee008"
+          ],
+          "supporting_passage_ids": [
+            "passage:05f389cb460a973026ba6e395b620ef87834acd290d681610f70193c8c17b33e",
+            "passage:1ab29290e4a7e1f2f9e7970b575f53ccaf55847c74a4b2a478ed37eab9c88c2d",
+            "passage:1d35dc3784fe945b0cc654ba0281f1501fb14369a6e169be58eb68be5e289206",
+            "passage:2eae48060d7938508d1e41bc38224a42c40fd6f5389e8803257f8e01290da685",
+            "passage:459eef255a858a0c97887414eda66d01594cdeb5ae3476736343c9765441d0d1",
+            "passage:531cb74c3ca97de2ff523f794a7a2bdba3d08616274da47285faecb77724e36f",
+            "passage:6128cfad793f6cb379369a8695979efc4454c4daceb220951974d86803ce641c",
+            "passage:86c29c475c8ea66f573653b04a53c1b63bbffe489d2ab38b402532bd87ca5584",
+            "passage:874670069c0e56febcf6efe3d883f6d7bfc4a2c2d0fa1241843cf84dd84c6392",
+            "passage:e8b5cc8b199e84f88769e8c693dacaa89aec32ee932ea2346572123ae05ee008",
+            "passage:f66593d370ed69bb73bf626affa2fb1aa1b1203ab5d479b801c35fb0c1d2f8b6"
+          ],
+          "text": "Interviewees described openness and sharing practices in linguistics as varying across subdisciplines and local institutional, training, and research-group settings."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:2e55bca374f564ab375669165dcd078747bc461618816f6ddb896fcd0eb70805",
+            "passage:30a2589b0c10e6ecffad3bcd4c12adac6ac54dd4a35bcec5d94966c30eb7156b",
+            "passage:87ae84cd0be92ffd980dab32bbe40a512aefbdf0e65661497ae8b96dd542cf86",
+            "passage:a093f2c19ea92a1ce993e500bbc85650b1585a00594a3a07415a3340e0f2cc34",
+            "passage:bc77089c324d6913b3fabc25bc26fedceb3ce5facce98faa79d9d42363003f0c",
+            "passage:e8b5cc8b199e84f88769e8c693dacaa89aec32ee932ea2346572123ae05ee008"
+          ],
+          "supporting_passage_ids": [
+            "passage:05f389cb460a973026ba6e395b620ef87834acd290d681610f70193c8c17b33e",
+            "passage:1144d2c6b6fa33c5ab9d6c754604bfa153435a731b224a5580bdd97f93cc0a3d",
+            "passage:12f2e8f080dc75c2e04d02d9d85505b20fb7c83e7325031ad23d291fdf90d2d5",
+            "passage:1ab29290e4a7e1f2f9e7970b575f53ccaf55847c74a4b2a478ed37eab9c88c2d",
+            "passage:1d35dc3784fe945b0cc654ba0281f1501fb14369a6e169be58eb68be5e289206",
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:2e55bca374f564ab375669165dcd078747bc461618816f6ddb896fcd0eb70805",
+            "passage:5d90b764c09a8b1e90437ff3f339650018a92ef42aa769da17d2ebc633f8b2e0",
+            "passage:5ef3cb5440ff2c9113a061cd4098418e383cf9c9e3eab24f6c93d777edaab626",
+            "passage:7144375cabe3f326539cd972737c13cc437edb2156dd85cc6afe718a614e1d46",
+            "passage:84b3b1aa328425fa547347adda0a145b82db993725204581f67e7b2b759548fb",
+            "passage:874670069c0e56febcf6efe3d883f6d7bfc4a2c2d0fa1241843cf84dd84c6392",
+            "passage:93690ae7d89972c09ae65e75be9ecd233dd3d0b86aee8aeab8f571e249b6bda0",
+            "passage:93c43bcd1024caa6850d31891258ab5dc4a2a52a54bcbb062dc0e0ff9ec82394",
+            "passage:a093f2c19ea92a1ce993e500bbc85650b1585a00594a3a07415a3340e0f2cc34",
+            "passage:a2b577ce79de4ab7109aa4cf305bd8481f6807758436dcf814c78cd5dc672c25",
+            "passage:ae00d912f799ed131730e644433ebb69b5968c4c8bb9dde6f738fececf2c9e6d",
+            "passage:bc77089c324d6913b3fabc25bc26fedceb3ce5facce98faa79d9d42363003f0c",
+            "passage:dfad3acda7af6428dd389dc5affe0d6a4acd4b617ad2898b28a772c859f9ad16",
+            "passage:f64fa8b98ab658ef1338e91e0348a2168ce077bd76d59d14754e79322523b563"
+          ],
+          "text": "Interviewees described computational linguistics, phonetics, psycholinguistics, corpus linguistics, and other data-intensive contexts as comparatively conducive to sharing code, data, scripts, corpora, documentation, or other research materials."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:30a2589b0c10e6ecffad3bcd4c12adac6ac54dd4a35bcec5d94966c30eb7156b",
+            "passage:87ae84cd0be92ffd980dab32bbe40a512aefbdf0e65661497ae8b96dd542cf86",
+            "passage:a093f2c19ea92a1ce993e500bbc85650b1585a00594a3a07415a3340e0f2cc34"
+          ],
+          "supporting_passage_ids": [
+            "passage:05f389cb460a973026ba6e395b620ef87834acd290d681610f70193c8c17b33e",
+            "passage:1d35dc3784fe945b0cc654ba0281f1501fb14369a6e169be58eb68be5e289206",
+            "passage:531cb74c3ca97de2ff523f794a7a2bdba3d08616274da47285faecb77724e36f",
+            "passage:5d90b764c09a8b1e90437ff3f339650018a92ef42aa769da17d2ebc633f8b2e0",
+            "passage:5ef3cb5440ff2c9113a061cd4098418e383cf9c9e3eab24f6c93d777edaab626",
+            "passage:84b3b1aa328425fa547347adda0a145b82db993725204581f67e7b2b759548fb",
+            "passage:87ae84cd0be92ffd980dab32bbe40a512aefbdf0e65661497ae8b96dd542cf86",
+            "passage:a093f2c19ea92a1ce993e500bbc85650b1585a00594a3a07415a3340e0f2cc34",
+            "passage:b06d16f6763184f797d874fbf6bc5c16592b629b4983929abef29462b14359e8",
+            "passage:e8b5cc8b199e84f88769e8c693dacaa89aec32ee932ea2346572123ae05ee008"
+          ],
+          "text": "Interviewees described qualitative, applied, assessment, fieldwork, and humanities-oriented work as facing different constraints on openness, including copyright, privacy and ethics, labour-intensive data collection, publication costs, and differing research aims."
+        }
+      ],
+      "candidate_set_sha256": "0cc4e3e19b895bcc0b307f94d0955aad963ddcd837acf5b0088c47077a32360e",
+      "proposition_id": "finding:4"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:240535319584e4d4841cb7670b80df5979fa9b8fa9456b6f32c4ae2faad116bd",
+            "passage:b160f1accfc91fccaad189bb5359595d45bec5b097be70012a3cb8ba312f3dea",
+            "passage:c778adfde156d2cf7edfd32c95273e6ebeb1b608c76a817507a05560a6ffa8b8",
+            "passage:cab3241154c8c513108abfc309f0a72da331fc72b552baa860c940b855ceb13a",
+            "passage:ddfa7b25f55d0ca9b48e0c2af8ab83a3bb649c7d536e1e20dfa37edf38d905a2"
+          ],
+          "supporting_passage_ids": [
+            "passage:009963c20129aef7f640395c8925a33aedc4bd6854cfb4c98306b719639d0988",
+            "passage:0ff712a097b8adf798077796fdc53fcb0d3cf8abb831797a024767a9ef4093e8",
+            "passage:14f60c3149ebd928276a7c831db0f76c40e8b6561f2c0f982c92d74d0f3a1841",
+            "passage:151c55a0a162d283da259a8b4542a3f1fe331e118fa94b4b07d24a1f8835266d",
+            "passage:256c6969e3dfead1be0057cbc4f7220221d491f13e084cdf46f2ff719c388f7a",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:5d90b764c09a8b1e90437ff3f339650018a92ef42aa769da17d2ebc633f8b2e0",
+            "passage:73a9cb5e9d4d7bf0600553bc5ac9258b1141b3f20b028b5d777843e8ebd2f64c",
+            "passage:83d92c611aa871061a55bcb5df2839e2b9f9b6176a3c01eae230c7fcee944476",
+            "passage:8e21d8433b3adb572aa159d86da50115c7c7e63245928afe60fa367e3467f5c0",
+            "passage:dd56926b9d03f15253a316aee0aa382d85d706af6ab673b76774e71c0a394313",
+            "passage:f21573db97abd9c1db0249f350037863fb5815a46a1c7e2434c7c718c6703d9f",
+            "passage:f6c22929ebf6929a843cbc78389f78bed9303deaca71a6ff497a8a03454f4ca9"
+          ],
+          "text": "Interviewees who value open sharing describe the time-intensive work of curation, documentation, anonymization, permissions, and preparation as delaying or limiting what they share."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:cab3241154c8c513108abfc309f0a72da331fc72b552baa860c940b855ceb13a"
+          ],
+          "supporting_passage_ids": [
+            "passage:0374cd73089460954b7f9d1129009b4ad852dc7eaf301e93cce19e72ac5057a8",
+            "passage:1947b7660ac6a9359f39316b3e4132f9984c6c79a2700ad7db629fa1cd47b283",
+            "passage:4c67f24b7ef3b6034b2112a7a917de46800de279c3a47602b8b71b4b113fe1d1",
+            "passage:52ff74a871055b5df084a1fa55b9442f04861af53e59a57e1982c2b2f57946aa",
+            "passage:58ef8b296cb799b545b73f0751052a6293802e1db3d36966d160dba1d2075782",
+            "passage:5d3281e9112fe04bc35c4113f3818691009cc5906dd7a6d56c9605047788017b",
+            "passage:ace5ed3b9fc5123c5176a20fdf2a69d09ffe7ffd1f296439337fa012328f3ec7",
+            "passage:b936a13e556da96d9e7b930b09be983365f0e5db7408d00f8701c3d955123790",
+            "passage:df87d09440096cd489ed4f699302a184e7d329c8413da6b512246bc0d8232581",
+            "passage:f6c22929ebf6929a843cbc78389f78bed9303deaca71a6ff497a8a03454f4ca9"
+          ],
+          "text": "Interviewees describe limited technical literacy, insufficient training or support, and incompatible or hard-to-find sharing platforms as barriers to implementing open-sharing practices."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:b016dfa5dcaf234760e60611441dd4836a9d0203dc97c6540d583c5701b734a9",
+            "passage:c778adfde156d2cf7edfd32c95273e6ebeb1b608c76a817507a05560a6ffa8b8",
+            "passage:cab3241154c8c513108abfc309f0a72da331fc72b552baa860c940b855ceb13a"
+          ],
+          "supporting_passage_ids": [
+            "passage:0ff712a097b8adf798077796fdc53fcb0d3cf8abb831797a024767a9ef4093e8",
+            "passage:256c6969e3dfead1be0057cbc4f7220221d491f13e084cdf46f2ff719c388f7a",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:5d90b764c09a8b1e90437ff3f339650018a92ef42aa769da17d2ebc633f8b2e0",
+            "passage:b936a13e556da96d9e7b930b09be983365f0e5db7408d00f8701c3d955123790",
+            "passage:dd45840b2a4cfe886af00da2d15ccee979accbafe0c42bce9c31374de3fc421a",
+            "passage:dd56926b9d03f15253a316aee0aa382d85d706af6ab673b76774e71c0a394313",
+            "passage:f21573db97abd9c1db0249f350037863fb5815a46a1c7e2434c7c718c6703d9f"
+          ],
+          "text": "Interviewees describe concerns about criticism, errors, appropriation of data or ideas, and career rewards tied to conventional publication as reasons to hesitate over sharing research materials."
+        }
+      ],
+      "candidate_set_sha256": "4bbf1fbd01674eb5e0fb7a14eb25c2e396c752b51b6218279f160fce020510c7",
+      "proposition_id": "finding:5"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [
+            "passage:f1f48b92238447dd44656d37c0514a8fc79f8a193379c0d44e3751cfb3e5bcee"
+          ],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:3c93d6cb3e6884f1fe6ef864671cbaf7b5f2ea8e0318eadda7623e0e31e5f803",
+            "passage:d06368d981d14c6c104951dd3b85d0f94a3b877328571ba1d15ff388092c54b6",
+            "passage:db09ddf530977e19883f90d4aae9cf595089aa0a1f7ff053ee91b80e0889fc44",
+            "passage:dd45840b2a4cfe886af00da2d15ccee979accbafe0c42bce9c31374de3fc421a",
+            "passage:dd56926b9d03f15253a316aee0aa382d85d706af6ab673b76774e71c0a394313",
+            "passage:f6c22929ebf6929a843cbc78389f78bed9303deaca71a6ff497a8a03454f4ca9"
+          ],
+          "supporting_passage_ids": [
+            "passage:0374cd73089460954b7f9d1129009b4ad852dc7eaf301e93cce19e72ac5057a8",
+            "passage:0eeba48d9256484440d64b20dfe34a1761643fe584e09bbdcf42b7a008216553",
+            "passage:1947b7660ac6a9359f39316b3e4132f9984c6c79a2700ad7db629fa1cd47b283",
+            "passage:1d35dc3784fe945b0cc654ba0281f1501fb14369a6e169be58eb68be5e289206",
+            "passage:1db92a408cacf184aaf2155a98dfa1dd66908fe807a76613238e7ae1b8a96bba",
+            "passage:2be5f4ed12c9ffa8911d65678fc7a73bc6b9d1165f815a0b54cf28898579cc40",
+            "passage:2ccd2ab6745ef6d0339f32d6caead90a01575d50e5cf8e1f90ddab84a8a874bd",
+            "passage:3079f412920600b07ee73e170fff8e6a795c67ce107ae58c487735768462baec",
+            "passage:3c93d6cb3e6884f1fe6ef864671cbaf7b5f2ea8e0318eadda7623e0e31e5f803",
+            "passage:46c2a4a2f9bb77d66054dc9722e8f64e144f85cf03caf8ceba389c75e28ec859",
+            "passage:52ff74a871055b5df084a1fa55b9442f04861af53e59a57e1982c2b2f57946aa",
+            "passage:55e9350348b7694caa66568b4087efaab5d6e9f6ddb473f3ad2ea0dfe7978d13",
+            "passage:5d2ebe92241fca9227f72196bc98fdbd5d7620e9d5f543efc5f5c14f2a92e45e",
+            "passage:600ef572640be2df1e860e1b9f995a0412796a28533ee53394d5b0dcd55d14f5",
+            "passage:61470add6e9bc1433b83e3b17c6348099f5e5e223b772a73a7cf9933b114af9d",
+            "passage:619b56cfc116b756c70f1008419c6bbab63173682893106bf360c07c6d9f139e",
+            "passage:7583018dadd82f9081875e43195b3a9ea15fa187a49d7db126f632f6eabdf729",
+            "passage:8c2b1cb7f83ac25cc59e3573678bc0e350674f8e7b703b7115c543e3d5831cd5",
+            "passage:9640e1e9570b51001556376888fdf87013a15cf073f94f6ae36ca4ca55c437af",
+            "passage:a96f48afbc0cdd12f2e6e176174381cbb94ff988b03be040575a041c38eb8b5b",
+            "passage:b823fec5dad9cb6ecf5519fd6abac53d5f4fd1a7831c45bd4f14cf21623b855c",
+            "passage:bc0d2f90d6ec5a217f2f3ad0ff9e240f1d0e9700e97e8db43d056c9cabf3557d",
+            "passage:bebcc71cc985736a7cd057e533b5cbd3d40ed7487a420830865b9e2e3ff4fc57",
+            "passage:c2fe25567f632e3e415fa5e6a81b4debded0f88aa1ba6a148065b962c27b49ff",
+            "passage:c3436124c87a5aef48dc572d83e3fe581a06fc89214f3e33cd43be0993cfb2f0",
+            "passage:d06368d981d14c6c104951dd3b85d0f94a3b877328571ba1d15ff388092c54b6",
+            "passage:d931b8a41e34334892be5bdd9f3ff661cd18c85661ad8748e217cd7b4f36ccf7",
+            "passage:d99c9fbb9513f79f399e31e89ef7f91173e403bea59b5f212ddfa95296a4b9a2",
+            "passage:dd45840b2a4cfe886af00da2d15ccee979accbafe0c42bce9c31374de3fc421a",
+            "passage:dd56926b9d03f15253a316aee0aa382d85d706af6ab673b76774e71c0a394313",
+            "passage:e91bf3292db1e407e2d3747f070ffb30636fd68e34fcad9644a0c1f2111070c6",
+            "passage:ea171562de5370aa04f44df7be465448f0c071a6e39e5b4eb7e9fb62f5a86201",
+            "passage:f0f831fc0c4ff4486473017acc00985579fab64610e7b3b620ff3da3b764a916",
+            "passage:f22006c742a8e9c107cb3cb4eea1334a27bf3844f9c1c924be250e1f47a365c2",
+            "passage:fbda7ccc4e6815ee347d3ec1ebeebd6f25e8efdc33b119d97d2aafc7a4761b3a"
+          ],
+          "text": "Participants favored practical, early-stage training and mentorship in open-science practices, delivered through low-threshold outreach, visible examples, and supportive feedback."
+        },
+        {
+          "contradictory_passage_ids": [
+            "passage:f908ebe3eaad2ea6210c7631b914c7e659ef2914eeb51edbe56f2d5fcad5b777"
+          ],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:0f5a33382b40d8734f1c236831bba8cd1253f0bcffad3c8284d45d99c578a1ab",
+            "passage:107e797d5b589ecb53403a5d656904f0565f2c54eb6c27a500e8c55ce251542d",
+            "passage:1d35dc3784fe945b0cc654ba0281f1501fb14369a6e169be58eb68be5e289206",
+            "passage:240535319584e4d4841cb7670b80df5979fa9b8fa9456b6f32c4ae2faad116bd",
+            "passage:2c66eb8e6434360c6142c42cb14eef6a4bfc72eaaa9cd0560b23ae7c3bdc893f",
+            "passage:3c0ea01d0adb4e9337760b25795872c50d4b93db309c9a42fbd81f8ee8d80940",
+            "passage:736fa2865f46d98bf92b487423763f53f3186ec787338f87fd74b96e29dfa52d",
+            "passage:7c35849f19fc1dddd18856dee34299cb83e1a381b7b980293f53e157191705fa",
+            "passage:82ec3cdc530fc1062c2440c625b53bf601d96cba5ae3d825689acdf9dec0ef2e",
+            "passage:8c024d097747de18aa8eb99514697c182fb13a64621af098b869c5a74192dbf0",
+            "passage:a093f2c19ea92a1ce993e500bbc85650b1585a00594a3a07415a3340e0f2cc34",
+            "passage:b9d0939545239b86eb26697f9242857478f461c612f04598e06661f409a3979e",
+            "passage:c702b7a64162105725ea682b29b08c0ba88f0efc1f26dd191c60f2fbda92fd81",
+            "passage:eb0763f1153041d990f38f556380ae722f11a724e4b003074c0b690ca3bcad67",
+            "passage:f133b4b3154e93109293721f3a594ccaf8b9d65f167ac89247ae8701edc3ff01"
+          ],
+          "supporting_passage_ids": [
+            "passage:093d393a698ddbf3fdff95ce6b9d24823442f656faec016130273795b797c6e4",
+            "passage:0ff712a097b8adf798077796fdc53fcb0d3cf8abb831797a024767a9ef4093e8",
+            "passage:107e797d5b589ecb53403a5d656904f0565f2c54eb6c27a500e8c55ce251542d",
+            "passage:1947b7660ac6a9359f39316b3e4132f9984c6c79a2700ad7db629fa1cd47b283",
+            "passage:1d35dc3784fe945b0cc654ba0281f1501fb14369a6e169be58eb68be5e289206",
+            "passage:240535319584e4d4841cb7670b80df5979fa9b8fa9456b6f32c4ae2faad116bd",
+            "passage:3079f412920600b07ee73e170fff8e6a795c67ce107ae58c487735768462baec",
+            "passage:4204abc474ea2079d03aee7e0c7d777496065a36e6cbe352e99ec4d49320cc3d",
+            "passage:4447f3710361926089a7d4dcc85047d97573e4feee06af109b00d9051f3df452",
+            "passage:46c2a4a2f9bb77d66054dc9722e8f64e144f85cf03caf8ceba389c75e28ec859",
+            "passage:479427534b8c6d93565fdcf17da9b111b4170a37243fe29efe67ea17ff5016c4",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:50a7b3a28eca6593e76c70fb8d4f5c44372c891c550385422b21522127e45540",
+            "passage:8815e796979f8ab8201f20fca60769a843182630331941309147d17aa240028b",
+            "passage:9640e1e9570b51001556376888fdf87013a15cf073f94f6ae36ca4ca55c437af",
+            "passage:9d82eac21b359753fc6a32060fa7d5e8dbaeee09c14a3c838bdc6877b9d7c43a",
+            "passage:a16816f03a83635cfae232d4b02d4cffb070e4016919ea7153878bfcc0331b4a",
+            "passage:b160f1accfc91fccaad189bb5359595d45bec5b097be70012a3cb8ba312f3dea",
+            "passage:da42ca1ae18253bed039e568d0445f747c74fa0d683a7c9dc7d2055e2b59fc21",
+            "passage:ea171562de5370aa04f44df7be465448f0c071a6e39e5b4eb7e9fb62f5a86201",
+            "passage:eba4cec95209510aa341e64d0d47374bdc69176e6b9bf92cf2238d287eca592a",
+            "passage:f1f48b92238447dd44656d37c0514a8fc79f8a193379c0d44e3751cfb3e5bcee",
+            "passage:f401d27192e4bbeecf75079f8693e5d70e6b3a2daf76a6988dfac3bb86a17940",
+            "passage:f6c22929ebf6929a843cbc78389f78bed9303deaca71a6ff497a8a03454f4ca9"
+          ],
+          "text": "Participants favored journal, conference, funder, and institutional requirements for open-science practices when they are conditional on feasibility and permit justified exceptions."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:28c894fd5baa9712b2b58175d94bd0909e5ea9fbb720481aae7385fb4e03bf0d",
+            "passage:8e21d8433b3adb572aa159d86da50115c7c7e63245928afe60fa367e3467f5c0",
+            "passage:f227a20b42481e0fd0e3d89f9b0ccf13d7e641d796ab0d1ac107a21863acabbf"
+          ],
+          "supporting_passage_ids": [
+            "passage:0374cd73089460954b7f9d1129009b4ad852dc7eaf301e93cce19e72ac5057a8",
+            "passage:055b91b3cc84de9e95a664509ba07df9c50a3cc2edb6957da2cfe9998b133709",
+            "passage:0883eb1a69a45c3bf07edd02e78639c9666b9307b16e8df08a1e24bfc4d3926c",
+            "passage:0ff712a097b8adf798077796fdc53fcb0d3cf8abb831797a024767a9ef4093e8",
+            "passage:23ebe314b0dc07571022a1f4e28bc8fa063e67eb82a03af42a6b516a0ba59727",
+            "passage:28c894fd5baa9712b2b58175d94bd0909e5ea9fbb720481aae7385fb4e03bf0d",
+            "passage:3079f412920600b07ee73e170fff8e6a795c67ce107ae58c487735768462baec",
+            "passage:30fcba8900cfd56f8445916525ffdb44bd8b1ce60cc31dd5adf2b4f137b88305",
+            "passage:4204abc474ea2079d03aee7e0c7d777496065a36e6cbe352e99ec4d49320cc3d",
+            "passage:44547ea7ce96141af0b2333d31910d9335efbd1330e4e50d6ff8430634dd3787",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:7c35849f19fc1dddd18856dee34299cb83e1a381b7b980293f53e157191705fa",
+            "passage:82ec3cdc530fc1062c2440c625b53bf601d96cba5ae3d825689acdf9dec0ef2e",
+            "passage:8e21d8433b3adb572aa159d86da50115c7c7e63245928afe60fa367e3467f5c0",
+            "passage:9640e1e9570b51001556376888fdf87013a15cf073f94f6ae36ca4ca55c437af",
+            "passage:9d364778968538bb727a54223272585c190ac2db78a72663fc2fb66cc9a5d5e2",
+            "passage:b160f1accfc91fccaad189bb5359595d45bec5b097be70012a3cb8ba312f3dea",
+            "passage:d931b8a41e34334892be5bdd9f3ff661cd18c85661ad8748e217cd7b4f36ccf7",
+            "passage:ea171562de5370aa04f44df7be465448f0c071a6e39e5b4eb7e9fb62f5a86201",
+            "passage:f1f48b92238447dd44656d37c0514a8fc79f8a193379c0d44e3751cfb3e5bcee"
+          ],
+          "text": "Participants favored aligning funding, career evaluation, and recognition with open-science practice and resourcing the time-intensive labor required to make research open."
+        }
+      ],
+      "candidate_set_sha256": "14f2904e3f8bc02978ef9947834be87e5521a2dd8d37dd758a321801c631adb5",
+      "proposition_id": "finding:6"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:442c78ed10610061ea985df083b1722e68094c6264ce5158882387d0f4b7a4eb",
+            "passage:5684487c20318cfcb58469d4502a13f1bf47b14c9edcdf21d5b007a63873d7b6",
+            "passage:9bc03753d0c000040864f79a232f375bb9ca6772cc490e4855841b5dc55f4395",
+            "passage:ad34067a52fbaa30f536953c590903462c5d66b9cf75c1243e25be7630af99b8",
+            "passage:d2cc6c3f69ed69561ca586589eef05c56f3fd81a83c75317e24a41ed29650d77"
+          ],
+          "text": "Interviewees value openness for making research processes, data decisions, and materials more transparent and open to scrutiny or replication."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [],
+          "supporting_passage_ids": [
+            "passage:46e1b754646bcddc46ab9188cf4e036e5b271d0db923c74ed105c23dbb3d1203",
+            "passage:6128cfad793f6cb379369a8695979efc4454c4daceb220951974d86803ce641c",
+            "passage:749904785181831f6a9a050d1edd0bb279646d6ed8f6f15efa2fab9d222e637e",
+            "passage:cbcfc790a9c698e4bd9a8010573e215c8d8259653f9b91799d0dfe4798ca4013"
+          ],
+          "text": "Interviewees link openness with broader access to research and with concerns about whether publication models include or exclude researchers and readers with limited institutional resources."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:6128cfad793f6cb379369a8695979efc4454c4daceb220951974d86803ce641c",
+            "passage:71c9d74d0ddf0fea725627c214e11de622f7d1fa4f3663718b47b7c52dc46186",
+            "passage:8fecd7fa085df8a1548468ec46f9f56ec531542f41da2129f92663aab7e15e5d"
+          ],
+          "supporting_passage_ids": [
+            "passage:0229236865bbb56e97a7f4b7bd47ea8e3882311ba6cd60e3f5347d50983b49ed",
+            "passage:060167a04e19cbe776bcd7d1f6be51a2265b0943441ad024e3feb8bb433930e1",
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:278b3aa74224f82b21d61a960f7e081fedf0ed8a4188b4bbec06fe571bfdf13e",
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:7bc414db09e529861a649120c13b44c3e6650925587f62ffbe6228b87bd3efc3",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:ad34067a52fbaa30f536953c590903462c5d66b9cf75c1243e25be7630af99b8",
+            "passage:bebdff652943950a170be145e375901017997bcbd4a9779586eed0ac5c79cb61"
+          ],
+          "text": "Interviewees treat copyright, consent, privacy, and data-protection constraints as reasons not to make all research materials publicly available."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:502f544ead0e1ea5bf0e698e1ad81d4e001e7dd51ed61c3571acf739b6c9118f",
+            "passage:9e2e1245fe2dac9ca081d37a265502996484152d7440dea11856e70c187b176d"
+          ],
+          "supporting_passage_ids": [
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:278b3aa74224f82b21d61a960f7e081fedf0ed8a4188b4bbec06fe571bfdf13e",
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:4f696e26c1734534b3401945920e3b2041de8bc9affcf99a12084eda9f63c2d4",
+            "passage:7bc414db09e529861a649120c13b44c3e6650925587f62ffbe6228b87bd3efc3",
+            "passage:82018f04ef8d55ac57635be162877c56073c463c64d1a2403784821d0193a495",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:ad34067a52fbaa30f536953c590903462c5d66b9cf75c1243e25be7630af99b8",
+            "passage:bebdff652943950a170be145e375901017997bcbd4a9779586eed0ac5c79cb61",
+            "passage:dda0874afdb91efb68748ea9a289cb0c109bf3da02c6f92d188a8e3459c8719b",
+            "passage:f908ebe3eaad2ea6210c7631b914c7e659ef2914eeb51edbe56f2d5fcad5b777"
+          ],
+          "text": "Rather than treating release as all or nothing, interviewees describe sharing permissible derivatives or subsets, withholding sensitive source material, or providing access on request or through controlled platforms."
+        }
+      ],
+      "candidate_set_sha256": "bd49bdd963e74fea7e502ef926125967d65ba2395756ef97b46826015f83b72d",
+      "proposition_id": "pattern:0"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:093d393a698ddbf3fdff95ce6b9d24823442f656faec016130273795b797c6e4",
+            "passage:442c78ed10610061ea985df083b1722e68094c6264ce5158882387d0f4b7a4eb",
+            "passage:6478689a78585d7b47b7ff7620f32cc33b3651689b7d8cae327b33eef5c7e320",
+            "passage:87ae84cd0be92ffd980dab32bbe40a512aefbdf0e65661497ae8b96dd542cf86",
+            "passage:c702b7a64162105725ea682b29b08c0ba88f0efc1f26dd191c60f2fbda92fd81",
+            "passage:e450938606066c84467e06d113c48ce4a22e931ae809fa31290ba3622c5f3bcc"
+          ],
+          "supporting_passage_ids": [
+            "passage:2c5fbe2143a9caf06139eac21c1cf306a81253ef66cb6e753b9304b920b17910",
+            "passage:442c78ed10610061ea985df083b1722e68094c6264ce5158882387d0f4b7a4eb",
+            "passage:5ca7074e804dc06b9bd3336c800c16b1d4725a017b55d7346a5ef29acd513887",
+            "passage:7c609d555dc84be0ef2a0c83393c35ee438b86c7e4972d7ec84ded5cc2b4616f",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:c702b7a64162105725ea682b29b08c0ba88f0efc1f26dd191c60f2fbda92fd81",
+            "passage:e450938606066c84467e06d113c48ce4a22e931ae809fa31290ba3622c5f3bcc"
+          ],
+          "text": "In interviews concerning corpus, annotation, and code-based research, documentation is described as making data selection and processing, annotation decisions, methodological choices, version changes, and researchers’ positions toward data available for interpretation and critical scrutiny."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:39935c2271e05233171fe4e15702e1c99c2c7194d8f734ff25958a1c1d1cf8bf",
+            "passage:3fd6c1e7d9597c5b341db89d8f259b1f9969b84d8ba4f286cb32fec00cabbad7",
+            "passage:86c29c475c8ea66f573653b04a53c1b63bbffe489d2ab38b402532bd87ca5584",
+            "passage:87ae84cd0be92ffd980dab32bbe40a512aefbdf0e65661497ae8b96dd542cf86",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:b9d0939545239b86eb26697f9242857478f461c612f04598e06661f409a3979e",
+            "passage:c702b7a64162105725ea682b29b08c0ba88f0efc1f26dd191c60f2fbda92fd81"
+          ],
+          "supporting_passage_ids": [
+            "passage:4f696e26c1734534b3401945920e3b2041de8bc9affcf99a12084eda9f63c2d4",
+            "passage:5ca7074e804dc06b9bd3336c800c16b1d4725a017b55d7346a5ef29acd513887",
+            "passage:7c609d555dc84be0ef2a0c83393c35ee438b86c7e4972d7ec84ded5cc2b4616f",
+            "passage:835ee5b251d37f8b66c2e43b681b929ca335158b1ba410a9f4fd724373e1b899",
+            "passage:932e1f57a986e3a12c0dbe8ff40bd1e389554f93ab065ea47c6f07002687fe2b",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:ae00d912f799ed131730e644433ebb69b5968c4c8bb9dde6f738fececf2c9e6d",
+            "passage:b016dfa5dcaf234760e60611441dd4836a9d0203dc97c6540d583c5701b734a9"
+          ],
+          "text": "Interviewees describe documenting annotation schemes, decisions, code, data, and version histories as supporting reuse by other researchers and later reuse by the researchers themselves."
+        }
+      ],
+      "candidate_set_sha256": "7a327028c7af662cebba31df5cf4745c75ce23d20a5d0e77a19fbdbe5828d693",
+      "proposition_id": "pattern:1"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:7144375cabe3f326539cd972737c13cc437edb2156dd85cc6afe718a614e1d46",
+            "passage:8815e796979f8ab8201f20fca60769a843182630331941309147d17aa240028b",
+            "passage:f133b4b3154e93109293721f3a594ccaf8b9d65f167ac89247ae8701edc3ff01"
+          ],
+          "supporting_passage_ids": [
+            "passage:0374cd73089460954b7f9d1129009b4ad852dc7eaf301e93cce19e72ac5057a8",
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:10fd273c7b8bc9514b24b1a2d2da672f2e3043608b910e37da112354cf5f044b",
+            "passage:2a0fbf7a5c0feb72a7147c576985b9d1e0697bcb6866e578169281730e9173a5",
+            "passage:36c1d604b32d95767999f61260d3e92ba5982b1d37e69683d647c47b1dc6cf0a",
+            "passage:56d58dd3a457fffbbd16d06ccc2fd239a6c0f1550a3cd18bba9f2e815c46b158",
+            "passage:8c2b1cb7f83ac25cc59e3573678bc0e350674f8e7b703b7115c543e3d5831cd5",
+            "passage:af4dea506119eee4a1f04520af5e3a4fe1dbbb2ba1af77ce97f216b95cd450e5",
+            "passage:bbe8ac99d840cdf2936b29b3e43594513e4415610d798d222959c18c5f735c2d",
+            "passage:c59687db4007363996bb778768e84667306a24fe22383ad721ede983969eb070",
+            "passage:ce0c766e915aca485c08b38152846fe9f625b908458ebc89fd0760eae59b1401",
+            "passage:d4076ee276407127e166ebb7fa90dee511d00c3481e92d49d3bb18e3fcd925c6"
+          ],
+          "text": "Colleagues, supervisors, and peer communities can move researchers from interest in open science to practice by encouraging, demonstrating, and discussing those practices."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:6378d54eb27d648876a57287ae8cd41c226adbb863e84eec932f61f16e9432bb",
+            "passage:b936a13e556da96d9e7b930b09be983365f0e5db7408d00f8701c3d955123790",
+            "passage:bc0d2f90d6ec5a217f2f3ad0ff9e240f1d0e9700e97e8db43d056c9cabf3557d"
+          ],
+          "supporting_passage_ids": [
+            "passage:0a7d2c88213ac5b2a2cf2d48cc98d46f048ed53c9cf54f2a1ce970ba48278775",
+            "passage:378504525c7dc79bc4e037ca4235db43027d7c9ef1cfa9841034c8337ba9a00b",
+            "passage:3b2a2bfae82aaf76c42d4c3dec9e608b41d158df072c3b1305d3a0d30c303377",
+            "passage:619b56cfc116b756c70f1008419c6bbab63173682893106bf360c07c6d9f139e",
+            "passage:6438cd8c7e1113d91477ad30ca303007e37589f40969fbfd8f01a6ff67e89cde",
+            "passage:ace5ed3b9fc5123c5176a20fdf2a69d09ffe7ffd1f296439337fa012328f3ec7",
+            "passage:c59687db4007363996bb778768e84667306a24fe22383ad721ede983969eb070",
+            "passage:d4076ee276407127e166ebb7fa90dee511d00c3481e92d49d3bb18e3fcd925c6"
+          ],
+          "text": "Library sessions, workshops, and collaborative groups can provide practical knowledge about repositories, data sharing, software, and preregistration."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:af4dea506119eee4a1f04520af5e3a4fe1dbbb2ba1af77ce97f216b95cd450e5",
+            "passage:dc3a2da281b85e06be175c176c07513fb252ae909793ffc6e9e4fe95f6863aee"
+          ],
+          "supporting_passage_ids": [
+            "passage:10fd273c7b8bc9514b24b1a2d2da672f2e3043608b910e37da112354cf5f044b",
+            "passage:56d58dd3a457fffbbd16d06ccc2fd239a6c0f1550a3cd18bba9f2e815c46b158",
+            "passage:6438cd8c7e1113d91477ad30ca303007e37589f40969fbfd8f01a6ff67e89cde",
+            "passage:b25fe920d827b7eb3a523188283d1a9f23a729d3004dd610daf2c784d85409c0",
+            "passage:ce0c766e915aca485c08b38152846fe9f625b908458ebc89fd0760eae59b1401"
+          ],
+          "text": "Researchers use colleagues' visible OSF, GitHub, and other shared materials as concrete models for adopting open practices."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:6378d54eb27d648876a57287ae8cd41c226adbb863e84eec932f61f16e9432bb"
+          ],
+          "supporting_passage_ids": [
+            "passage:0229236865bbb56e97a7f4b7bd47ea8e3882311ba6cd60e3f5347d50983b49ed",
+            "passage:b936a13e556da96d9e7b930b09be983365f0e5db7408d00f8701c3d955123790",
+            "passage:dd45840b2a4cfe886af00da2d15ccee979accbafe0c42bce9c31374de3fc421a"
+          ],
+          "text": "When practical guidance is insufficient or hard to find, researchers report uncertainty about legal permissions and procedural choices such as preregistration, and seek additional support."
+        }
+      ],
+      "candidate_set_sha256": "6804768c8e9d93e882b68f40a64e50eecae73f5734d734d64929ca5d0631ad92",
+      "proposition_id": "pattern:2"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:240535319584e4d4841cb7670b80df5979fa9b8fa9456b6f32c4ae2faad116bd",
+            "passage:cab3241154c8c513108abfc309f0a72da331fc72b552baa860c940b855ceb13a",
+            "passage:ddfa7b25f55d0ca9b48e0c2af8ab83a3bb649c7d536e1e20dfa37edf38d905a2"
+          ],
+          "supporting_passage_ids": [
+            "passage:009963c20129aef7f640395c8925a33aedc4bd6854cfb4c98306b719639d0988",
+            "passage:0374cd73089460954b7f9d1129009b4ad852dc7eaf301e93cce19e72ac5057a8",
+            "passage:04de4e198d2ef99a182104ea79e361cd7d5a4b51c714849b22342a0dde0ab45b",
+            "passage:0ff712a097b8adf798077796fdc53fcb0d3cf8abb831797a024767a9ef4093e8",
+            "passage:14f60c3149ebd928276a7c831db0f76c40e8b6561f2c0f982c92d74d0f3a1841",
+            "passage:151c55a0a162d283da259a8b4542a3f1fe331e118fa94b4b07d24a1f8835266d",
+            "passage:256c6969e3dfead1be0057cbc4f7220221d491f13e084cdf46f2ff719c388f7a",
+            "passage:30fcba8900cfd56f8445916525ffdb44bd8b1ce60cc31dd5adf2b4f137b88305",
+            "passage:4c67f24b7ef3b6034b2112a7a917de46800de279c3a47602b8b71b4b113fe1d1",
+            "passage:52ff74a871055b5df084a1fa55b9442f04861af53e59a57e1982c2b2f57946aa",
+            "passage:5d3281e9112fe04bc35c4113f3818691009cc5906dd7a6d56c9605047788017b",
+            "passage:5d90b764c09a8b1e90437ff3f339650018a92ef42aa769da17d2ebc633f8b2e0",
+            "passage:6478689a78585d7b47b7ff7620f32cc33b3651689b7d8cae327b33eef5c7e320",
+            "passage:73a9cb5e9d4d7bf0600553bc5ac9258b1141b3f20b028b5d777843e8ebd2f64c",
+            "passage:83d92c611aa871061a55bcb5df2839e2b9f9b6176a3c01eae230c7fcee944476",
+            "passage:8e21d8433b3adb572aa159d86da50115c7c7e63245928afe60fa367e3467f5c0",
+            "passage:ace5ed3b9fc5123c5176a20fdf2a69d09ffe7ffd1f296439337fa012328f3ec7",
+            "passage:b936a13e556da96d9e7b930b09be983365f0e5db7408d00f8701c3d955123790",
+            "passage:cab3241154c8c513108abfc309f0a72da331fc72b552baa860c940b855ceb13a",
+            "passage:cc913865fd6392690cd433ef6a606a41edcfdb12122f955b92b1b57505cf994a",
+            "passage:dd56926b9d03f15253a316aee0aa382d85d706af6ab673b76774e71c0a394313",
+            "passage:df87d09440096cd489ed4f699302a184e7d329c8413da6b512246bc0d8232581",
+            "passage:f21573db97abd9c1db0249f350037863fb5815a46a1c7e2434c7c718c6703d9f",
+            "passage:f3cf02cbe8f1ecf046cc4a1411cefede138a98d9145f15eae9bef8cac4db5dd9",
+            "passage:f6c22929ebf6929a843cbc78389f78bed9303deaca71a6ff497a8a03454f4ca9"
+          ],
+          "text": "Interviewees describe preparing, documenting, anonymizing, archiving, and sharing research materials as additional time-intensive and technically demanding labor that can lack dedicated support, time, or career reward."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:2c66eb8e6434360c6142c42cb14eef6a4bfc72eaaa9cd0560b23ae7c3bdc893f",
+            "passage:4204abc474ea2079d03aee7e0c7d777496065a36e6cbe352e99ec4d49320cc3d",
+            "passage:46c2a4a2f9bb77d66054dc9722e8f64e144f85cf03caf8ceba389c75e28ec859",
+            "passage:7c35849f19fc1dddd18856dee34299cb83e1a381b7b980293f53e157191705fa",
+            "passage:b160f1accfc91fccaad189bb5359595d45bec5b097be70012a3cb8ba312f3dea"
+          ],
+          "supporting_passage_ids": [
+            "passage:009963c20129aef7f640395c8925a33aedc4bd6854cfb4c98306b719639d0988",
+            "passage:0374cd73089460954b7f9d1129009b4ad852dc7eaf301e93cce19e72ac5057a8",
+            "passage:055b91b3cc84de9e95a664509ba07df9c50a3cc2edb6957da2cfe9998b133709",
+            "passage:093d393a698ddbf3fdff95ce6b9d24823442f656faec016130273795b797c6e4",
+            "passage:1947b7660ac6a9359f39316b3e4132f9984c6c79a2700ad7db629fa1cd47b283",
+            "passage:1d35dc3784fe945b0cc654ba0281f1501fb14369a6e169be58eb68be5e289206",
+            "passage:23ebe314b0dc07571022a1f4e28bc8fa063e67eb82a03af42a6b516a0ba59727",
+            "passage:3079f412920600b07ee73e170fff8e6a795c67ce107ae58c487735768462baec",
+            "passage:4204abc474ea2079d03aee7e0c7d777496065a36e6cbe352e99ec4d49320cc3d",
+            "passage:44547ea7ce96141af0b2333d31910d9335efbd1330e4e50d6ff8430634dd3787",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:736fa2865f46d98bf92b487423763f53f3186ec787338f87fd74b96e29dfa52d",
+            "passage:82ec3cdc530fc1062c2440c625b53bf601d96cba5ae3d825689acdf9dec0ef2e",
+            "passage:9640e1e9570b51001556376888fdf87013a15cf073f94f6ae36ca4ca55c437af",
+            "passage:9d364778968538bb727a54223272585c190ac2db78a72663fc2fb66cc9a5d5e2",
+            "passage:9d82eac21b359753fc6a32060fa7d5e8dbaeee09c14a3c838bdc6877b9d7c43a",
+            "passage:b160f1accfc91fccaad189bb5359595d45bec5b097be70012a3cb8ba312f3dea",
+            "passage:da42ca1ae18253bed039e568d0445f747c74fa0d683a7c9dc7d2055e2b59fc21",
+            "passage:ea171562de5370aa04f44df7be465448f0c071a6e39e5b4eb7e9fb62f5a86201",
+            "passage:eb0763f1153041d990f38f556380ae722f11a724e4b003074c0b690ca3bcad67",
+            "passage:eba4cec95209510aa341e64d0d47374bdc69176e6b9bf92cf2238d287eca592a",
+            "passage:f1f48b92238447dd44656d37c0514a8fc79f8a193379c0d44e3751cfb3e5bcee",
+            "passage:f227a20b42481e0fd0e3d89f9b0ccf13d7e641d796ab0d1ac107a21863acabbf",
+            "passage:f401d27192e4bbeecf75079f8693e5d70e6b3a2daf76a6988dfac3bb86a17940",
+            "passage:f6c22929ebf6929a843cbc78389f78bed9303deaca71a6ff497a8a03454f4ca9",
+            "passage:f908ebe3eaad2ea6210c7631b914c7e659ef2914eeb51edbe56f2d5fcad5b777"
+          ],
+          "text": "Interviewees describe policies, mandates, and encouragement for open practices as needing to be paired with funding, clear procedures, training, editorial support, and accountability to enable implementation."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:7c6768e82ea365d95eb49983651dde8d9519c5e58c5567d9b17916076635da0b",
+            "passage:d855958c6af03643e3fe2678e1fffb5960d03fd27f8a14a7b20da896e5a06592"
+          ],
+          "supporting_passage_ids": [
+            "passage:2431cbd3ed5248c6a9369c17fa1147a7d63db8b61e8f075224e21c5d6b8814cb",
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:58ef8b296cb799b545b73f0751052a6293802e1db3d36966d160dba1d2075782",
+            "passage:674b3534b4e2d768ea4fee736db32ac92825ee5c8e90c074206c0217a5df2f4c",
+            "passage:7c6768e82ea365d95eb49983651dde8d9519c5e58c5567d9b17916076635da0b",
+            "passage:8c024d097747de18aa8eb99514697c182fb13a64621af098b869c5a74192dbf0",
+            "passage:999f93ebd3eacddcf789fe58328e39a3de3616ae1e0c2feefbc76f19dcf94663",
+            "passage:af4dea506119eee4a1f04520af5e3a4fe1dbbb2ba1af77ce97f216b95cd450e5",
+            "passage:c702b7a64162105725ea682b29b08c0ba88f0efc1f26dd191c60f2fbda92fd81",
+            "passage:d855958c6af03643e3fe2678e1fffb5960d03fd27f8a14a7b20da896e5a06592",
+            "passage:dc3a2da281b85e06be175c176c07513fb252ae909793ffc6e9e4fe95f6863aee",
+            "passage:f2e4448a96dab3fa1fa712c20bd240e77ab71733115419789452d9a221a525b1",
+            "passage:f6c22929ebf6929a843cbc78389f78bed9303deaca71a6ff497a8a03454f4ca9"
+          ],
+          "text": "Interviewees describe open-science infrastructure as fragmented or poorly discoverable, with incompatible platforms, partial access, unstable services, and no single place where relevant materials can reliably be found."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:f1f48b92238447dd44656d37c0514a8fc79f8a193379c0d44e3751cfb3e5bcee"
+          ],
+          "supporting_passage_ids": [
+            "passage:055b91b3cc84de9e95a664509ba07df9c50a3cc2edb6957da2cfe9998b133709",
+            "passage:0883eb1a69a45c3bf07edd02e78639c9666b9307b16e8df08a1e24bfc4d3926c",
+            "passage:0f5a33382b40d8734f1c236831bba8cd1253f0bcffad3c8284d45d99c578a1ab",
+            "passage:256c6969e3dfead1be0057cbc4f7220221d491f13e084cdf46f2ff719c388f7a",
+            "passage:30fcba8900cfd56f8445916525ffdb44bd8b1ce60cc31dd5adf2b4f137b88305",
+            "passage:48fcbb16fbb0d1dc63ca9b0d0877aad7b092090245823b6e7f306c7d3f52ab2f",
+            "passage:7c35849f19fc1dddd18856dee34299cb83e1a381b7b980293f53e157191705fa",
+            "passage:8e21d8433b3adb572aa159d86da50115c7c7e63245928afe60fa367e3467f5c0",
+            "passage:9640e1e9570b51001556376888fdf87013a15cf073f94f6ae36ca4ca55c437af",
+            "passage:b936a13e556da96d9e7b930b09be983365f0e5db7408d00f8701c3d955123790",
+            "passage:d931b8a41e34334892be5bdd9f3ff661cd18c85661ad8748e217cd7b4f36ccf7",
+            "passage:ea171562de5370aa04f44df7be465448f0c071a6e39e5b4eb7e9fb62f5a86201",
+            "passage:f21573db97abd9c1db0249f350037863fb5815a46a1c7e2434c7c718c6703d9f"
+          ],
+          "text": "Interviewees describe career and evaluation incentives as prioritizing publication quantity, journal ranking, and individual control of laboriously collected data more than sharing data and code."
+        }
+      ],
+      "candidate_set_sha256": "24d2f1b80ba9e1a326f3c7b98f46abaf83a2a6f659cbecf75bb9d9dca4cdb153",
+      "proposition_id": "pattern:3"
+    },
+    {
+      "atomic_claims": [
+        {
+          "contradictory_passage_ids": [
+            "passage:01ebd1ec7ba12c630ffb8049c2f8f16ee6b695549bfb36bf6f89f9c2402176b3",
+            "passage:0524843b584e1355e95f2bd4a666940f975c7f44fbd1387dcccf115b18e11ea8"
+          ],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:067e26a665c801ae02233090f2883d9f3b82fba06831ecbde5cd3add027aca44",
+            "passage:7fde8d122f9424d7818a9d3c405fc12325bfd68fc707cab4775ca936ac6cbcfa",
+            "passage:f2cde446d4bad37aa5375777e506b44d88d0cca3cdb6a9aac4d036a01ee409ec",
+            "passage:e5b83b2e18a9af4b07a1a7ba17daa795835fc5c0c168ae8969c9603338bda4f7"
+          ],
+          "supporting_passage_ids": [
+            "passage:067e26a665c801ae02233090f2883d9f3b82fba06831ecbde5cd3add027aca44",
+            "passage:7fde8d122f9424d7818a9d3c405fc12325bfd68fc707cab4775ca936ac6cbcfa",
+            "passage:8360d5675936e2e074e44cf0d96de0d84644cbc8998a071c98b67ae06ecf0017",
+            "passage:f2cde446d4bad37aa5375777e506b44d88d0cca3cdb6a9aac4d036a01ee409ec",
+            "passage:f5fbf7e1a04ba367cbc6fe05186ec5a8f4ab4bfe0be7d55e5d2391cb1878b1cc"
+          ],
+          "text": "Interviewees described open peer review as potentially valuable when it makes reviews and revision histories available, allowing readers to trace commentary and encouraging more constructive, accountable reviewing."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:48bbe5c7cf03318fae68ac8107835eb480e6c06c2b92d9d3173708170b75d8d6",
+            "passage:a16816f03a83635cfae232d4b02d4cffb070e4016919ea7153878bfcc0331b4a"
+          ],
+          "supporting_passage_ids": [
+            "passage:6e83b22c41d310d9c128dd555ce52352d6688c8cc121a5d9c00b3fce039476b9",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22",
+            "passage:ce0c766e915aca485c08b38152846fe9f625b908458ebc89fd0760eae59b1401",
+            "passage:eb409bbc69d657ba24f71e7ead55ee7fdc5e656c311aa2396d253579084df58b"
+          ],
+          "text": "Interviewees described preregistration as useful for planning analyses in advance, documenting departures from a plan, and supporting confidence in reported findings, including null results."
+        },
+        {
+          "contradictory_passage_ids": [],
+          "corpus_frequency_wording": null,
+          "qualifying_passage_ids": [
+            "passage:8300b2ae10cea695fbebb522a9a465a8da69aa51941b784df34f7b55a6aadc44",
+            "passage:ce0c766e915aca485c08b38152846fe9f625b908458ebc89fd0760eae59b1401",
+            "passage:eb409bbc69d657ba24f71e7ead55ee7fdc5e656c311aa2396d253579084df58b"
+          ],
+          "supporting_passage_ids": [
+            "passage:2bb9e3481b90840c79d01566fb8b37aff8972846a8bd7a8c6546c10e7f78ce69",
+            "passage:48bbe5c7cf03318fae68ac8107835eb480e6c06c2b92d9d3173708170b75d8d6",
+            "passage:6e83b22c41d310d9c128dd555ce52352d6688c8cc121a5d9c00b3fce039476b9",
+            "passage:9e2f0c856c4c04c419b11e35b770c5199f90f3a5a57e923d35f06a8c6b476c0e",
+            "passage:a16816f03a83635cfae232d4b02d4cffb070e4016919ea7153878bfcc0331b4a",
+            "passage:a619b8cd1409c327ff7d250158d670389eb1a93cd2820b57976b46434e2f0a22"
+          ],
+          "text": "Interviewees raised concerns that strict preregistration can limit exploratory analysis or become difficult to follow when data differ from expectations or reveal unanticipated cases."
+        }
+      ],
+      "candidate_set_sha256": "dae17406add95883e507fc1cce5248cd4036b6c7b84607295473f6d3062f6c05",
+      "proposition_id": "pattern:4"
+    }
+  ],
+  "schema_version": 1,
+  "source_state_sha256": "c2d2f7caad36e97609b021eb23c16dfedf420489728427189b04e3a9f81e01a9",
+  "trace_id": "qualitative_coding/plan342/open-science-evidence-audit-v10-terra-medium"
+}

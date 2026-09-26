@@ -1,0 +1,31 @@
+{
+  "decision": "revise_before_heldout",
+  "error": "CODEX_CLI_ERROR (model=codex/gpt-5.6-terra, returncode=1) diagnostics={\"phase\": \"codex_cli_exec\", \"returncode\": 1, \"stderr_tail\": \"WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \\\"/tmp\\\" (codex_home: AbsolutePathBuf(\\\"/tmp/codex_home_p88bsxiy/.codex\\\"))\\\\n\", \"stdout_tail\": \"{\\\"type\\\":\\\"thread.started\\\",\\\"thread_id\\\":\\\"019fd517-696b-7262-96e4-e90a5f8bd776\\\"}\\\\n{\\\"type\\\":\\\"turn.started\\\"}\\\\n{\\\"type\\\":\\\"error\\\",\\\"message\\\":\\\"{\\\\n  \\\\\\\"type\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n  \\\\\\\"error\\\\\\\": {\\\\n    \\\\\\\"type\\\\\\\": \\\\\\\"invalid_request_error\\\\\\\",\\\\n    \\\\\\\"code\\\\\\\": \\\\\\\"invalid_json_schema\\\\\\\",\\\\n    \\\\\\\"message\\\\\\\": \\\\\\\"Invalid schema for response_format 'codex_output_schema': In context=('anyOf', '0', 'properties', 'predicate'), schema must have a 'type' key.\\\\\\\",\\\\n    \\\\\\\"param\\\\\\\": \\\\\\\"text.format.schema\\\\\\\"\\\\n  },\\\\n  \\\\\\\"status\\\\\\\": 400\\\\n}\\\"}\\\\n{\\\"type\\\":\\\"t...(truncated)\"}",
+  "error_type": "RuntimeError",
+  "executed_revision": "f31985f0d05f059d24acd2349294ec1e8d9a20f6",
+  "passed": false,
+  "preflight": {
+    "corruption_failures": [
+      "scoped positive state/non-occurrence pair is not exact"
+    ],
+    "equivalence_failures": [],
+    "passed": true,
+    "positive_equivalence_controls": [
+      "component IDs may change",
+      "component order may change",
+      "unordered assertoric_all member order may change"
+    ],
+    "proposition_reference_fields_exposed": true,
+    "provider_schema_keyword_failures": {},
+    "provider_schema_object_failures": [],
+    "provider_schema_root_valid": true,
+    "provider_schema_sha256": "0747420479da2dc656a70c89470dbc8d388f1d91d016b35a86dfbd88d0b5fdf6",
+    "semantic_failures": []
+  },
+  "protocol_sha256": "61bf10b2bfc0ca898667431f399f89e2f60c88d0881c4e8ff61d4a0b0df3daae",
+  "provider_response_schema_sha256": "0747420479da2dc656a70c89470dbc8d388f1d91d016b35a86dfbd88d0b5fdf6",
+  "response_schema_sha256": "573bea4e11675494441e10dcbfbbb7656aa67ff14af430f84d6e9d3e59d7b318",
+  "schema_version": 1,
+  "status": "invalid_before_scoring",
+  "trace_id": "qualitative_coding/theory-semantic-contract-v10-development/encoder"
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "status": "design_only_unselected",
+  "execution_authorized": false,
+  "heldout_selected": false,
+  "stage": "exploratory_one_case_capability_probe",
+  "claim": "One zero-retry encoding of one genuinely unseen eligible theory source preserves every independently preregistered material semantic obligation, adds no unsupported material assertion, accepts registered identifier/order invariances, and rejects every registered semantic corruption.",
+  "decision": "A complete pass may request independent sign-off for multi-case pilot design only; any valid semantic failure requires revision without rerunning the case.",
+  "unit_of_analysis": "one theory source package selected after design, evaluator, prompt, schema, and harness freeze",
+  "source_population": "eligible remainder of the pinned OBMS 76-theory corpus after repository, trace, prior-case, expressibility, and annotation-agreement exclusions",
+  "sampling": {
+    "method": "independent post-freeze hash-indexed random selection",
+    "minimum_eligible_count": 10,
+    "representative": false,
+    "known_bias": "enriched for at least two propositions, a core-supported material relation, and a material cross-proposition reference"
+  },
+  "system_under_test": {
+    "repository_revision": null,
+    "model": "codex/gpt-5.6-terra",
+    "reasoning": "medium",
+    "maximum_calls": 1,
+    "retries": 0,
+    "maximum_marginal_usd": 0.5,
+    "tools_allowed": false,
+    "repair_allowed": false,
+    "trace_id": "qualitative_coding/theory-semantic-contract-v12-heldout/encoder"
+  },
+  "encoder_input_allows": [
+    "authoritative source",
+    "canonical concept keys",
+    "source and theory identifiers",
+    "frozen neutral encoding guide"
+  ],
+  "encoder_input_prohibits": [
+    "gold semantic obligations",
+    "required-meaning-unit hints",
+    "OBMS triples or diagram interpretation",
+    "selector or annotator notes",
+    "evaluator rubric",
+    "corruption definitions"
+  ],
+  "primary_metric": {
+    "name": "passed_all_semantic_and_validity_gates",
+    "type": "boolean",
+    "threshold": true,
+    "aggregation": "conjunctive; no averaging"
+  },
+  "required_invariances": [
+    "consistent proposition and component identifier renaming",
+    "proposition reordering with every reference rebound",
+    "unordered collection member reordering"
+  ],
+  "required_corruptions": [
+    "contribution outcome or equivalent case reference-role swap",
+    "contribution polarity mutation",
+    "contribution relation-family mutation",
+    "wrong cross-proposition target",
+    "wrong proposition denotation",
+    "wrong theory-version pin",
+    "each single material obligation deleted",
+    "one unsupported material assertion added",
+    "case-specific collection, qualifier, scope, or temporal mutation"
+  ],
+  "validity_gates": [
+    "clean exact repository revision and complete freeze hashes",
+    "strict provider-schema preflight",
+    "generic-oracle positive, invariance, and corruption controls pass before selection",
+    "independent selection and two-annotator gold custody",
+    "one logical model call and zero retries",
+    "schema parse without repair",
+    "deterministic compile and byte-bound replay",
+    "complete llm_client trace and receipt"
+  ],
+  "allowed_outcomes": [
+    "continue_to_independent_signoff_for_pilot_design",
+    "revise_without_rerun",
+    "invalid_no_semantic_conclusion",
+    "stop_representation_boundary"
+  ],
+  "non_claims": [
+    "representative theory coverage",
+    "general compiler validity",
+    "superiority over OBMS or another representation",
+    "adoption or migration readiness",
+    "researcher utility",
+    "arbitrary-paper extraction validity",
+    "quantitative or SEM readiness",
+    "methodological validity",
+    "a preregistered v11 pass"
+  ],
+  "pre_execution_requirements": [
+    "case-neutral oracle and harness implemented and frozen",
+    "all provider-free controls pass",
+    "independent pre-execution design review",
+    "separate user authority for selection and one model call"
+  ]
+}
+

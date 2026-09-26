@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "project": "qualitative_coding",
+  "captured_from_revision": "d4a6dbf334238325af9dc65fad98cd8a830ae96e",
+  "reverse_manifest": {
+    "path": ".wiki/state/reverse-manifest.json",
+    "sha256": "91001fb7e877c93b1ca84832007d4cc1a4fc8129f659a9e8575575a95088000a",
+    "pages": 1,
+    "sources": 5
+  },
+  "captures": [
+    {
+      "source_id": "src-repository-1e9d07839100",
+      "source_path": "README.md",
+      "capture_path": "raw/sources/2026/src-repository-1e9d07839100/original/README.md",
+      "authority": "native-canonical",
+      "sha256": "1e9d078391008c57f06c59f14d5a4ed5ef46d48a5a606569d62219c6b6759d0c",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/README.md",
+      "hash_matches_source_revision": true
+    },
+    {
+      "source_id": "src-repository-22cf01ccf497",
+      "source_path": "docs/DOCUMENTATION_MAP.md",
+      "capture_path": "raw/sources/2026/src-repository-22cf01ccf497/original/DOCUMENTATION_MAP.md",
+      "authority": "native-router",
+      "sha256": "22cf01ccf497d8042419dd7e8f3c531d38c70503be048d802a8a60bf20566a0a",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/DOCUMENTATION_MAP.md",
+      "hash_matches_source_revision": true
+    },
+    {
+      "source_id": "src-repository-85d379f657ba",
+      "source_path": "docs/VISION_AND_ARCHITECTURE.md",
+      "capture_path": "raw/sources/2026/src-repository-85d379f657ba/original/VISION_AND_ARCHITECTURE.md",
+      "authority": "approved-architecture",
+      "sha256": "85d379f657baab5457c72bf133039ba7b15145df68877e67d20d4c6f203f0000",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/VISION_AND_ARCHITECTURE.md",
+      "hash_matches_source_revision": true
+    },
+    {
+      "source_id": "src-repository-34fd0dfbad94",
+      "source_path": "docs/CURRENT_STATE_AND_ROADMAP.md",
+      "capture_path": "raw/sources/2026/src-repository-34fd0dfbad94/original/CURRENT_STATE_AND_ROADMAP.md",
+      "authority": "current-roadmap",
+      "sha256": "34fd0dfbad9442b569bb8437606eee57c25bedf1216d8002dc951bbc7330a952",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/CURRENT_STATE_AND_ROADMAP.md",
+      "hash_matches_source_revision": true
+    },
+    {
+      "source_id": "src-repository-1a7ca9b14932",
+      "source_path": "docs/HISTORICAL_EVIDENCE_LEDGER.md",
+      "capture_path": "raw/sources/2026/src-repository-1a7ca9b14932/original/HISTORICAL_EVIDENCE_LEDGER.md",
+      "authority": "evidence-ledger",
+      "sha256": "1a7ca9b149325b03d8f38642ed5b7d2645bc9d76411a325cdb2490ff3bb4f14d",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/HISTORICAL_EVIDENCE_LEDGER.md",
+      "hash_matches_source_revision": true
+    }
+  ],
+  "all_hashes_match": true
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "plan": 329,
+  "date": "2026-07-24",
+  "provider_call_count": 0,
+  "input_kind": "committed_synthetic_source_bound_state",
+  "document_count": 2,
+  "application_count": 6,
+  "input_sha256": "0b37040de8fc8d51c5b8e518e448af5f720f751ed8408defd7ccbdd60b4db964",
+  "phase_context_sha256": "74e600ffefed991bbc3f480172290991750b5e2a23c961d09da19a5b4fb3b507",
+  "source_map_sha256": "98c2bd46bdbfc5754a49325473717edb98ab92c06e6fdbcb2b67eb105eda24dc",
+  "synthesis_prompt_sha256": "ce27e69221a2641b841a3515a2aa51c636cddce7a446f6c885486ba9abfabe9e",
+  "synthesis_prompt_tokens_o200k": 2348,
+  "verifier_capacity_probe_sha256": "6c0215951d4896451e0c45deb92952e2507f46b55c872735e100ed8595e28dcc",
+  "verifier_capacity_probe_tokens_o200k": 2897,
+  "verifier_probe_kind": "label_free_capacity_bound_not_future_call",
+  "analysis_synthesis_schema_sha256": "7e201d88236b17ceb7f4e78951ac5d5f6799d40623ed996889218c2d451a5bfd",
+  "route": {
+    "provider": "openrouter",
+    "synthesis_model": "openai/gpt-5.6-luna",
+    "verifier_model": "openai/gpt-5.6-luna",
+    "synthesis_max_output_tokens": 1500,
+    "verifier_max_output_tokens": 1200,
+    "synthesis_max_budget_usd": 0.025,
+    "verifier_max_budget_usd": 0.015,
+    "combined_cost_ceiling_usd": 0.05,
+    "num_retries": 0,
+    "timeout_seconds": 180
+  },
+  "fresh_catalog": {
+    "luna_available": true,
+    "terra_available": true,
+    "remaining_credits_usd": 1.982891359,
+    "luna_prompt_usd_per_token": 0.000001,
+    "luna_completion_usd_per_token": 0.000006
+  },
+  "conservative_route_cost_upper_bound_usd": 0.03586375,
+  "reserve_under_combined_ceiling_usd": 0.01413625,
+  "dynamic_verifier_prompt_hash_recorded_before_second_call": true
+}

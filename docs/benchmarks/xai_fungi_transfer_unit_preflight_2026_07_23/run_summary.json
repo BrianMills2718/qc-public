@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.xai_fungi_transfer_unit_preflight_summary",
+  "source": {
+    "plan_287_bundle_manifest_sha256": "59a72d99d039def1ef460dbdab9474e48be182951410e544b0f24425eb37ba96",
+    "project_state_file_sha256": "95210d1285bd2b3bc2c58cbc50480b45c43c5ea54262817001bc733bb4163fcb",
+    "atomic_source_map_file_sha256": "539d79c4627bee1180975c6640132806f8f3498f15fa819060704e8db9f341aa",
+    "source_manifest_file_sha256": "51fb27f0e6f446a466e72f333c85dc31608e0c7c7db736c33e0d92fdf9cd6bde",
+    "human_analysis_opened": false
+  },
+  "config": {
+    "max_primary_chars": 4000,
+    "max_preceding_context_chars": 2000,
+    "max_continuation_context_chars": 1000,
+    "discovery_character_ceiling": 150000,
+    "application_batch_size": 24
+  },
+  "projection": {
+    "document_count": 38,
+    "participant_count": 39,
+    "participant_atomic_row_count": 11434,
+    "interviewer_atomic_row_count": 3400,
+    "blank_exclusion_count": 1,
+    "primary_unit_count": 2273,
+    "primary_character_count": 1204517,
+    "maximum_primary_character_count": 3999,
+    "units_with_context_count": 2251,
+    "context_row_count": 3884,
+    "context_character_count": 413825,
+    "maximum_context_row_character_count": 2640,
+    "minimum_units_per_participant": 16,
+    "maximum_units_per_participant": 117
+  },
+  "discovery": {
+    "selection": "first_middle_last_per_participant",
+    "sample_unit_count": 117,
+    "represented_participant_count": 39,
+    "primary_character_count": 60043,
+    "context_character_count": 51015,
+    "prompt_character_count": 140391,
+    "prompt_sha256": "ae6d0481acbb6593e2ef8a390f2c1b87360568f3d0a953fd80f20c533a1bc2e5"
+  },
+  "application": {
+    "primary_unit_count": 2273,
+    "batch_size": 24,
+    "batch_count": 95
+  },
+  "outputs": {
+    "bundle_verifier_passed": true,
+    "source_reproduction_passed": true,
+    "all_participant_atoms_mapped_exactly_once": true,
+    "all_primary_spans_round_trip": true,
+    "context_separate_from_targets": true,
+    "script_cli_make_surfaces_passed": true,
+    "three_clean_builds_byte_identical": true,
+    "local_file_sha256": {
+      "bundle_manifest.json": "ddf2b66bd631b259c9320f1268170dd9d9cfc029d9db87ca68a983db5136a2b4",
+      "discovery_prompt.txt": "ae6d0481acbb6593e2ef8a390f2c1b87360568f3d0a953fd80f20c533a1bc2e5",
+      "preflight_report.json": "489b9194057e86c4f195ce65cbe0fc767a6245a6cf1f06e57069414de9ed0ef1",
+      "projection.json": "4b73619617fa52d476b94fbd0f7319cb909eef79ea45a671515b4fd0315c6ff9"
+    },
+    "pipeline_has_run": false,
+    "model_call_count": 0,
+    "paid_cost_usd": 0
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_text_committed": false,
+    "projected_unit_mappings_committed": false,
+    "context_text_committed": false,
+    "discovery_prompt_committed": false,
+    "local_preflight_package_committed": false
+  },
+  "claims": {
+    "ideal_semantic_segmentation": false,
+    "discovery_saturation": false,
+    "code_quality": false,
+    "translation_quality": false,
+    "transfer_performance": false,
+    "human_agreement": false,
+    "methodological_validity": false,
+    "expert_parity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

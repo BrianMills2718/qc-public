@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.annomi_d3_disjoint_prompt_confirmation_aggregate_summary",
+  "run_date": "2026-07-22",
+  "model_name": "deepseek/deepseek-chat",
+  "sample": {
+    "selection_status": "label_blind_and_registered_before_run",
+    "dialogue_count": 14,
+    "high_mi_quality_dialogue_count": 7,
+    "low_mi_quality_dialogue_count": 7,
+    "utterance_count": 640,
+    "therapist_utterance_count": 330,
+    "client_utterance_count": 310,
+    "annotators_per_dialogue": 1,
+    "overlap_with_plan257_dialogues": 0,
+    "split": "public_comparator"
+  },
+  "inputs": {
+    "source_full_csv_sha256": "3b60fec5e9d83cbb18ade0e412fb9afaef3b81724748a5d715f844bdd7432c9f",
+    "source_simple_csv_sha256": "b178db3b0b9858a0fa4ed670dabeccd63e975ba67e141d7ae16f2e8214f78e61",
+    "corpus_file_sha256": "8089653d864e0d010cfdbdfd1a0aed9544e253764b380861ca98a3d94ba0f066",
+    "corpus_content_sha256": "1d5bb762052e56e3b0fb737bc2506c98c14f169fe7b4c0f8432dc5a3ee38c3d0",
+    "gold_file_sha256": "20a36a16843246c408de2d9b7b6925e66bae308b9d9f79ab76a95fd984bf5080",
+    "source_manifest_file_sha256": "757a836fbabf09132241b126129846b71cc5ab515ab053b94447443db3029f18"
+  },
+  "runs": {
+    "default": {
+      "prompt_profile": "annomi_v1",
+      "prompt_set_sha256": "95305edbef8c21ce8dfb338d0df25a17a026171f561581d63c972099644d0760",
+      "predictions_file_sha256": "b55437ff59d0dbc9104eede3f7611b4f77a917b6fef00eba25aa5d4707a0cf0f",
+      "run_report_file_sha256": "94ca1e0b35d487dc801a1735d65eb6f5fdf51f9eb886ae591dea33beb651ada5",
+      "scorecard_file_sha256": "ee1a9cb315f1487f72cb52697e533b397bbacadd9ff3192696555f62bae08a65",
+      "prediction_count": 640,
+      "successful_call_count": 640,
+      "failed_call_count": 0,
+      "total_tokens": 279548,
+      "observed_cost_usd": 0.10081774,
+      "package_validation_status": "pass"
+    },
+    "variant": {
+      "prompt_profile": "annomi_other_reflection_boundary_v2",
+      "prompt_set_sha256": "7171f0cc89a0c44ffd695bb6e096f9912beb3f900ca923c8bd0a8be92ff46eb2",
+      "predictions_file_sha256": "13bcd75b3303960db0ad03cefcb013021db39044ce9150caae828f1c644616b7",
+      "run_report_file_sha256": "c453ec8feba49b6820c22532c22049c42fbe04f51107d2fc0274424ab9939c24",
+      "scorecard_file_sha256": "95403da0483a9acffaecc44635a30ac4a0adbf25891f813f6a32a732f8041092",
+      "prediction_count": 640,
+      "successful_call_count": 640,
+      "failed_call_count": 0,
+      "total_tokens": 323386,
+      "observed_cost_usd": 0.11466236,
+      "package_validation_status": "pass"
+    },
+    "combined": {
+      "prediction_count": 1280,
+      "successful_call_count": 1280,
+      "failed_call_count": 0,
+      "total_tokens": 602934,
+      "observed_cost_usd": 0.2154801,
+      "budget_usd": 0.5,
+      "joint_preflight_status": "pass",
+      "joint_protocol_file_sha256": "b8eebfec54866b62f63616fd29992ce33883a622ad553f85cb42a320b40239ac"
+    }
+  },
+  "comparison": {
+    "default": {
+      "overall_correct_count": 501,
+      "overall_unit_count": 640,
+      "therapist_correct_count": 263,
+      "therapist_unit_count": 330,
+      "client_correct_count": 238,
+      "client_unit_count": 310,
+      "gold_other_correct_count": 56,
+      "gold_other_unit_count": 83,
+      "gold_reflection_correct_count": 32,
+      "gold_reflection_unit_count": 56,
+      "gold_question_correct_count": 105,
+      "gold_question_unit_count": 110,
+      "gold_therapist_input_correct_count": 70,
+      "gold_therapist_input_unit_count": 81,
+      "macro_f1": 0.7311766832579659,
+      "balanced_accuracy": 0.7199812467663766
+    },
+    "variant": {
+      "overall_correct_count": 506,
+      "overall_unit_count": 640,
+      "therapist_correct_count": 268,
+      "therapist_unit_count": 330,
+      "client_correct_count": 238,
+      "client_unit_count": 310,
+      "gold_other_correct_count": 74,
+      "gold_other_unit_count": 83,
+      "gold_reflection_correct_count": 31,
+      "gold_reflection_unit_count": 56,
+      "gold_question_correct_count": 98,
+      "gold_question_unit_count": 110,
+      "gold_therapist_input_correct_count": 65,
+      "gold_therapist_input_unit_count": 81,
+      "macro_f1": 0.7454789285165779,
+      "balanced_accuracy": 0.7290197385949311
+    },
+    "paired_correctness": {
+      "both_correct": 478,
+      "both_incorrect": 111,
+      "default_only_correct": 23,
+      "variant_only_correct": 28
+    }
+  },
+  "frozen_criteria": {
+    "therapist_correct_gain_at_least_3": {
+      "minimum_gain": 3,
+      "observed_gain": 5,
+      "status": "pass"
+    },
+    "other_reflection_correct_gain_at_least_3": {
+      "minimum_gain": 3,
+      "observed_gain": 17,
+      "status": "pass"
+    },
+    "client_correct_decline_at_most_2": {
+      "maximum_decline": 2,
+      "observed_decline": 0,
+      "status": "pass"
+    },
+    "overall_correct_exceeds_default": {
+      "default": 501,
+      "variant": 506,
+      "status": "pass"
+    },
+    "complete_valid_pair_within_budget": {
+      "required_prediction_count": 1280,
+      "observed_prediction_count": 1280,
+      "budget_usd": 0.5,
+      "observed_cost_usd": 0.2154801,
+      "package_validation_status": "pass",
+      "joint_preflight_status": "pass",
+      "status": "pass"
+    },
+    "overall_status": "pass"
+  },
+  "decision": {
+    "profile_status": "retain_opt_in_for_independent_corpus_evaluation",
+    "default_prompt_status": "unchanged",
+    "reason": "Net gains passed the frozen criteria, but question and therapist-input correct counts declined and the comparator is same-dataset, public, and single-rater."
+  },
+  "publication_boundary": {
+    "committed": [
+      "aggregate sample and label metrics",
+      "aggregate paired correctness",
+      "aggregate cost and call accounting",
+      "artifact hashes",
+      "frozen criteria outcomes",
+      "claim caveats"
+    ],
+    "local_only": [
+      "dialogue corpus",
+      "per-unit gold labels",
+      "per-unit predictions",
+      "model rationales",
+      "checkpoints and detailed run reports",
+      "temporary project state",
+      "full scorecards"
+    ]
+  },
+  "caveats": [
+    "Dialogues are disjoint from prompt development but come from the same public dataset.",
+    "Each selected dialogue has one human annotator; human agreement is unavailable.",
+    "Model-training contamination is not ruled out.",
+    "No held-out, expert-parity, methodological-validity, superiority, or SOTA claim."
+  ]
+}

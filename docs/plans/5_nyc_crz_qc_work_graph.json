@@ -1,0 +1,114 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "NYC-QC-1",
+      "initiative_id": "mixed-methods-workbench-authentic-mvp",
+      "goal_id": "cohesive-nyc-policy-investigation",
+      "design_revision": "sha256:b48db0bba605b3f79270b014fa2c2d7d873511ca828120b886628592aaeb9b3e",
+      "spec_revision": "2",
+      "title": "Run bounded QC Describe over all six frozen hearings",
+      "class": "research",
+      "objective": "Produce an authentic method-owned qualitative description of concerns, support, affected groups, alternatives, contradictions, and variation without population-prevalence claims.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "ready_for_execution",
+      "scope": {
+        "included": [
+          "all six frozen August 2022 hearing transcripts as the declared denominator",
+          "Qualitative Coding method-owned coding, comparison, negative cases, memos, reflexivity, review, and export",
+          "exact evidence anchors compatible with the accepted Workbench consumer semantics",
+          "authentic traced model execution when the QC engine uses an LLM"
+        ],
+        "excluded": [
+          "population prevalence or representativeness",
+          "causal inference",
+          "Process Tracing",
+          "Workbench UI changes",
+          "shared schema promotion"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "FrozenCorpus",
+          "id": "NYC-CRZ-MVP-v1-six-hearing-corpus",
+          "revision": "sha256:63dd0ec70180800e4678572570f97514849633eaa16284b706ea66615b0e63dc"
+        },
+        {
+          "kind": "AcceptedWorkUnit",
+          "id": "NYC-EXTRACT-1",
+          "revision": "c95488c:sha256:847e57e94eabbb0fc57a6416cabfd6e9b6712f424cd992862e7f45902651c067"
+        },
+        {
+          "kind": "UpstreamWorkGraph",
+          "id": "mixed_methods_workbench/docs/plans/5_nyc_crz_mvp_work_graph.json",
+          "revision": "6f73dbe1c34fc41973806d38895f028b35b484bc:sha256:467ea245e5b2ad33d599afcda9901d516b7159d8e2b094599a6633aa8fa36f3a"
+        }
+      ],
+      "outputs": [
+        "method-owned QC Describe run bundle",
+        "reviewed themes/categories with exact anchors",
+        "negative-case and variation account",
+        "reflexivity and adequacy limitations",
+        "strict typed producer export for Workbench consumption"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "target": "qualitative_coding method-owned NYC run and export paths",
+          "repository": "qualitative_coding",
+          "access": "exclusive",
+          "coordination_key": "nyc-qc-1"
+        },
+        {
+          "kind": "external_system",
+          "target": "llm_client runtime and observability store",
+          "access": "write",
+          "coordination_key": "nyc-qc-trace"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "NYC-QC-AC1",
+          "criterion": "The run accounts for all six frozen hearings and preserves document, page, printed-line, quote, hash, and review lineage for every reported finding.",
+          "evidence_required": [
+            "corpus denominator receipt",
+            "anchor validator",
+            "missing-document negative control"
+          ]
+        },
+        {
+          "id": "NYC-QC-AC2",
+          "criterion": "Reported patterns include variation, contradictions or negative cases, reflexive decisions, and an explicit no-prevalence boundary.",
+          "evidence_required": [
+            "reviewed QC artifact",
+            "method-specific reviewer rubric"
+          ],
+          "negative_control": "A theme count or frequent statement cannot be promoted to population prevalence."
+        },
+        {
+          "id": "NYC-QC-AC3",
+          "criterion": "The strict producer export validates independently and the Workbench can consume it without importing QC internals.",
+          "evidence_required": [
+            "producer contract test",
+            "consumer compatibility fixture"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "authorization_mode": "registry_claim",
+      "integration_owner_id": "qualitative_coding",
+      "status": "ready",
+      "record_version": 3,
+      "created_at": "2026-08-13T20:05:00Z",
+      "updated_at": "2026-08-14T14:16:35Z"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caveat": "This approval covers only the declared hand-authored synthetic fixture; it does not authorize release of real or third-party data.",
+  "decision": "public_approved",
+  "package_type": "release_decision_summary",
+  "protocol_approved_by": "Brian-user-authorization-2026-07-22",
+  "public_release_approved_by": "Brian-user-authorization-2026-07-22",
+  "release_class": "public",
+  "residual_risk_accepted_by": "Brian-user-authorization-2026-07-22",
+  "retained_candidate_count": 4,
+  "reviewed_candidate_count": 14,
+  "role_overlap": true,
+  "schema_version": 1,
+  "source_kind": "synthetic_fixture",
+  "transformed_candidate_count": 10
+}

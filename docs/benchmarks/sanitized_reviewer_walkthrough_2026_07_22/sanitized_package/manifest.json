@@ -1,0 +1,47 @@
+{
+  "artifacts": [
+    {
+      "path": "documents/doc-avery.txt",
+      "sha256": "5fb180b9c571de2dd21c773547b72737e14128ee96ccd80b17e9464d4c443c90",
+      "size_bytes": 203
+    },
+    {
+      "path": "documents/doc-jordan.txt",
+      "sha256": "2dfe1496673323e865cd77e783ad791058ed6e29d1510fe418533c8d4130c666",
+      "size_bytes": 238
+    },
+    {
+      "path": "release_decision_summary.json",
+      "sha256": "5d073bc53bb2e106e7710dc116a6f34b2764ab3307680b4b40662c2aa6fe7b12",
+      "size_bytes": 651
+    },
+    {
+      "path": "residual_risk.json",
+      "sha256": "cff87e3ed3c5c1b2640fa9d456a047b1d578b425344ddcc707404888cc370933",
+      "size_bytes": 732
+    },
+    {
+      "path": "validation_report.json",
+      "sha256": "a931c045b6bd10ede381ab3cd32128d6d5b4a4063bbb175346154414f74c6dd3",
+      "size_bytes": 498
+    }
+  ],
+  "caveats": [
+    "This public package is limited to hand-authored synthetic fixture content under explicit human approval.",
+    "It is not evidence that real data can be de-identified or publicly released safely.",
+    "Sanitization does not establish anonymity, methodological validity, representativeness, endorsement, or SOTA status."
+  ],
+  "document_count": 2,
+  "generation_command": "make sanitized-reviewer-walkthrough OUTPUT=docs/benchmarks/sanitized_reviewer_walkthrough_2026_07_22 PRODUCER_COMMIT=e0978248bf3f5ece857f3671b3589bc7fdbf5fed",
+  "manifest_sha256": "4263cc123e5bd4abfc352454d5f5d171457cb86b0a80ed0b09d01d64ab863bdf",
+  "package_type": "sanitized_corpus_manifest",
+  "producer_commit": "e0978248bf3f5ece857f3671b3589bc7fdbf5fed",
+  "protocol_id": "plan246-synthetic-public-v1",
+  "release_class": "public",
+  "revision_id": "plan246-walkthrough-v1",
+  "schema_version": 1,
+  "source_kind": "synthetic_fixture",
+  "state": "release_approved",
+  "transformation_count": 10,
+  "validation_status": "pass"
+}

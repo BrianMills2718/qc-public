@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "artifact_id": "tf-op-framing-theory-entman-1993-f1-v1",
+  "theory_id": "framing_theory_entman_1993",
+  "theory_name": "Framing Theory",
+  "citation": "Entman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. Journal of Communication, 43(4), 51-58.",
+  "producer": {
+    "repository": "theory-forge",
+    "commit": "0ee68d589fedfa8a36f631a8fbef9911ab9f27f4",
+    "theory_schema_ref": "src/theory_forge/schemas/framing_theory_entman_1993.json",
+    "theory_schema_version": "1.0.0",
+    "theory_schema_sha256": "83365cdf727aea5a20cdd66a80ee710a375dea8e602ef910012fa1fa20fd38e4",
+    "generated_at": "2026-07-15T01:58:56Z",
+    "validation_command": "pytest -q tests/test_f1_operationalization_export.py"
+  },
+  "study_binding": {
+    "packet_id": "css-s0-iran-election-2024-framing-v3-frozen-1",
+    "packet_sha256": "ea803b85cbb8ca73d8da2ab03883e39f85ac62375d1952d960321faab21eee8e",
+    "study_id": "css-iran-election-2024-framing",
+    "study_specification_sha256": "08e320e2fbcac40a1aa48e595a93aa508366145f042dc81f7e576f82a19b8f9a",
+    "theory_source_artifact_id": "art-entman-1993-restricted-pdf-v1",
+    "theory_source_artifact_sha256": "d94a92c5dc4c4ddd75f06f5c2879706edb6d9811ae10c15244ab9348e1a87817",
+    "custody_binding_ids": [
+      "custody-entman-1993-artifact-external-v1"
+    ],
+    "custody_mode": "external_exact_replay",
+    "portable_source_custody": false
+  },
+  "runtime_evidence": {
+    "manifest_ref": "theory-forge://compiled/framing_theory_entman_1993/manifest.yaml",
+    "manifest_sha256": "0fe6dd7eef58dd1babe4d7e6b4b7e0c579831cf50ecb7328354cd8083acc6ef8",
+    "compiled_schema_hash": "5ad899e84e8f1d55",
+    "export_schema_hash": "9c46454793694fd5",
+    "alignment_status": "historical_stale",
+    "verification_status": "pass",
+    "test_count": 5,
+    "authority": "historical_runtime_only"
+  },
+  "theory_bindings": [
+    {
+      "theory_claim_id": "entman-definition-selection-salience",
+      "claim_type": "framing_definition",
+      "source_artifact_version_id": "art-entman-1993-restricted-pdf-v1",
+      "source_artifact_sha256": "d94a92c5dc4c4ddd75f06f5c2879706edb6d9811ae10c15244ab9348e1a87817",
+      "pdf_page": 2,
+      "printed_page": 52,
+      "normalized_page_sha256": "e1286c2df453ac9446cfe46bfbdb3648550c83494901fb5d2a79fe70c17441e8",
+      "normalized_char_start": 929,
+      "normalized_char_end": 1252,
+      "extracted_text_sha256": "bea274d41209c8732c7c1e522bed9760be090f33c5258edb717a87e44a8ccfed",
+      "interpretation": "Definition of framing through selection/salience and four possible functions.",
+      "allowed_use": [
+        "Define and bound text-manifested framing constructs for this F1 study."
+      ],
+      "excluded_inference": [
+        "audience reception or effect",
+        "communicator intent",
+        "cultural prevalence",
+        "truth of an allegation or attribution",
+        "causal effect of agency mandate independent of document genre"
+      ]
+    },
+    {
+      "theory_claim_id": "entman-four-functions-and-optional-presence",
+      "claim_type": "framing_functions",
+      "source_artifact_version_id": "art-entman-1993-restricted-pdf-v1",
+      "source_artifact_sha256": "d94a92c5dc4c4ddd75f06f5c2879706edb6d9811ae10c15244ab9348e1a87817",
+      "pdf_page": 2,
+      "printed_page": 52,
+      "normalized_page_sha256": "e1286c2df453ac9446cfe46bfbdb3648550c83494901fb5d2a79fe70c17441e8",
+      "normalized_char_start": 1698,
+      "normalized_char_end": 2295,
+      "extracted_text_sha256": "2332b161a14bc276aac11504c3528edf88dbe02ce0b6fe1cb135784afe58fefb",
+      "interpretation": "Defines the four functions and states that a text need not contain all four.",
+      "allowed_use": [
+        "Define and bound text-manifested framing constructs for this F1 study."
+      ],
+      "excluded_inference": [
+        "audience reception or effect",
+        "communicator intent",
+        "cultural prevalence",
+        "truth of an allegation or attribution",
+        "causal effect of agency mandate independent of document genre"
+      ]
+    },
+    {
+      "theory_claim_id": "entman-four-locations-text-manifestation",
+      "claim_type": "text_manifestation_boundary",
+      "source_artifact_version_id": "art-entman-1993-restricted-pdf-v1",
+      "source_artifact_sha256": "d94a92c5dc4c4ddd75f06f5c2879706edb6d9811ae10c15244ab9348e1a87817",
+      "pdf_page": 2,
+      "printed_page": 52,
+      "normalized_page_sha256": "e1286c2df453ac9446cfe46bfbdb3648550c83494901fb5d2a79fe70c17441e8",
+      "normalized_char_start": 2296,
+      "normalized_char_end": 3010,
+      "extracted_text_sha256": "8796d341753c227891d142a8adfb82b6f47c8c80208a20490f45487c4b814141",
+      "interpretation": "Distinguishes communicator, text, receiver, and culture and describes textual manifestations.",
+      "allowed_use": [
+        "Define and bound text-manifested framing constructs for this F1 study."
+      ],
+      "excluded_inference": [
+        "audience reception or effect",
+        "communicator intent",
+        "cultural prevalence",
+        "truth of an allegation or attribution",
+        "causal effect of agency mandate independent of document genre"
+      ]
+    },
+    {
+      "theory_claim_id": "entman-content-analysis-caution",
+      "claim_type": "content_analysis_caution",
+      "source_artifact_version_id": "art-entman-1993-restricted-pdf-v1",
+      "source_artifact_sha256": "d94a92c5dc4c4ddd75f06f5c2879706edb6d9811ae10c15244ab9348e1a87817",
+      "pdf_page": 7,
+      "printed_page": 57,
+      "normalized_page_sha256": "434f237fa6288c54d317fafadc6bd1923be98413a42c06fd895f604009830930",
+      "normalized_char_start": 685,
+      "normalized_char_end": 1336,
+      "extracted_text_sha256": "1f68842ee9335a2641847ecf393007bd4b7f1e45396db72592daed78f669dba1",
+      "interpretation": "Warns content analysis not to reduce frames to undifferentiated positive/negative counts.",
+      "allowed_use": [
+        "Define and bound text-manifested framing constructs for this F1 study."
+      ],
+      "excluded_inference": [
+        "audience reception or effect",
+        "communicator intent",
+        "cultural prevalence",
+        "truth of an allegation or attribution",
+        "causal effect of agency mandate independent of document genre"
+      ]
+    }
+  ],
+  "framing_functions": [
+    {
+      "function_id": "problem_definition",
+      "label": "Problem definition",
+      "description": "What the issue is, described in terms of costs and benefits measured by cultural values",
+      "coding_question": "What causal agent is doing what, with what costs and benefits, measured in terms of what cultural values?",
+      "theory_claim_ids": [
+        "entman-four-functions-and-optional-presence"
+      ]
+    },
+    {
+      "function_id": "causal_diagnosis",
+      "label": "Causal diagnosis",
+      "description": "What forces or actors are identified as creating the problem",
+      "coding_question": "Who or what is identified as causing the problem?",
+      "theory_claim_ids": [
+        "entman-four-functions-and-optional-presence"
+      ]
+    },
+    {
+      "function_id": "moral_evaluation",
+      "label": "Moral judgment",
+      "description": "Evaluation of the causal agents and their effects",
+      "coding_question": "What moral assessment is offered about the agents or their actions?",
+      "theory_claim_ids": [
+        "entman-four-functions-and-optional-presence"
+      ]
+    },
+    {
+      "function_id": "treatment_recommendation",
+      "label": "Treatment recommendation",
+      "description": "Proposed solutions, remedies, or courses of action and their predicted effects",
+      "coding_question": "What remedy or solution is suggested, and what are its predicted effects?",
+      "theory_claim_ids": [
+        "entman-four-functions-and-optional-presence"
+      ]
+    }
+  ],
+  "allowed_uses": [
+    "Define and bound text-manifested framing constructs for this F1 study."
+  ],
+  "excluded_inferences": [
+    "audience reception or effect",
+    "causal effect of agency mandate independent of document genre",
+    "communicator intent",
+    "cultural prevalence",
+    "truth of an allegation or attribution"
+  ],
+  "scope_conditions": [
+    "One adopted official communication instrument.",
+    "Describes framing in four purposively selected official instruments only.",
+    "Cannot estimate prevalence across federal communication.",
+    "Cannot identify an agency-mandate effect independently of document genre or time.",
+    "Cannot validate government allegations, attribution, sanctions, or charges.",
+    "Cannot establish audience response or communication effectiveness."
+  ],
+  "assumptions": [
+    "A document may contain none of a framing function; absence is not extraction failure.",
+    "A source window can support more than one function, but each binding must be explicit.",
+    "Allegations in the indictment remain allegations even when coded as a causal diagnosis.",
+    "Shared wording across joint statements must not be counted as independent evidence of convergence."
+  ],
+  "uncertainty_notes": [
+    "Frame identification is inherently interpretive — two analysts may identify different frames from the same text Mitigation: Use inter-coder reliability; report confidence levels; provide textual evidence for each frame identification",
+    "The theory does not predict which frame will be used — it only provides a structure for describing frames Mitigation: Clearly scope analysis as descriptive, not predictive",
+    "Absence is unobservable from a single text — identifying exclusions requires knowing the universe of possible framings Mitigation: Use corpus comparison or domain expert knowledge to establish the space of possible framings",
+    "Receiver effects cannot be assessed from text alone — requires audience response data Mitigation: Note this limitation explicitly; mark receiver location as 'not assessable from text'",
+    "'Frame' is loosely defined — Entman himself acknowledges the concept is 'fractured' Mitigation: Use the four-function structure as the operational definition: if it performs at least one function, it's a frame",
+    "Granularity problem — frames can operate at word, sentence, paragraph, or whole-text level Mitigation: Specify analysis granularity upfront; default to whole-text-level dominant frame"
+  ],
+  "validation_obligations": [
+    "inter_coder_reliability: Cohen's kappa >= 0.6 for frame identification, >= 0.7 for function coding",
+    "coverage_check: At least one of the four framing functions is present per text",
+    "internal_coherence: No contradictions between coded functions within a single frame",
+    "known_frame_benchmark: Dominant frame matches established scholarly analysis"
+  ],
+  "downstream_contract": {
+    "consumer_role": "F1 framing measurement producer",
+    "permitted_use": "Coding specification context for reviewed text-manifested framing observations only.",
+    "forbidden_claims": [
+      "empirical support",
+      "process-tracing evidence",
+      "mixed-methods synthesis"
+    ],
+    "executable_interface_included": false
+  }
+}

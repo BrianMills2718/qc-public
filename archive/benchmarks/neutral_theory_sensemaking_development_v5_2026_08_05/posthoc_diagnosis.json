@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "run_decision": "invalid_run",
+  "diagnosis": "Terra returned a schema-valid encoding. Luna returned a disconnected proposition and failed schema validation. The preserved Terra encoding exposed that the frozen oracle had conflated directional influence on later enactment with feedback to recurring enactment.",
+  "terra_against_corrected_oracle": "pass",
+  "luna_schema_status": "fail",
+  "reviewer_calls_started": 0,
+  "next_protocol_change": "Use two independent Terra encoders for the next development smoke; retain crossed Luna and Terra reviewers.",
+  "claim_boundary": "This post-hoc diagnosis is developmental and is not held-out evaluation evidence."
+}

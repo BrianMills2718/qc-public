@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.scifact_d7_document_max_summary",
+  "protocol": {
+    "protocol_id": "scifact-d7-document-max-top5-v1",
+    "registered_before_run": true,
+    "protocol_file_sha256": "e7451db95176f77e9539c60b9c5ee769c476bd134d314b4087b108bcc3e3bad6",
+    "metric_criteria_count": 3,
+    "metric_criteria_passed": 0,
+    "metric_criteria_failed": 3,
+    "promotion_rule_passed": false
+  },
+  "inputs": {
+    "project_id": "scifact-d7-public-comparator-v1",
+    "project_state_sha256": "fefe8b87e8ac55c00d7933e1ef4f676a973b0a3091fe7ce048a4c74fd30652ce",
+    "corpus_sha256": "d166c06ad8fa1e9f01c5a1ae2e6123f775e362ee5191b7e27786bf8a313362d2",
+    "gold_set_id": "scifact-development-contradiction-public-comparator-v1",
+    "gold_file_sha256": "73730d9607d89ec07fd1c62416d92feab6d80b89963c700f0d1eb8674f8985cd",
+    "gold_anchor_count": 131,
+    "target_claim_count": 64,
+    "gold_claim_document_pair_count": 71
+  },
+  "baseline": {
+    "name": "retrieval_lexical_bm25_top5",
+    "retrieval_mode": "lexical_bm25",
+    "prediction_file_sha256": "13a64c37d3cb4325ae263b4a496f795109c1d8061f4d22550ae282517a4136f0",
+    "candidate_count": 320,
+    "true_positives": 29,
+    "false_positives": 291,
+    "false_negatives": 102,
+    "recall": 0.22137404580152673,
+    "precision": 0.090625,
+    "f1": 0.1286031042128603
+  },
+  "variant": {
+    "name": "retrieval_lexical_bm25_document_max_top5",
+    "retrieval_mode": "lexical_bm25_document_max",
+    "prediction_file_sha256": "8bc0a2733303706262d410488e20ed8b28be1f2baff760528f669a452ed9ee51",
+    "candidate_count": 320,
+    "claims_with_five_distinct_documents": 64,
+    "true_positives": 22,
+    "false_positives": 298,
+    "false_negatives": 109,
+    "recall": 0.16793893129770993,
+    "precision": 0.06875,
+    "f1": 0.0975609756097561,
+    "promoted": false
+  },
+  "aggregate_localization": {
+    "baseline_claim_strata": {
+      "exact_anchor_hit": 24,
+      "gold_document_only": 17,
+      "no_gold_document": 23
+    },
+    "variant_claim_strata": {
+      "exact_anchor_hit": 22,
+      "gold_document_only": 21,
+      "no_gold_document": 21
+    },
+    "baseline_gold_claim_document_pair_strata": {
+      "exact_anchor_hit": 24,
+      "gold_document_only": 17,
+      "no_gold_document": 30
+    },
+    "variant_gold_claim_document_pair_strata": {
+      "exact_anchor_hit": 22,
+      "gold_document_only": 21,
+      "no_gold_document": 28
+    },
+    "baseline_prediction_strata": {
+      "exact_anchor_hit": 29,
+      "gold_document_only": 49,
+      "no_gold_document": 242
+    },
+    "variant_prediction_strata": {
+      "exact_anchor_hit": 22,
+      "gold_document_only": 21,
+      "no_gold_document": 277
+    },
+    "interpretation": "The variant reached slightly more gold documents but discarded useful additional sentences from relevant documents; simple one-sentence-per-document diversification is rejected."
+  },
+  "verification": {
+    "prediction_validation": "pass",
+    "comparison_preflight": "pass",
+    "artifact_verification": "verified",
+    "clean_prediction_rerun_byte_identical": true,
+    "clean_localization_rerun_byte_identical": true,
+    "comparison_report_sha256": "e3edaed1e189d166e1c13d09aca0bed3d43180a019c9b0cec680afee9bfdacc0",
+    "localization_report_sha256": "86b5c93147c66d4b5386081190326a867a9885088d0e9e2f6a7588483edcac20",
+    "verified_artifact_manifest_sha256": "61c2b4baff83950f39de340d91c809b6949529c7d59e813c73c3e2e19af28a93"
+  },
+  "cost": {
+    "network_calls": 0,
+    "embedding_calls": 0,
+    "llm_calls": 0,
+    "paid_api_cost_usd": 0.0
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_text_committed": false,
+    "claim_text_committed": false,
+    "project_state_committed": false,
+    "gold_or_predictions_committed": false,
+    "per_unit_rows_committed": false,
+    "full_report_committed": false
+  },
+  "claims": {
+    "public_comparator": true,
+    "held_out": false,
+    "contamination_checked": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

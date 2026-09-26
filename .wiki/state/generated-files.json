@@ -1,0 +1,10 @@
+{
+  "files": {
+    ".wiki/state/reverse-manifest.json": "91001fb7e877c93b1ca84832007d4cc1a4fc8129f659a9e8575575a95088000a",
+    "wiki/_backlinks.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "wiki/_catalog.md": "28a5318308f26441b82b29ceafff3d4135aab3ced8ebf451e1feb21b6c3a72ea",
+    "wiki/_sources.md": "3a91e128753915e94909dc3d2755248146732c756d825fe10b9f21d3705cc9c4"
+  },
+  "generated_at": "2026-09-01T09:12:06Z",
+  "schema_version": 1
+}

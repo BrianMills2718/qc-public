@@ -1,0 +1,1 @@
+{"allow_stop": true, "cursor_id": "plan254-qualitative-coding-p254-r03-v1", "cursor_revision": 4, "next_action": null, "reason_codes": ["CP-LOOP-COMPLETION-EVIDENCED"], "record_type": "plan_execution_decision", "request_event": "complete", "schema_version": "1.0", "selected_alternative": null, "transition": "complete"}

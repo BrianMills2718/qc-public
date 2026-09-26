@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "decision": "invalid_run",
+  "protocol_trace_prefix": "qualitative_coding/neutral-theory-sensemaking-development-v1",
+  "reason": "One encoder repeated vocabulary terms and failed strict TheoryVersion validation before semantic scoring; the parallel peer was canceled.",
+  "observed_issue": "Duplicate term declarations are semantically harmless and should be normalized deterministically. The canonical profile also omitted its required namespace.",
+  "reviewer_calls_started": 0,
+  "case_disposition": "development_case",
+  "claim_boundary": "This is not a semantic evaluation result."
+}

@@ -1,0 +1,32 @@
+{
+  "case_ids": [
+    "policy_feedback",
+    "prospect_theory",
+    "life_course"
+  ],
+  "decision_rule": "continue only when both encoders and both crossed reviewers have zero per-case failures",
+  "encoder_models": [
+    "codex/gpt-5.6-terra",
+    "codex/gpt-5.6-luna"
+  ],
+  "encoder_prompt_sha256": [
+    "af8954e38b3ca76d8b23c78aa0563600a5a87513d9ffe71e77e31fc78638d4e3",
+    "0bf12b19f0e2e1c759a724a321a2123c6c6a45bf4e23bcefe969f2a75f76fda7"
+  ],
+  "gold_sha256": "d28388e59ecc22605265edb1baa86f446c120e592322b1d6d84c1fcdbf38f633",
+  "guide_sha256": "f4686421b93a1827016c92ce0b8fa4ee142ea17d59bbc5c9cfe99ed06826d85a",
+  "harness_sha256": "94b88f818340e63d64633243a19692bc0c8969a786db1402a0c893049c0b8ac0",
+  "heldout_commit": "2a6ab033",
+  "implementation_freeze_commit": "98d8aed1",
+  "max_budget_per_call": 1.0,
+  "maximum_calls": 6,
+  "normalizer_sha256": "2043bf4beb43eb1b4af358210dccce7e998d8efb8c421c47049f30c1e50b661b",
+  "protocol_commit": "ae38cae1",
+  "reviewer_models": [
+    "codex/gpt-5.6-luna",
+    "codex/gpt-5.6-terra"
+  ],
+  "schema_version": 1,
+  "sources_sha256": "2d801a504d8a59a4491e90f84d9bf534624738935ddc5ce8bb354560acfe3f42",
+  "trace_prefix": "qualitative_coding/neutral-theory-roundtrip-v2"
+}

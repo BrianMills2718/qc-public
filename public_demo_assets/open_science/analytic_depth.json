@@ -1,0 +1,908 @@
+{
+  "schema_version": 1,
+  "source_state_sha256": "c2d2f7caad36e97609b021eb23c16dfedf420489728427189b04e3a9f81e01a9",
+  "analytic_goal_sha256": "cea8652e22b7b2d6a214dfb8b44dfd487d2009d3079cb25a67c10c96460f1f24",
+  "source_case_profiles_sha256": "a2352b912cedc9a92d57bcbf26b84bd713b77a12b13f20d64d81a3e704de9dde",
+  "runs": [
+    {
+      "task": "concept_boundaries",
+      "model_name": "codex/gpt-5.6-luna",
+      "reasoning_effort": "medium",
+      "trace_id": "qualitative_coding/demo/analytic-depth-v3-derived-documents/concept_boundaries",
+      "logical_call_id": "llmcall_cc58dfa906584973a161e9bb380013d8",
+      "prompt_revision": "analytic-depth-concept-boundaries-v1"
+    },
+    {
+      "task": "trajectories",
+      "model_name": "codex/gpt-5.6-luna",
+      "reasoning_effort": "medium",
+      "trace_id": "qualitative_coding/demo/analytic-depth-v2-aliases/trajectories",
+      "logical_call_id": "llmcall_3c914ae5ce9d4f9d871078d07d372386",
+      "prompt_revision": "analytic-depth-trajectories-v1"
+    },
+    {
+      "task": "mechanism_chains",
+      "model_name": "codex/gpt-5.6-luna",
+      "reasoning_effort": "medium",
+      "trace_id": "qualitative_coding/demo/analytic-depth-v3-derived-documents/mechanism_chains",
+      "logical_call_id": "llmcall_f8bc6f71f80c4051b119c7ad99893fda",
+      "prompt_revision": "analytic-depth-mechanism-chains-v1"
+    }
+  ],
+  "proposal": {
+    "concept_boundaries": [
+      {
+        "boundary_id": "cb_open_science",
+        "concept": "Open Science",
+        "analytic_question": "How do linguists define and delimit Open Science, how aware are they of its practices, and what subdisciplinary conditions shape its application?",
+        "synthesis": "Participants most often construct Open Science as a research-wide commitment to accessible outputs and inspectable processes: sharing publications, data, code, methods, materials, and decisions so others can understand, review, reuse, or reproduce research. Open Access is treated as one component rather than the whole concept. Application is constrained by privacy, consent, copyright, funding, career incentives, and disciplinary differences; awareness commonly develops through supervisors, courses, workshops, examples, repositories, and online resources.",
+        "facets": [
+          {
+            "facet_id": "os_included_process_and_outputs",
+            "kind": "included_meaning",
+            "label": "Transparent and reproducible research",
+            "statement": "Open Science includes making results, data, procedures, code, methods, and analytical decisions available so others can trace, evaluate, reuse, or reproduce the research.",
+            "document_ids": [
+              "open-science-interview-a03",
+              "open-science-interview-a04",
+              "open-science-interview-a19",
+              "open-science-interview-a21"
+            ],
+            "evidence_application_ids": [
+              "f1c2268e-31e5-4897-a84d-e7357b2a954a",
+              "58fa9379-4568-42c9-a81d-81d1814583c9",
+              "20f73a2c-329f-46e0-842c-9f15b7407221",
+              "3f7f6725-6598-4b54-bf44-8771b55f5a59"
+            ]
+          },
+          {
+            "facet_id": "os_public_and_collaborative_value",
+            "kind": "included_meaning",
+            "label": "Public and collaborative value",
+            "statement": "Participants also associate Open Science with equitable access, collaborative knowledge building, learning from others, and returning publicly funded knowledge to wider publics.",
+            "document_ids": [
+              "open-science-interview-a02",
+              "open-science-interview-a13",
+              "open-science-interview-a17"
+            ],
+            "evidence_application_ids": [
+              "df8b2129-2efe-4aea-b7e8-40b41a893786",
+              "49fd618a-593b-41a9-b28d-a4bc9cce3303",
+              "a0f3d39b-06dd-416f-ae7a-56f426813743"
+            ]
+          },
+          {
+            "facet_id": "os_open_access_is_component",
+            "kind": "distinguished_neighbor",
+            "label": "Open Access is narrower",
+            "statement": "Open-Access publishing concerns freely accessible publications or alternative versions such as preprints and repositories, whereas Open Science also concerns data, code, methods, materials, and research transparency.",
+            "document_ids": [
+              "open-science-interview-a03",
+              "open-science-interview-a09",
+              "open-science-interview-a23"
+            ],
+            "evidence_application_ids": [
+              "f7381a09-38f5-460e-971f-370002322d27",
+              "6006382e-3f58-4536-b604-a8ec8927fd8d",
+              "8af1fcd9-5021-496b-9f87-3ff71e16e6f6"
+            ]
+          },
+          {
+            "facet_id": "os_as_open_as_possible",
+            "kind": "condition",
+            "label": "Open as possible, closed as necessary",
+            "statement": "Openness is narrowed by data protection, informed consent, copyright, licensing, and the nature of linguistic data; participants explicitly reject the idea that everything must always be immediately public.",
+            "document_ids": [
+              "open-science-interview-a05",
+              "open-science-interview-a17",
+              "open-science-interview-a19",
+              "open-science-interview-a24"
+            ],
+            "evidence_application_ids": [
+              "2d4c0358-34cf-4cc3-92f3-34508529c5de",
+              "54175d09-a753-4b68-85bb-83111f0c84a8",
+              "8ead95a3-7ac2-4aeb-a26b-dc4cca57d391",
+              "c0bd88a5-c337-40c5-8883-8b5bd2e38d41"
+            ]
+          },
+          {
+            "facet_id": "os_linguistic_subdisciplinary_fit",
+            "kind": "condition",
+            "label": "Subdisciplinary and data-specific fit",
+            "statement": "Practices vary with the data and subdiscipline: corpus and computational linguistics more readily share corpora, code, and repositories, while speech, ethnographic, qualitative, and human-participant research faces stronger privacy, copyright, or non-replication constraints.",
+            "document_ids": [
+              "open-science-interview-a03",
+              "open-science-interview-a04",
+              "open-science-interview-a18",
+              "open-science-interview-a19"
+            ],
+            "evidence_application_ids": [
+              "5df5b5ec-fe77-4b3b-ade6-516eaec0d742",
+              "5d7c0b87-58e2-432d-94e7-36f1b75eb8f5",
+              "17174a66-66cd-4967-8aa7-f127c6d5c894",
+              "80826915-d268-4fe8-8f34-9709cee06e49"
+            ]
+          },
+          {
+            "facet_id": "os_awareness_develops_incrementally",
+            "kind": "condition",
+            "label": "Awareness is learned and uneven",
+            "statement": "Awareness is often acquired incrementally through supervisors, doctoral courses, workshops, librarians, exemplars, and self-directed online learning, but participants describe uptake as uneven and not yet systematic across linguistics.",
+            "document_ids": [
+              "open-science-interview-a06",
+              "open-science-interview-a07",
+              "open-science-interview-a17",
+              "open-science-interview-a21"
+            ],
+            "evidence_application_ids": [
+              "5b315436-65e8-4ad8-8c0c-405d414eda61",
+              "59eece3f-dcf1-4f99-bdaa-fb3f29a8cb4a",
+              "54175d09-a753-4b68-85bb-83111f0c84a8",
+              "5da6c6c2-8ec1-4638-8afc-abe5ebbf07e7"
+            ]
+          },
+          {
+            "facet_id": "os_reproducibility_scope_disagreement",
+            "kind": "disagreement",
+            "label": "Disagreement about replication as the central boundary",
+            "statement": "Participants differ on how centrally exact replication should define Open Science: some foreground replication and reproducibility, while others argue that ethnographic, humanistic, or other linguistic research may require different standards and that replication expectations are distinct from openness itself.",
+            "document_ids": [
+              "open-science-interview-a02",
+              "open-science-interview-a03",
+              "open-science-interview-a24"
+            ],
+            "evidence_application_ids": [
+              "5df5b5ec-fe77-4b3b-ade6-516eaec0d742",
+              "21adb65e-ac9f-4f0b-a6cc-cc0bc6aa7157",
+              "e28dea82-af5b-45a0-9d68-b575130b999b"
+            ]
+          }
+        ]
+      },
+      {
+        "boundary_id": "cb_open_research_scholarship",
+        "concept": "Open Research and Open Scholarship",
+        "analytic_question": "How do linguists delimit Open Research and Open Scholarship in relation to Open Science and disciplinary identity?",
+        "synthesis": "Open Research is commonly treated as a broader or more inclusive alternative to Open Science, especially where linguistics spans humanities, social sciences, and empirical science. Several participants see Open Research as interchangeable with Open Science, while Open Scholarship is variably understood as broader openness around scholarly work, a term associated with humanities, or an unclear label. The corpus supports variation rather than a settled distinction.",
+        "facets": [
+          {
+            "facet_id": "ors_open_research_as_broader",
+            "kind": "included_meaning",
+            "label": "Inclusive research term",
+            "statement": "Open Research is used as a potentially broader term for open research practice across disciplines and as a way to avoid restricting linguistics to a hard-science conception of science.",
+            "document_ids": [
+              "open-science-interview-a03",
+              "open-science-interview-a04",
+              "open-science-interview-a13",
+              "open-science-interview-a25"
+            ],
+            "evidence_application_ids": [
+              "7f811afd-5e3b-43bd-bd10-61e65612a6be",
+              "9023b120-acc1-4537-9ee3-62ef2e8db6de",
+              "cc192e99-f735-48e0-9845-03cee05f9a00",
+              "fe39f54b-9b59-44d4-86b4-a13a9ebff50b"
+            ]
+          },
+          {
+            "facet_id": "ors_open_scholarship_as_wider_activity",
+            "kind": "included_meaning",
+            "label": "Openness of scholarly work",
+            "statement": "Open Scholarship is sometimes associated with making the scholar's broader work visible, including projects, teaching, personal websites, or other scholarly activity beyond a single research study.",
+            "document_ids": [
+              "open-science-interview-a04",
+              "open-science-interview-a07",
+              "open-science-interview-a19"
+            ],
+            "evidence_application_ids": [
+              "9023b120-acc1-4537-9ee3-62ef2e8db6de",
+              "48114d77-bd07-4a62-8541-672f8c3e4489",
+              "826a62c9-8d2f-4f91-97b1-d44631e2c4d7"
+            ]
+          },
+          {
+            "facet_id": "ors_distinguished_from_open_education",
+            "kind": "distinguished_neighbor",
+            "label": "Research versus education",
+            "statement": "Open Research or Open Science is generally tied to research practice, whereas Open Education is tied more specifically to teaching, learning, and educational resources.",
+            "document_ids": [
+              "open-science-interview-a05",
+              "open-science-interview-a13",
+              "open-science-interview-a23"
+            ],
+            "evidence_application_ids": [
+              "08b797cb-fa48-4475-9d8f-9fa3eaf804eb",
+              "cc192e99-f735-48e0-9845-03cee05f9a00",
+              "c2cb4477-6ad1-4508-a337-1972f2ec4059"
+            ]
+          },
+          {
+            "facet_id": "ors_linguistics_boundary",
+            "kind": "condition",
+            "label": "Linguistics crosses disciplinary categories",
+            "statement": "The suitability of science, research, or scholarship terminology is conditioned by linguistics' position across humanities, social sciences, and empirical or experimental science; several participants nevertheless regard linguistics as legitimately scientific.",
+            "document_ids": [
+              "open-science-interview-a03",
+              "open-science-interview-a11",
+              "open-science-interview-a24"
+            ],
+            "evidence_application_ids": [
+              "b9000de1-ab3e-4c73-ad0b-bd7fd5e984e2",
+              "5a857395-d4f3-462c-9105-cb9deee1c109",
+              "d761b333-a65f-45c4-aae6-cc55872b808a"
+            ]
+          },
+          {
+            "facet_id": "ors_synonymy_disagreement",
+            "kind": "disagreement",
+            "label": "Synonyms versus differentiated labels",
+            "statement": "Some participants explicitly treat Open Science, Open Research, and Open Scholarship as synonyms or interchangeable, while others assign Open Research a broader scope or regard Open Scholarship as broader, more humanities-associated, or semantically unclear.",
+            "document_ids": [
+              "open-science-interview-a06",
+              "open-science-interview-a16",
+              "open-science-interview-a19",
+              "open-science-interview-a21"
+            ],
+            "evidence_application_ids": [
+              "459faa78-4e05-47b8-b32d-5e93d1888384",
+              "a382e0f4-3e4e-41c5-bd54-3e68a9362c4e",
+              "6407b496-a1fe-4ec9-9e73-459bd202d66a",
+              "826a62c9-8d2f-4f91-97b1-d44631e2c4d7"
+            ]
+          }
+        ]
+      },
+      {
+        "boundary_id": "cb_open_education",
+        "concept": "Open Education",
+        "analytic_question": "How do linguists define and delimit Open Education in relation to Open Science, Open Research, and public access?",
+        "synthesis": "Open Education centers on making teaching and learning resources accessible to learners, teachers, and the wider public, including open educational resources, courses, tutorials, slides, podcasts, and other instructional materials. Participants generally distinguish its educational purpose from the research-process focus of Open Science, although some view it as closely related or potentially included within a broad openness umbrella.",
+        "facets": [
+          {
+            "facet_id": "oe_learning_resources",
+            "kind": "included_meaning",
+            "label": "Accessible educational materials",
+            "statement": "Open Education includes openly available teaching and learning materials, courses, tutorials, exams, podcasts, and resources that enable people to educate themselves or teach others.",
+            "document_ids": [
+              "open-science-interview-a05",
+              "open-science-interview-a07",
+              "open-science-interview-a20"
+            ],
+            "evidence_application_ids": [
+              "523c89e9-bbc4-46e6-91bf-cf1d9a6f9ace",
+              "48114d77-bd07-4a62-8541-672f8c3e4489",
+              "3e28a742-0ca5-4d0d-ac80-74a4afa9d5b4"
+            ]
+          },
+          {
+            "facet_id": "oe_public_and_equitable_access",
+            "kind": "included_meaning",
+            "label": "Access beyond institutional networks",
+            "statement": "Open Education is valued because it gives learners and teachers access to knowledge and materials without relying on institutional resources, money, or personal networks.",
+            "document_ids": [
+              "open-science-interview-a19",
+              "open-science-interview-a20",
+              "open-science-interview-a22"
+            ],
+            "evidence_application_ids": [
+              "993eabda-d467-4056-a053-49b26cdc5017",
+              "781c79cf-6395-4744-9f29-51db07635a6d",
+              "bd5937f2-f36e-4329-ac46-829684bbf9d5"
+            ]
+          },
+          {
+            "facet_id": "oe_distinct_purpose",
+            "kind": "distinguished_neighbor",
+            "label": "Different purpose from Open Science",
+            "statement": "Although Open Education shares Open Science's willingness to share, participants distinguish its purpose as teaching and learning from Open Science's emphasis on research practice, data, methods, and reproducibility.",
+            "document_ids": [
+              "open-science-interview-a05",
+              "open-science-interview-a13",
+              "open-science-interview-a23"
+            ],
+            "evidence_application_ids": [
+              "08b797cb-fa48-4475-9d8f-9fa3eaf804eb",
+              "cc192e99-f735-48e0-9845-03cee05f9a00",
+              "c2cb4477-6ad1-4508-a337-1972f2ec4059"
+            ]
+          },
+          {
+            "facet_id": "oe_platform_and_license_conditions",
+            "kind": "condition",
+            "label": "Infrastructure and licensing matter",
+            "statement": "The practical scope of Open Education is narrowed by platform incompatibilities, licensing conditions, access restrictions, and the labor required to create and polish usable instructional materials.",
+            "document_ids": [
+              "open-science-interview-a05"
+            ],
+            "evidence_application_ids": [
+              "61b7a390-60cd-458f-8aeb-3b2ee0f460b5",
+              "39b5cd04-5ae0-4f1f-a81b-a0530a802285"
+            ]
+          },
+          {
+            "facet_id": "oe_umbrella_boundary_disagreement",
+            "kind": "disagreement",
+            "label": "Related component versus separate domain",
+            "statement": "Participants disagree about its conceptual relation to Open Science: some include open educational resources within Open Science or see the concepts as closely related, while others insist that they share a spirit of openness but have different purposes and should remain distinct.",
+            "document_ids": [
+              "open-science-interview-a16",
+              "open-science-interview-a17",
+              "open-science-interview-a23"
+            ],
+            "evidence_application_ids": [
+              "a382e0f4-3e4e-41c5-bd54-3e68a9362c4e",
+              "a0f3d39b-06dd-416f-ae7a-56f426813743",
+              "c2cb4477-6ad1-4508-a337-1972f2ec4059"
+            ]
+          }
+        ]
+      }
+    ],
+    "trajectories": [
+      {
+        "trajectory_id": "traj-a21",
+        "document_id": "open-science-interview-a21",
+        "title": "From minimal OSF use to routine repository sharing",
+        "synthesis": "The participant describes a gradual, self-directed expansion from posting presentation slides to sharing data, code, appendices, and preprints, while continuing to face labor, incentive, and permissions constraints.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "The participant initially used OSF only minimally, mainly to post presentation slides.",
+            "evidence_application_ids": [
+              "5da6c6c2-8ec1-4638-8afc-abe5ebbf07e7"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "Co-organizing a conference workshop increased awareness of repository functions, including TROLLing and more consumable R/Markdown workflows.",
+            "evidence_application_ids": [
+              "5da6c6c2-8ec1-4638-8afc-abe5ebbf07e7"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "Their practice developed incrementally into sharing data through TROLLing, scripts and supplementary materials through OSF, and increasingly readable analysis materials.",
+            "evidence_application_ids": [
+              "4e118359-7cf7-4f2c-ba91-59e6eadb49ae",
+              "111e04dd-dc38-45b8-bf70-2c9b0890d64c",
+              "5da6c6c2-8ec1-4638-8afc-abe5ebbf07e7"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "Sharing preprints or working-paper versions has become a habit, with publication records commonly linking to associated data and OSF projects.",
+            "evidence_application_ids": [
+              "5521fc51-dae0-42d8-9577-26ac171e65b5"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "Additional openness competes with publication incentives and time, while uncertainty about journal permissions makes pre- and post-print sharing intimidating.",
+            "evidence_application_ids": [
+              "d56b5c78-b909-493e-848e-073e6789c236",
+              "dfa5cd5a-2ba6-441b-ac1d-be6b05b0aa93"
+            ]
+          }
+        ]
+      },
+      {
+        "trajectory_id": "traj-a06",
+        "document_id": "open-science-interview-a06",
+        "title": "From routine compliance to valued reproducibility",
+        "synthesis": "Supervisor and postdoctoral encouragement initiated the participant's practice, but a workshop and experience with a null result transformed compliance into an explicit commitment to reproducibility and transparent inference.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "At first, the participant treated open practices as routine requirements rather than as personally meaningful commitments.",
+            "evidence_application_ids": [
+              "c885ecbd-37b1-4b7f-85fc-13e4b64a510e"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "A second-year open-science workshop connected data accessibility to the reproducibility crisis and made the importance of the practices salient.",
+            "evidence_application_ids": [
+              "c885ecbd-37b1-4b7f-85fc-13e4b64a510e",
+              "337297e2-c0a2-4739-86f1-07df63ca1fd0"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "After obtaining a null result, the participant adhered to the preregistered plan, shared the analysis on OSF, and came to value showing that the findings had not resulted from analytic wrongdoing.",
+            "evidence_application_ids": [
+              "c885ecbd-37b1-4b7f-85fc-13e4b64a510e"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "The participant treats open practices as applicable even to exploratory or fieldwork research, for example by stating possible hypotheses openly.",
+            "evidence_application_ids": [
+              "6c617b41-7f7a-48ea-9032-3fd5385daeac",
+              "46c4f57d-ba26-420e-aa27-752924a8203e"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "They still report insufficient practical support for preregistration and uncertainty about broader forms of accessibility, especially when time and supervisory guidance are limited.",
+            "evidence_application_ids": [
+              "342d1574-1770-4b39-be5c-9680b08a7eda",
+              "6a7eade9-44e8-4bd9-8280-7ce305b704ff"
+            ]
+          }
+        ]
+      },
+      {
+        "trajectory_id": "traj-a17",
+        "document_id": "open-science-interview-a17",
+        "title": "From reluctance to supervisor-supported openness",
+        "synthesis": "The participant initially feared exposing errors, then adopted preregistration and data sharing through supervisor encouragement and institutional support, but still experiences discoverability and tailored-consulting limitations.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "The participant was initially reluctant to make data openly available because they feared others would identify problems in it.",
+            "evidence_application_ids": [
+              "70518c5b-7e66-4b7b-a6cb-179ef59e796f",
+              "a6b0b519-e276-4d46-8e47-e12708c6cef6"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "A supervisor already engaged with open practices asked the participant to preregister and share data, explaining the advantages of reproducibility.",
+            "evidence_application_ids": [
+              "ca6b4a10-2907-451c-a189-948d85d86a4e",
+              "c0ad2dc5-2ab2-462b-a200-c11d21da2cde",
+              "70518c5b-7e66-4b7b-a6cb-179ef59e796f"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "The participant adopted preregistration and open data sharing through OSF, with library sessions and data-management workshops reinforcing the process.",
+            "evidence_application_ids": [
+              "c0ad2dc5-2ab2-462b-a200-c11d21da2cde",
+              "70518c5b-7e66-4b7b-a6cb-179ef59e796f",
+              "a6b0b519-e276-4d46-8e47-e12708c6cef6"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "Most articles are published open access with university publication-fund support, and the participant continues to endorse conditional data sharing based on privacy and project criteria.",
+            "evidence_application_ids": [
+              "ca6b4a10-2907-451c-a189-948d85d86a4e",
+              "70518c5b-7e66-4b7b-a6cb-179ef59e796f"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "Shared data remain difficult to discover without knowing the paper, and the participant identifies a need for face-to-face librarian or data-manager consultation.",
+            "evidence_application_ids": [
+              "c0ad2dc5-2ab2-462b-a200-c11d21da2cde",
+              "391a2f04-31a2-433e-a174-887aa87d38a0",
+              "9beaaedb-8673-4c7e-b231-88d663149038",
+              "db1f4c96-fdb2-4459-bf1c-45afa7476021"
+            ]
+          }
+        ]
+      },
+      {
+        "trajectory_id": "traj-a07",
+        "document_id": "open-science-interview-a07",
+        "title": "From no research sharing to transparency-oriented student work",
+        "synthesis": "The participant moved from limited research experience to concrete, small-scale sharing and a transparency-oriented term-paper practice after coursework, discussion, and peer events exposed the value of accessible data and code.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "The participant initially described having done little research intended for sharing, apart from a BA thesis with an accessible questionnaire and data link.",
+            "evidence_application_ids": [
+              "450c70a4-ed38-464f-9e64-565a1424acfe"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "Classes and talks introduced open-science concepts, and discussion with other participants helped clarify their relevance.",
+            "evidence_application_ids": [
+              "8266f3a2-aa76-4b7d-953a-50c40401d178",
+              "e2b2c639-a2f8-4796-8ddc-9f222692c07e"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "A class example in which unavailable code made a paper difficult to understand led the participant to keep transparency in mind while writing a data-rich term paper.",
+            "evidence_application_ids": [
+              "8266f3a2-aa76-4b7d-953a-50c40401d178"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "The participant aims to make data collection, processing, and analytic decisions visible so others can understand the work.",
+            "evidence_application_ids": [
+              "450c70a4-ed38-464f-9e64-565a1424acfe",
+              "8266f3a2-aa76-4b7d-953a-50c40401d178"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "Open-science and data-oriented learning remain uneven across university contexts, with some instructors not actively encouraging students to work with corpora or other data.",
+            "evidence_application_ids": [
+              "aa676a1c-21b9-4794-99a7-3f3c15f9f050"
+            ]
+          }
+        ]
+      },
+      {
+        "trajectory_id": "traj-a10",
+        "document_id": "open-science-interview-a10",
+        "title": "From unfamiliarity to a first shared coding project",
+        "synthesis": "The participant had little formal exposure, then entered Open Science through a peer-supported GitHub project and a discussion series, gaining limited practical experience while still seeking foundational training.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "Before the interview period, the participant had little direct Open Science experience and had not encountered substantial formal instruction during prior studies.",
+            "evidence_application_ids": [
+              "3c5788ba-72fe-4955-a6df-a50a93de2875",
+              "8b601ce1-02b0-4880-a2e3-db85f7dc6dea"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "A friend introduced GitHub, demonstrated how it worked, and a professor endorsed publishing the project if it succeeded.",
+            "evidence_application_ids": [
+              "9e3a85e5-c250-4adc-987e-859e6f40e14b"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "The participant and their collaborator published a script for importing ELAN data into R on GitHub.",
+            "evidence_application_ids": [
+              "3c5788ba-72fe-4955-a6df-a50a93de2875",
+              "9e3a85e5-c250-4adc-987e-859e6f40e14b"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "The participant is now engaging with Open Science through a low-threshold discussion series and recognizes the importance of the topic, but remains primarily involved in project annotation and transcription rather than later sharing decisions.",
+            "evidence_application_ids": [
+              "3c5788ba-72fe-4955-a6df-a50a93de2875",
+              "8b601ce1-02b0-4880-a2e3-db85f7dc6dea",
+              "9e99bb5f-15dc-4193-90ea-ff041f126c15"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "They still need practical guidance on platforms, consent requirements, and the steps needed to make materials public.",
+            "evidence_application_ids": [
+              "d4658637-69f8-431c-a919-2d5f319ba58b",
+              "158055ee-7f5d-4a82-a553-6b73c09b2ff5"
+            ]
+          }
+        ]
+      },
+      {
+        "trajectory_id": "traj-a19",
+        "document_id": "open-science-interview-a19",
+        "title": "Transferring open-education values into research",
+        "synthesis": "Open educational resources made the participant aware of inequitable access and licensing, prompting a deliberate transfer of transparency practices into research; peer modeling and review experience then refined the practice.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "The participant experienced access to teaching materials as dependent on personal networks, which they regarded as unfair.",
+            "evidence_application_ids": [
+              "197f82cf-1746-4a7e-9b4a-b6052801e8d3"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "An open-teaching course during the PhD introduced OERs and Creative Commons licensing, leading the participant to publish teaching materials.",
+            "evidence_application_ids": [
+              "197f82cf-1746-4a7e-9b4a-b6052801e8d3"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "The participant then applied the same logic to research, beginning to publish code, data, and annotation documentation where possible.",
+            "evidence_application_ids": [
+              "197f82cf-1746-4a7e-9b4a-b6052801e8d3"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "They learn by inspecting other researchers' OSF and GitHub materials, discussing practices with colleagues, and copying approaches they find useful, including well-documented analyses observed as a reviewer.",
+            "evidence_application_ids": [
+              "1392d4fd-30cf-443b-9081-56a2a6b82ab6",
+              "494f9979-3a5d-4f02-be6d-133fabea6113"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "Open sharing remains nonmandatory and is accompanied by fears of idea appropriation and criticism, while the participant notes that a supportive criticism culture is not yet fully established.",
+            "evidence_application_ids": [
+              "7c781976-dce7-4180-8569-e8f43b80e25c",
+              "29e0743d-1158-45df-885a-1b4cde8ff58e"
+            ]
+          }
+        ]
+      },
+      {
+        "trajectory_id": "traj-a23",
+        "document_id": "open-science-interview-a23",
+        "title": "From access frustration to a self-directed sharing commitment",
+        "synthesis": "Unequal access to scholarly literature and earlier open-source experience produced a strong commitment to public availability, which the participant applies independently despite delays in preparing data and occasional supervisory constraints.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "As a master's student, the participant lacked systematic research-methods training and initially assumed that paywalled work was simply inaccessible and therefore not relevant.",
+            "evidence_application_ids": [
+              "c8100420-8443-4ae2-93b3-947c348a0b3c"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "Repeated contrasts between institutions with extensive subscriptions and institutions with almost no access made the consequences of paywalls personally and pedagogically frustrating.",
+            "evidence_application_ids": [
+              "c8100420-8443-4ae2-93b3-947c348a0b3c"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "The participant decided that everything they publish should be accessible and began placing publication PDFs on a personal website; earlier involvement with Wikipedia and open-source licensing also supplied a conceptual basis for openness.",
+            "evidence_application_ids": [
+              "c8100420-8443-4ae2-93b3-947c348a0b3c",
+              "53f2c08b-9e3f-45e9-91b1-35034de1ec0e",
+              "729a3101-f448-4c1b-9a46-147b76cf450a"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "They maintain a strong intention to share empirical data and scripts transparently and publicly whenever possible.",
+            "evidence_application_ids": [
+              "c3f20507-d78d-4655-9f51-44ccb6a727fc"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "Preparing data for anonymization and cleaning can delay sharing substantially, and supervisory advice led to a two-year embargo for the dissertation repository.",
+            "evidence_application_ids": [
+              "c3f20507-d78d-4655-9f51-44ccb6a727fc",
+              "729a3101-f448-4c1b-9a46-147b76cf450a"
+            ]
+          }
+        ]
+      },
+      {
+        "trajectory_id": "traj-a15",
+        "document_id": "open-science-interview-a15",
+        "title": "From shared-data experience to understanding replication",
+        "synthesis": "The participant first learned the value of keeping data usable through project involvement, then acquired a more explicit understanding of replication through ReproducibiliTea, while continuing to see awareness and collaborative support as incomplete.",
+        "stages": [
+          {
+            "phase": "prior_state",
+            "statement": "Before encountering the explicit concept of replication, the participant understood that using other people's data was beneficial but associated replication with merely imitating another paper.",
+            "evidence_application_ids": [
+              "42a3edf6-121e-4169-baff-d4527b9bc9fc"
+            ]
+          },
+          {
+            "phase": "trigger",
+            "statement": "MA-era involvement in a linguistic data project introduced the importance of not keeping data on a personal computer, and later ReproducibiliTea sessions made replication conceptually legible.",
+            "evidence_application_ids": [
+              "2749496f-3625-454d-b317-90f23dbac698",
+              "82b32878-4114-44c2-a369-760e135b112b",
+              "42a3edf6-121e-4169-baff-d4527b9bc9fc"
+            ]
+          },
+          {
+            "phase": "change",
+            "statement": "The participant came to view replication as systematic, transparent continuation of prior work that clearly identifies what is reused and what is improved.",
+            "evidence_application_ids": [
+              "42a3edf6-121e-4169-baff-d4527b9bc9fc"
+            ]
+          },
+          {
+            "phase": "current_practice",
+            "statement": "They value project-based teamwork, shared data development, and learning tools from colleagues as practical conditions for their own open work.",
+            "evidence_application_ids": [
+              "9d0bc5a5-b7f7-4b08-9e90-6ab67f99e066"
+            ]
+          },
+          {
+            "phase": "remaining_barrier",
+            "statement": "The participant identifies limited awareness among early-career researchers and difficulty gaining agreement or collective uptake as continuing obstacles.",
+            "evidence_application_ids": [
+              "3f74400b-05fd-498f-a43b-5f322c2877e2",
+              "95843a3e-ce75-4fc6-87ec-9bd341d6d106"
+            ]
+          }
+        ]
+      }
+    ],
+    "mechanism_chains": [
+      {
+        "chain_id": "mc01",
+        "title": "Training and exposure build practical awareness",
+        "analytic_question": "When does awareness enable uptake of open practices?",
+        "context": "Researchers encounter open practices through workshops, courses, libraries, or self-directed learning.",
+        "resource_or_condition": "Accessible instruction and opportunities to observe or practice relevant tools and concepts.",
+        "reasoning_or_mechanism": "Participants learn what open practices involve and how to implement them; awareness develops incrementally through workshops, coursework, and online resources.",
+        "response": "They begin using repositories, open data, accessible outputs, or more transparent methods.",
+        "outcome": "Awareness becomes a pathway into implementation, although limited prior instruction can leave technical competence incomplete.",
+        "scope_conditions": [
+          "Formal exposure may arrive late in training.",
+          "Awareness does not itself ensure competent implementation."
+        ],
+        "document_ids": [
+          "open-science-interview-a02",
+          "open-science-interview-a06",
+          "open-science-interview-a07",
+          "open-science-interview-a21"
+        ],
+        "supporting_application_ids": [
+          "a59a4fac-6b9e-41f4-8673-8de1bfc8bb9f",
+          "f6b528a6-58d9-4744-82c5-75635f7048af",
+          "6c617b41-7f7a-48ea-9032-3fd5385daeac"
+        ],
+        "qualifying_application_ids": [
+          "8266f3a2-aa76-4b7d-953a-50c40401d178",
+          "6e42f81e-abc7-492e-9dd0-54584ddf4ddc"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "chain_id": "mc02",
+        "title": "Local exemplars make open practice actionable",
+        "analytic_question": "How do peers and mentors influence uptake?",
+        "context": "Researchers work within departments, collaborations, conferences, or review networks where others display open practices.",
+        "resource_or_condition": "Trusted peers, mentors, research-group norms, and visible examples of shared data, code, or materials.",
+        "reasoning_or_mechanism": "Participants infer how open practice is done by discussing it, observing others, and adapting examples they find useful; encouragement can also reduce reluctance.",
+        "response": "They create repositories, share materials, or incorporate open practices into their own work.",
+        "outcome": "Local networks can broaden uptake beyond already committed advocates.",
+        "scope_conditions": [
+          "Effects depend on access to knowledgeable exemplars.",
+          "Lack of supervision or review can leave participants unsure whether implementation is correct.",
+          "Some researchers act independently despite unaware supervisors."
+        ],
+        "document_ids": [
+          "open-science-interview-a05",
+          "open-science-interview-a17",
+          "open-science-interview-a19",
+          "open-science-interview-a23"
+        ],
+        "supporting_application_ids": [
+          "ee31c2d0-4bfd-451b-b963-89164c852f6a",
+          "70518c5b-7e66-4b7b-a6cb-179ef59e796f",
+          "1392d4fd-30cf-443b-9081-56a2a6b82ab6"
+        ],
+        "qualifying_application_ids": [
+          "494f9979-3a5d-4f02-be6d-133fabea6113"
+        ],
+        "contradictory_application_ids": [
+          "d3dfa1e2-2496-4b63-ac41-8106b829505e"
+        ]
+      },
+      {
+        "chain_id": "mc03",
+        "title": "Equity-oriented meanings motivate accessibility",
+        "analytic_question": "How do conceptualizations of openness support public-facing sharing?",
+        "context": "Researchers interpret openness as transparency, accessibility, knowledge sharing, or correcting unequal access to scholarship.",
+        "resource_or_condition": "A normative understanding that open outputs benefit under-resourced researchers, students, collaborators, or the public.",
+        "reasoning_or_mechanism": "Seeing openness as a public and reciprocal good makes sharing appear integral to the purpose of academic work rather than merely an administrative requirement.",
+        "response": "Researchers publish outputs openly, explain research beyond academic audiences, or make data reusable where possible.",
+        "outcome": "Conceptual clarity can motivate broader accessibility and public value.",
+        "scope_conditions": [
+          "Open does not mean immediate or universal disclosure.",
+          "Privacy, ethics, legal constraints, and unequal incentives limit what can be shared."
+        ],
+        "document_ids": [
+          "open-science-interview-a03",
+          "open-science-interview-a04",
+          "open-science-interview-a12",
+          "open-science-interview-a15",
+          "open-science-interview-a16",
+          "open-science-interview-a19"
+        ],
+        "supporting_application_ids": [
+          "7d971bfa-4220-46bc-a2fd-609c2aa29bf4",
+          "c0b8932a-6a9b-49c0-865d-aa4a8d02ff85",
+          "5b9bca54-ec0f-4006-bbcb-ff80527e8c0c"
+        ],
+        "qualifying_application_ids": [
+          "d399f9ac-f215-4030-b70c-63134cd83423",
+          "4ff21f3a-7eeb-4aeb-94cf-11a30d722e49",
+          "0e683a11-54d5-45de-8722-3c09e7fbba91"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "chain_id": "mc04",
+        "title": "Time, labor, and risk suppress sharing",
+        "analytic_question": "Why does positive intention fail to produce implementation?",
+        "context": "Researchers are under time pressure and must prepare, document, anonymize, and legally assess data, code, and materials.",
+        "resource_or_condition": "Insufficient time, technical capacity, curation labor, incentives, or confidence about legal and reputational risks.",
+        "reasoning_or_mechanism": "Extra preparation competes with publication demands; fear of criticism, appropriation, privacy breaches, or legal consequences makes non-sharing the lower-cost and safer option.",
+        "response": "Researchers delay deposits, share only partially, or omit documentation and materials.",
+        "outcome": "Implementation remains below participants' stated commitment to openness.",
+        "scope_conditions": [
+          "Mandatory requirements or institutional support may counteract these barriers.",
+          "Fieldwork, clinical, multimodal, and other sensitive data require stronger restrictions."
+        ],
+        "document_ids": [
+          "open-science-interview-a09",
+          "open-science-interview-a18",
+          "open-science-interview-a19",
+          "open-science-interview-a23"
+        ],
+        "supporting_application_ids": [
+          "5026f62c-d107-40b6-a207-6d7fe2db4ebe",
+          "4202a6f5-ddfb-4576-a58e-47e2c7225c86",
+          "54d68cea-e5d2-4708-8641-3145b200f733"
+        ],
+        "qualifying_application_ids": [
+          "587645cb-e4fa-415c-95a0-704302487e58",
+          "bc5f86a4-9042-4c67-a844-dfe2c04de4f4",
+          "88236911-871d-4889-8470-d51c9015f18c"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "chain_id": "mc05",
+        "title": "Shared materials enable substantive review and reuse",
+        "analytic_question": "What follows when data, code, or materials are accessible?",
+        "context": "Reviewers or researchers can inspect shared datasets, scripts, methods, or experimental materials relevant to their work.",
+        "resource_or_condition": "Publicly accessible and sufficiently documented materials that permit inspection or reanalysis.",
+        "reasoning_or_mechanism": "Access lets reviewers identify coding or methodological problems, reproduce analyses, learn from implementation choices, and reuse resources.",
+        "response": "Reviewers provide corrective feedback, authors revise analyses, and other researchers can implement or extend the work.",
+        "outcome": "Sharing improves reviewability, reproducibility, learning, and potential reuse.",
+        "scope_conditions": [
+          "Benefits depend on documentation quality and users having time and substantive relevance.",
+          "Some tools conceal their processing and are not fully inspectable.",
+          "Sensitive materials may only be shareable in restricted or partial form."
+        ],
+        "document_ids": [
+          "open-science-interview-a03",
+          "open-science-interview-a05",
+          "open-science-interview-a13",
+          "open-science-interview-a16",
+          "open-science-interview-a17",
+          "open-science-interview-a23"
+        ],
+        "supporting_application_ids": [
+          "a4d6fa3b-1f8d-4cf6-a8e0-0ac4e7048178",
+          "331d2722-3d8c-475f-b5a3-c90f1a1fc5e7",
+          "6fe5d9d2-2b60-4964-8188-c280a58038ca"
+        ],
+        "qualifying_application_ids": [
+          "128a3995-2027-4d00-984c-341aa7e2786e",
+          "54175d09-a753-4b68-85bb-83111f0c84a8",
+          "54d68cea-e5d2-4708-8641-3145b200f733"
+        ],
+        "contradictory_application_ids": []
+      },
+      {
+        "chain_id": "mc06",
+        "title": "Open review increases traceability but can reduce candor",
+        "analytic_question": "Under what conditions can open peer review improve transparency?",
+        "context": "Peer review is ordinarily anonymous and its deliberative history is largely invisible to readers.",
+        "resource_or_condition": "A public-facing review process that records comments, revisions, and reviewer contributions, ideally with norms that reward constructive participation.",
+        "reasoning_or_mechanism": "Visible review histories allow readers to retrace decisions and make reviewer investment legible; however, fear of interpersonal conflict or later consequences may make reviewers less candid.",
+        "response": "Some participants support public or revised reviews, while others retain anonymity or question whether full histories are useful.",
+        "outcome": "Open review may improve traceability and cultural accountability when protections and incentives support honest criticism, but its transparency gains are conditional.",
+        "scope_conditions": [
+          "Public-facing revised reviews may be more useful than raw technical histories.",
+          "Small fields and strongly negative reviews heighten risks to candor."
+        ],
+        "document_ids": [
+          "open-science-interview-a03",
+          "open-science-interview-a09",
+          "open-science-interview-a12"
+        ],
+        "supporting_application_ids": [
+          "0f72b429-d8d2-4edd-9d14-1f45e5072fed",
+          "157e07b3-c458-43c7-b737-7eaffa627a30"
+        ],
+        "qualifying_application_ids": [
+          "f5a951f9-333a-45a1-a778-ed24d18d56f5"
+        ],
+        "contradictory_application_ids": [
+          "c6b1fba7-c14b-4bb1-a9aa-5378323b806d"
+        ]
+      }
+    ]
+  }
+}

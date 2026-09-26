@@ -1,0 +1,52 @@
+{
+  "decision_outcomes": [
+    "continue_to_second_fixture",
+    "revise_representation",
+    "invalid_run"
+  ],
+  "encoder_models": [
+    "codex/gpt-5.6-terra",
+    "codex/gpt-5.6-luna"
+  ],
+  "encoder_prompt_sha256": [
+    "ae552af54c48c1cfc1eae9b2b00d801bec02e04450601313fc88d29ca48c2d3d",
+    "ed9598f89a3f5b1fd249e1944512d8a10860e082a843b9d0e493d80ba43f45bb"
+  ],
+  "invalid_run_rules": [
+    "provider or schema failure",
+    "missing trace or packet",
+    "source or protocol hash drift"
+  ],
+  "max_budget_per_call": 0.5,
+  "maximum_calls": 4,
+  "non_claims": [
+    "arbitrary-theory generality",
+    "inter-rater reliability",
+    "methodological validation",
+    "user-comprehension benefit",
+    "SEM validation"
+  ],
+  "prepared_from_revision": "4ddf4624a26acb1926e0d06ba9ebbc4018f74f8f",
+  "primary_rule": "both encoders and both reviewers have zero deterministic failures",
+  "protocol_version": "theory-roundtrip-v1",
+  "reasoning_effort": "medium",
+  "reviewer_models": [
+    "codex/gpt-5.6-luna",
+    "codex/gpt-5.6-terra"
+  ],
+  "reviewer_prompt_contract": "crossed model; eight shuffled intact/corrupt packets; no source prose or answer key",
+  "schema_version": 1,
+  "source_statement_sha256": {
+    "P1": "b9db2fcb473ddf9000babce77aa23f0de4465fc98d3331786637aa1fc71eabb5",
+    "P3": "0ee4c54377746e9eabb8d292409c1482be03a59046348ab3d8832693b5cdaae9",
+    "P5": "4f08ec5d013b02559f1c34a1a35552f078d4d56dba8f7d0a7abf53bd0ba0d421",
+    "P6": "e7a1c8e496a0d4a0e67cb604e36dc3dc1f2c373d2bc8d98ef7685f2bec86b5b3"
+  },
+  "target_ids": [
+    "P1",
+    "P3",
+    "P5",
+    "P6"
+  ],
+  "trace_prefix": "qualitative_coding/plan347/theory-roundtrip-v1"
+}

@@ -1,0 +1,19 @@
+{
+  "adapter": "repository",
+  "authority": "native-router",
+  "capture_variant_of": null,
+  "captured_at": "2026-09-01T09:10:06Z",
+  "classification": "internal",
+  "external_key": null,
+  "id": "src-repository-22cf01ccf497",
+  "mime": "text/markdown",
+  "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/DOCUMENTATION_MAP.md",
+  "original_path": "raw/sources/2026/src-repository-22cf01ccf497/original/DOCUMENTATION_MAP.md",
+  "pointer_only": false,
+  "published_at": null,
+  "schema_version": 1,
+  "sha256": "22cf01ccf497d8042419dd7e8f3c531d38c70503be048d802a8a60bf20566a0a",
+  "source_type": "native-documentation",
+  "supersedes": [],
+  "title": "Qualitative Coding Documentation Map"
+}

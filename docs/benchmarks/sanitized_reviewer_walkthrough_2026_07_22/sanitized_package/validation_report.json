@@ -1,0 +1,13 @@
+{
+  "candidate_count": 14,
+  "caveat": "Pass verifies declared hashes, references, decisions, and transformations for this synthetic-first workflow; it is not proof of anonymity, privacy compliance, publication authority, or methodological validity.",
+  "decision_count": 14,
+  "document_count": 2,
+  "failure_count": 0,
+  "failures": [],
+  "package_type": "sanitization_validation_report",
+  "schema_version": 1,
+  "state": "verification_passed",
+  "status": "pass",
+  "transformation_count": 10
+}

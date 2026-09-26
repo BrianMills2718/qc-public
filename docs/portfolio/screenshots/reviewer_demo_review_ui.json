@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.portfolio_ui_screenshot",
+  "screenshot_file": "reviewer_demo_review_ui.png",
+  "screenshot_sha256": "f1ee8dc9500b7c365b90e20022694505de68101777488b4665dee50945b6ea3b",
+  "screenshot_size_bytes": 94153,
+  "width_px": 1440,
+  "height_px": 1200,
+  "captured_at": "2026-07-22T12:26:37Z",
+  "route": "http://127.0.0.1:8002/review/reviewer-demo",
+  "project_id": "reviewer-demo",
+  "project_state_file": "../../benchmarks/sanitized_reviewer_walkthrough_2026_07_22/analysis/project_state.json",
+  "project_state_sha256": "0b37040de8fc8d51c5b8e518e448af5f720f751ed8408defd7ccbdd60b4db964",
+  "capture": {
+    "browser": "Google Chrome",
+    "browser_version": "150.0.7871.130",
+    "mode": "headless=new",
+    "device_scale_factor": 1,
+    "hide_scrollbars": true,
+    "viewport": "1440x1200"
+  },
+  "visible_checks": [
+    "Reviewer Demo: Shift Coordination",
+    "Start here",
+    "Codes",
+    "Claims",
+    "Negative Cases",
+    "Relationships",
+    "Workflow Visibility",
+    "Monitoring Concern",
+    "Fallback Workarounds",
+    "This demo is not methodological validity evidence or SOTA evidence."
+  ],
+  "caveats": [
+    "This is a real local browser render backed by hand-authored synthetic fixture state.",
+    "The image demonstrates UI presentation only; it is not model-quality, privacy, expert-validity, timing/cost, methodological-validity, representativeness, parity, superiority, or SOTA evidence.",
+    "Browser rendering can vary across versions and platforms; the committed PNG, not pixel-identical recapture, is the hash-bound artifact."
+  ]
+}

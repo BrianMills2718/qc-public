@@ -1,0 +1,15 @@
+{
+  "action": "capture",
+  "data": {
+    "source": {
+      "path": "raw/sources/2026/src-repository-1a7ca9b14932",
+      "sha256": "1a7ca9b149325b03d8f38642ed5b7d2645bc9d76411a325cdb2490ff3bb4f14d",
+      "source_id": "src-repository-1a7ca9b14932",
+      "status": "created"
+    }
+  },
+  "id": "20260901T091007293863Z-9b2919c6",
+  "message": "Captured source src-repository-1a7ca9b14932",
+  "schema_version": 1,
+  "timestamp": "2026-09-01T09:10:07.293Z"
+}

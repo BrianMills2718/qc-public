@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "invalid_before_scoring",
+  "amended_protocol_sha256": "592cc091c342c0d696dbdc10177419f440deda81ad582b244afbecc6d142e131",
+  "attempted_trace_prefix": "qualitative_coding/neutral-theory-roundtrip-v2-amendment-1",
+  "observed_failure": {
+    "type": "pydantic_core.ValidationError",
+    "phase": "structured encoder output validation",
+    "issues": [
+      "prospect_theory proposition prospect_value_claim contained a component-reference cycle at sum_of_products",
+      "prospect_theory proposition value_function_shape_claim contained a component-reference cycle at shape_system",
+      "life_course proposition life_course_claim contained a component-reference cycle at framework_system"
+    ]
+  },
+  "scored": false,
+  "reviewers_started": false,
+  "model_execution_count": "at least one; the concurrent peer outcome was not returned by asyncio.gather",
+  "observability_note": "The structured validation exception exposed the three issues, but no terminal row was queryable under the supplied trace IDs.",
+  "terminal_disposition": "Do not retry this frozen evaluation. Direct generation of the recursive TheoryVersion is not yet a usable encoder interface."
+}

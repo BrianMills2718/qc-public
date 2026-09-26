@@ -1,0 +1,30 @@
+{
+  "analytic_profile": "deductive_qualitative_content_analysis",
+  "code": {
+    "code_id": "MEDICAL_ACCESS_COST_OR_BURDEN",
+    "definition": "Apply when a public-hearing passage states that congestion pricing, a toll, or an associated travel change creates or may create a monetary, travel, access, scheduling, or practical burden connected to obtaining medical care or attending a medical appointment.",
+    "exclusion": [
+      "Exclude generic affordability, disability, equity, or travel-cost passages that do not explicitly concern medical care or appointments.",
+      "Exclude agency or moderator procedural language unless it itself states the substantive medical-access burden.",
+      "Exclude support for congestion pricing that contains no medical-access burden."
+    ],
+    "inclusion": [
+      "Include direct medical-appointment travel costs, access barriers, delay, or burdens on patients, caregivers, or medically vulnerable people.",
+      "Include qualified, anticipated, or conditional burdens when medical care or appointments are explicitly connected to the burden."
+    ],
+    "name": "Medical-access cost or burden"
+  },
+  "codebook_created_at": "2026-08-14T00:00:00Z",
+  "denominator": "all 2,179 pages in all six frozen hearings",
+  "nonclaims": [
+    "No population prevalence or representativeness claim.",
+    "No causal effect or policy-effect claim.",
+    "No claim that absence of this code means absence of medical-access concerns.",
+    "No full qualitative Describe result or policy recommendation.",
+    "Model-generated decisions remain candidates until human review."
+  ],
+  "protocol_id": "NYC-CRZ-MVP-v1-medical-access-canary",
+  "protocol_sha256": "27bc4db5e1e7f0193b4c2ff024736a99f0c8c630a7ebc5511552b13e0624b74e",
+  "schema_version": "qc.nyc_crz_medical_access_protocol.v1",
+  "unit_of_analysis": "one complete court-reporter PDF page"
+}

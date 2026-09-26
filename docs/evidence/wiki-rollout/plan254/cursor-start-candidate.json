@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "record_type": "plan_execution_cursor",
+  "cursor_id": "plan254-qualitative-coding-p254-r03-v1",
+  "cursor_revision": 1,
+  "goal_ref": "project-meta#254:P254-R03",
+  "plan_revision": "1a460d3c58b65742880509eb2b8853e80343b584",
+  "target": {
+    "repository": "qualitative_coding",
+    "branch": "plan254-governed-wiki",
+    "worktree": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki"
+  },
+  "lease": {
+    "status": "active",
+    "owner_session_id": "codex:01a05b16-b282-7861-b868-5bf405555690",
+    "lease_revision": 1,
+    "heartbeat_at": "2026-09-01T09:06:06Z"
+  },
+  "lifecycle_state": "active",
+  "active_slice": {
+    "slice_id": "P254-R03",
+    "description": "Measure, apply, and authentically verify the governed wiki in Qualitative Coding",
+    "status": "executing",
+    "target_revision": "d4a6dbf334238325af9dc65fad98cd8a830ae96e",
+    "next_action": "Measure the frozen journey, invoke the pinned shared foundation, and inspect the authentic repository route.",
+    "requires_spend": false,
+    "requires_external_action": false
+  },
+  "observations": [],
+  "failure_state": {
+    "boundary": null,
+    "same_boundary_failures": 0,
+    "last_failure_ref": null
+  },
+  "ready_alternatives": [],
+  "authority": {
+    "implementation_authorized": true,
+    "external_action_authorized": false,
+    "human_decision_required": false,
+    "human_decision": null,
+    "spend_cap_usd": 0,
+    "spend_used_usd": 0
+  },
+  "circuit_breakers": {
+    "max_same_boundary_failures": 3,
+    "runtime_integrity_valid": true,
+    "context_integrity_valid": true
+  },
+  "completion": {
+    "requested": false,
+    "verifier_outcome": null,
+    "receipt_ref": null,
+    "evidence_revision": null,
+    "remaining_ready_work": 1
+  }
+}

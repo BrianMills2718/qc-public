@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "coverage": "partial",
+  "included_rq_indexes": [1],
+  "source_state_sha256": "22f7ae3a1395c6105af6430e90917acbd49bbce06e646f74cdec2dba98dcef9b",
+  "analytic_goal_sha256": "cea8652e22b7b2d6a214dfb8b44dfd487d2009d3079cb25a67c10c96460f1f24",
+  "evidence_audit_sha256": "3b4c7526815c9d90f1e898028fd4394aea129376f7d8863907dba29592ef124c",
+  "case_profiles_sha256": "3c2da1c7c1481e9c3c05f61de2c48160dbe2c34669e8a1413b2717287be71577",
+  "model_name": "provider-free-fixture",
+  "reasoning_effort": null,
+  "prompt_revision": "research-report-fixture-v1",
+  "trace_ids": ["provider-free/open-science-rq1-fixture"],
+  "sections": [
+    {
+      "rq_index": 1,
+      "answer": {
+        "role": "answer",
+        "heading": "Answer",
+        "text": "Definitions emphasize access, transparency, traceability, and the ability to inspect how research decisions were made.",
+        "references": [
+          {"kind": "audited_claim", "claim_id": "finding:0:atomic:1"}
+        ]
+      },
+      "blocks": [
+        {
+          "role": "finding",
+          "heading": "Openness combines access and inspectability",
+          "text": "Participants describe openness as access paired with transparency and traceability that make research decisions inspectable.",
+          "references": [
+            {"kind": "audited_claim", "claim_id": "finding:0:atomic:1"}
+          ]
+        },
+        {
+          "role": "case_variation",
+          "heading": "Definitions vary across cases",
+          "text": "One case centers access and traceability, while another prefers the label open research and treats Open Science as an umbrella term.",
+          "references": [
+            {"kind": "case_assertion", "assertion_id": "case:open-science-interview-a03:position:1"},
+            {"kind": "case_assertion", "assertion_id": "case:open-science-interview-a04:position:2"}
+          ]
+        },
+        {
+          "role": "qualification",
+          "heading": "Terminology remains contested",
+          "text": "The labels are qualified by linguistics' position across science and the humanities and by whether rigor-oriented and equity-oriented commitments are being emphasized.",
+          "references": [
+            {"kind": "case_assertion", "assertion_id": "case:open-science-interview-a03:tension:1"}
+          ]
+        },
+        {
+          "role": "relationship",
+          "heading": "Documentation makes transparency inspectable",
+          "text": "Access becomes reviewable when annotation, processing, and selection decisions are documented well enough to be traced.",
+          "references": [
+            {"kind": "relationship", "relationship_id": "cb9bb369-bb3c-4b89-8b67-f7bf9c48432c"},
+            {"kind": "audited_claim", "claim_id": "finding:0:atomic:1"}
+          ]
+        }
+      ]
+    }
+  ]
+}

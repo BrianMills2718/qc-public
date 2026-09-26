@@ -1,0 +1,43 @@
+{
+  "carrier_revision": "8e2f42709f3777c96f592cb9fd77443702f3200f",
+  "carrier_sha256": "66ece9a148074cc47e96aa159eab86765d96d2703fe1aa3275942f2c0f28592e",
+  "case_revision": "2acb29fe857e50b09878331044b8757608a7073f",
+  "case_sha256": "3284051b48481284f13cda2da4de5c229185340341c35b43ade0acd4bb3177ef",
+  "decisions": [
+    "consider_adoption",
+    "revise_candidate",
+    "invalid_run"
+  ],
+  "encoder_models": [
+    "codex/gpt-5.6-terra",
+    "codex/gpt-5.6-luna"
+  ],
+  "guide_revision": "8e2f42709f3777c96f592cb9fd77443702f3200f",
+  "guide_sha256": "e1cf5bcc7f0409f12da961179293e025f07f0f687e6ace55c5484b78ae3f21f7",
+  "invalid_run_rules": [
+    "provider or schema failure",
+    "guide, case, or protocol hash drift",
+    "missing trace, packet, or answer",
+    "case committed before or in the same checkpoint as runner or guide"
+  ],
+  "max_budget_per_call": 0.5,
+  "maximum_calls": 4,
+  "non_claims": [
+    "arbitrary-theory generality",
+    "researcher comprehension benefit",
+    "methodological validity",
+    "SEM readiness or validation",
+    "automatic extraction accuracy beyond the frozen case"
+  ],
+  "prepared_from_revision": "8e2f42709f3777c96f592cb9fd77443702f3200f",
+  "primary_rule": "both encoders satisfy the frozen semantic contract and both crossed reviewers answer every intact/control question exactly",
+  "protocol_version": "neutral-theory-roundtrip-v1",
+  "reasoning_effort": "medium",
+  "reviewer_models": [
+    "codex/gpt-5.6-luna",
+    "codex/gpt-5.6-terra"
+  ],
+  "runner_revision": "8e2f42709f3777c96f592cb9fd77443702f3200f",
+  "schema_version": 1,
+  "trace_prefix": "qualitative_coding/neutral-theory-sensemaking-development-v2"
+}

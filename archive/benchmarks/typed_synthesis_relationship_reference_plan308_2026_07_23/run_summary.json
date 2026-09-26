@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "plan": 308,
+  "date": "2026-07-23",
+  "decision": "invalid",
+  "successful_call_count": 0,
+  "response_count": 0,
+  "publication_count": 0,
+  "outcome_readout_count": 0,
+  "structured_event_counts": {
+    "execution_failed": 1,
+    "recovery_decided": 1,
+    "started": 2
+  },
+  "first_failure_class": "timeout",
+  "first_failure_timeout_seconds": 60,
+  "recovery_decision": "retry",
+  "manual_cancellation_after_second_start": true,
+  "prompt_tokens_o200k_base": 175675,
+  "application_count": 835,
+  "relationship_count": 7,
+  "focused_test_pass_count": 89,
+  "provider_free_corruption_control_count": 9,
+  "article_reference_leakage_count": 0,
+  "independent_signoff": "SIGNED-OFF"
+}

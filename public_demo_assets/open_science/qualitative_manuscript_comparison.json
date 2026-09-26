@@ -1,0 +1,1608 @@
+{
+  "bounded_conclusion": "Within the shared A02-A26 interview scope and frozen RQ1-RQ3 rubric, all blind judges produced the same order-stable tradeoff with no single overall winner. This does not test survey analysis, literature synthesis, or universal superiority.",
+  "comparison_id": "open-science-qualitative-manuscript-v2-scorecards",
+  "excluded_advantages": [
+    "Survey findings",
+    "Literature review and references",
+    "Publication formatting, article length, and scholarly context",
+    "The German-language interview A01"
+  ],
+  "human_analysis": {
+    "analysis_id": "anonymous-analysis",
+    "answers_by_research_question": [
+      {
+        "propositions": [
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A12",
+                "quote_id": "Q001",
+                "quote_text": "we really kind of have like one leg in the more scientific type of world and another one in the more humanities-like type of world."
+              },
+              {
+                "participant_id": "A09",
+                "quote_id": "Q002",
+                "quote_text": "I personally haven’t come across open scholarship or open research. But I guess that sounds pretty interchangeable to me."
+              }
+            ],
+            "proposition_id": "P001",
+            "text": "Participants generally regarded Open Science and Open Research as suitable, largely interchangeable labels for linguistics, while locating linguistics across humanities, scientific, and social-scientific boundaries."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A02",
+                "quote_id": "Q003",
+                "quote_text": "Open scholarship sounds a bit too individualistic."
+              },
+              {
+                "participant_id": "A04",
+                "quote_id": "Q004",
+                "quote_text": "you just really put yourself out there so that you do have something like a very detailed personal website."
+              },
+              {
+                "participant_id": "A25",
+                "quote_id": "Q005",
+                "quote_text": "scholarship for me is always something financial."
+              }
+            ],
+            "proposition_id": "P002",
+            "text": "Open Scholarship was often delimited more narrowly or viewed skeptically: participants associated it with individual self-presentation, financial support, or an antiquated humanities identity rather than research practices."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A13",
+                "quote_id": "Q006",
+                "quote_text": "open research, open science is more to do with research practice while open education also has to do with the teaching that we do informed by our own research practice."
+              },
+              {
+                "participant_id": "A13",
+                "quote_id": "Q007",
+                "quote_text": "they’re very closely related."
+              }
+            ],
+            "proposition_id": "P003",
+            "text": "Open Education was distinguished from research practice but also connected to it through teaching, dissemination, and research-informed educational work."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A14",
+                "quote_id": "Q008",
+                "quote_text": "the accessibility of results and, well, science to the general public."
+              },
+              {
+                "participant_id": "A13",
+                "quote_id": "Q009",
+                "quote_text": "being able to collaborate with other colleagues who are willing to share what they’re doing and the tools that they are using or the data sets that they are using."
+              },
+              {
+                "participant_id": "A02",
+                "quote_id": "Q010",
+                "quote_text": "science should be transparent and aim at being reproducible to as large an extent as possible."
+              }
+            ],
+            "proposition_id": "P004",
+            "text": "Definitions of Open Science split between access-oriented accounts focused on public accessibility and practice-oriented accounts focused on sharing data, tools, and materials for collaborative, transparent, reproducible research."
+          }
+        ],
+        "research_question_id": "RQ1"
+      },
+      {
+        "propositions": [
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A14",
+                "quote_id": "Q011",
+                "quote_text": "consumer of OS"
+              },
+              {
+                "participant_id": "A12",
+                "quote_id": "Q012",
+                "quote_text": "as far as I can have any control over something, I’ll share everything"
+              },
+              {
+                "participant_id": "A13",
+                "quote_id": "Q013",
+                "quote_text": "it’s not a yes or no thing. It’s more of a continuum."
+              }
+            ],
+            "proposition_id": "P005",
+            "text": "Awareness and involvement ranged from benefiting from open outputs without contributing them to extensive sharing; some participants described openness as a continuum rather than an all-or-nothing status."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A06",
+                "quote_id": "Q014",
+                "quote_text": "my supervisor and the postdoc working at the project at that time encouraged me to do this"
+              },
+              {
+                "participant_id": "A17",
+                "quote_id": "Q015",
+                "quote_text": "he was the main person who encouraged me."
+              },
+              {
+                "participant_id": "A23",
+                "quote_id": "Q016",
+                "quote_text": "It was, it’s fully my own motivation there"
+              },
+              {
+                "participant_id": "A23",
+                "quote_id": "Q017",
+                "quote_text": "they were not aware of that."
+              }
+            ],
+            "proposition_id": "P006",
+            "text": "Participants described supervisors as a possible route into preregistration and public sharing, but others reported self-motivation because supervisors lacked awareness."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A19",
+                "quote_id": "Q018",
+                "quote_text": "I talked to people. So here’s the network aspect again."
+              },
+              {
+                "participant_id": "A19",
+                "quote_id": "Q019",
+                "quote_text": "I saw other papers where they said, ah, data and code are available on OSF."
+              },
+              {
+                "participant_id": "A19",
+                "quote_id": "Q020",
+                "quote_text": "I checked it out. I talked to them. And then I tried it myself."
+              }
+            ],
+            "proposition_id": "P007",
+            "text": "Personal networks and role-model colleagues were prominent information routes: participants observed others' shared resources, discussed practices with them, and then tried those practices themselves."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A24",
+                "quote_id": "Q021",
+                "quote_text": "From doing and failing, I guess. And trying again."
+              },
+              {
+                "participant_id": "A19",
+                "quote_id": "Q022",
+                "quote_text": "I was informed a lot about CC licenses in the OER context."
+              },
+              {
+                "participant_id": "A19",
+                "quote_id": "Q023",
+                "quote_text": "then I started publishing my code and data where possible."
+              }
+            ],
+            "proposition_id": "P008",
+            "text": "Participants also reported self-directed learning through online resources and iterative practice, including a pathway from Open Education experience to sharing research materials, code, data, and documentation."
+          }
+        ],
+        "research_question_id": "RQ2"
+      },
+      {
+        "propositions": [
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A19",
+                "quote_id": "Q024",
+                "quote_text": "linguistics deals with so many different things and types of data and is adjacent to so many other disciplines."
+              },
+              {
+                "participant_id": "A19",
+                "quote_id": "Q025",
+                "quote_text": "Maybe it’s subdiscipline specific."
+              }
+            ],
+            "proposition_id": "P009",
+            "text": "Participants described linguistics as too heterogeneous for a single Open Science cycle: disciplinary adjacency, methods, and data vary by subdiscipline."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A25",
+                "quote_id": "Q026",
+                "quote_text": "nothing is neutral."
+              },
+              {
+                "participant_id": "A25",
+                "quote_id": "Q027",
+                "quote_text": "the way we collect data, especially the way we select them, inevitably is based on decisions and intuitions"
+              },
+              {
+                "participant_id": "A13",
+                "quote_id": "Q028",
+                "quote_text": "there’s no clear explanation of what happens, what processing the data goes through"
+              }
+            ],
+            "proposition_id": "P010",
+            "text": "Open-method expectations differed across paradigms. A qualitative participant emphasized positionality and non-neutral data selection, while a corpus participant sought transparency in hidden software processing."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A11",
+                "quote_id": "Q029",
+                "quote_text": "language is so open and creative and you can’t really always know what to expect."
+              },
+              {
+                "participant_id": "A11",
+                "quote_id": "Q030",
+                "quote_text": "the participants differ so much."
+              },
+              {
+                "participant_id": "A11",
+                "quote_id": "Q031",
+                "quote_text": "you have to be a little bit more open to the data than in other fields."
+              }
+            ],
+            "proposition_id": "P011",
+            "text": "High variability among language users led some participants to qualify preregistration: hypotheses and relevant factors may not be fully knowable in advance, so studies may need openness to the data."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A25",
+                "quote_id": "Q032",
+                "quote_text": "I’m really not sure whether I’m allowed or entitled to actually share this [corpus] with, with the wider public."
+              },
+              {
+                "participant_id": "A06",
+                "quote_id": "Q033",
+                "quote_text": "you really, really do a lot of, you put a lot of effort into like collecting the data, then transcribing the data, then translating the data"
+              },
+              {
+                "participant_id": "A06",
+                "quote_id": "Q034",
+                "quote_text": "if I’m done with it, then other people can have it."
+              }
+            ],
+            "proposition_id": "P012",
+            "text": "For corpus work, copyright and legal uncertainty constrain public sharing; for fieldwork, the large investment in collecting, transcribing, and translating data can support delayed sharing expectations."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A14",
+                "quote_id": "Q035",
+                "quote_text": "many language teachers will be interested in reading publications about language teaching"
+              },
+              {
+                "participant_id": "A14",
+                "quote_id": "Q036",
+                "quote_text": "educators have the option to read books, works for free."
+              }
+            ],
+            "proposition_id": "P013",
+            "text": "Applied language-education research was described as having a particular public-access rationale, because teachers may need access to research on language teaching."
+          }
+        ],
+        "research_question_id": "RQ3"
+      }
+    ],
+    "cross_case_variations": [
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A17",
+            "quote_id": "Q041",
+            "quote_text": "[my supervisor] convinced me with the advantages."
+          },
+          {
+            "participant_id": "A23",
+            "quote_id": "Q042",
+            "quote_text": "they were not aware of that."
+          }
+        ],
+        "proposition_id": "P016",
+        "text": "Supervisor support was enabling for some participants, whereas others developed practice independently because their supervisors were unaware."
+      },
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A06",
+            "quote_id": "Q043",
+            "quote_text": "it’s like a 20-minute experiment."
+          },
+          {
+            "participant_id": "A06",
+            "quote_id": "Q044",
+            "quote_text": "it’s nothing compared to a field work effort."
+          }
+        ],
+        "proposition_id": "P017",
+        "text": "One participant associated fieldwork data with lengthy, ownership-sensitive labour, contrasting it with a short experimental data-collection process that they regarded as easier to share."
+      }
+    ],
+    "limitations": [
+      "The source reports a small interview sample based in Northern Europe.",
+      "Accounts are self-reported and may be affected by social desirability bias.",
+      "The source notes that all respondents showed genuine interest in the topic, so sceptical accounts may be underrepresented.",
+      "This normalization excludes the German-language A01 account and survey-derived findings."
+    ],
+    "negative_or_deviant_cases": [
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A14",
+            "quote_id": "Q060",
+            "quote_text": "consumer of OS"
+          },
+          {
+            "participant_id": "A14",
+            "quote_id": "Q061",
+            "quote_text": "had benefited from open access publications and science communication resources"
+          }
+        ],
+        "proposition_id": "P023",
+        "text": "A participant who had not yet published open access characterized themself as a beneficiary rather than a contributor to Open Science."
+      },
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A17",
+            "quote_id": "Q062",
+            "quote_text": "I was a bit reluctant in the beginning."
+          },
+          {
+            "participant_id": "A17",
+            "quote_id": "Q063",
+            "quote_text": "I think it’s good to make research reproducible."
+          }
+        ],
+        "proposition_id": "P024",
+        "text": "Initial reluctance to public data sharing did not prevent later acceptance when a supervisor explained its advantages."
+      }
+    ],
+    "relationships": [
+      {
+        "conditions": "Where participants had contact with colleagues or encountered their openly shared papers and repositories.",
+        "consequence": "They described trying Open Science practices themselves.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A19",
+            "quote_id": "Q045",
+            "quote_text": "I looked at how other people did it."
+          },
+          {
+            "participant_id": "A19",
+            "quote_id": "Q046",
+            "quote_text": "I thought, well, okay, this is obviously how you do it."
+          },
+          {
+            "participant_id": "A19",
+            "quote_id": "Q047",
+            "quote_text": "And then I tried it myself."
+          }
+        ],
+        "pathway": "They observed concrete sharing practices, discussed them with practitioners, checked the resources, and treated them as a usable model.",
+        "proposition_id": "P018",
+        "relationship_kind": "mechanism",
+        "text": "Role-model and network learning pathway."
+      },
+      {
+        "conditions": "Where supervisors or project staff actively encouraged preregistration and public data/code sharing.",
+        "consequence": "Participants reported engaging in, or becoming more receptive to, reproducible and publicly shared research practices.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A06",
+            "quote_id": "Q048",
+            "quote_text": "encouraged me to do this because I thought, okay, it’s like just the usual practice that you do."
+          },
+          {
+            "participant_id": "A17",
+            "quote_id": "Q049",
+            "quote_text": "I was a bit reluctant in the beginning."
+          },
+          {
+            "participant_id": "A17",
+            "quote_id": "Q050",
+            "quote_text": "he was the main person who encouraged me."
+          }
+        ],
+        "pathway": "Encouragement normalized the practice or addressed initial reluctance by communicating its advantages.",
+        "proposition_id": "P019",
+        "relationship_kind": "enabling_condition",
+        "text": "Supervisor encouragement pathway into open practice."
+      },
+      {
+        "conditions": "Where a participant already practiced Open Education and had learned about Creative Commons licensing.",
+        "consequence": "They began sharing research materials and subsequently code, data, and annotation documentation where possible.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A19",
+            "quote_id": "Q051",
+            "quote_text": "when I published my first papers, I thought, well, now you do all this open education stuff and are very transparent about your teaching. Why aren’t you doing it in your research as well?"
+          },
+          {
+            "participant_id": "A19",
+            "quote_id": "Q052",
+            "quote_text": "that was basically where I started out with my research materials."
+          },
+          {
+            "participant_id": "A19",
+            "quote_id": "Q053",
+            "quote_text": "then I started publishing my code and data where possible."
+          }
+        ],
+        "pathway": "They perceived a mismatch between transparent teaching and closed research, then extended familiar openness and licensing ideas to research outputs.",
+        "proposition_id": "P020",
+        "relationship_kind": "mechanism",
+        "text": "Open Education-to-Open Research pathway."
+      },
+      {
+        "conditions": "Especially when corpus materials raise unresolved copyright and legal questions.",
+        "consequence": "Sharing may be withheld in one pathway, while another calls for systemic change to enable it.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A25",
+            "quote_id": "Q054",
+            "quote_text": "copyright and all sorts of legal questions that I find incredibly difficult to answer"
+          },
+          {
+            "participant_id": "A25",
+            "quote_id": "Q055",
+            "quote_text": "I’m really not sure whether I’m allowed or entitled to actually share this [corpus]"
+          },
+          {
+            "participant_id": "A12",
+            "quote_id": "Q056",
+            "quote_text": "Everybody is very afraid and rightfully so."
+          },
+          {
+            "participant_id": "A12",
+            "quote_id": "Q057",
+            "quote_text": "We have to contest that eventually."
+          }
+        ],
+        "pathway": "Uncertainty about entitlement to share produces caution; a contrasting account interprets cautious institutional advice as a problem requiring legal contestation.",
+        "proposition_id": "P021",
+        "relationship_kind": "tension",
+        "text": "Legal uncertainty can constrain data sharing, while committed practitioners frame it as a reason for collective legal change."
+      },
+      {
+        "conditions": "For linguistic studies in which language creativity and participant variability make relevant patterns or factors uncertain beforehand.",
+        "consequence": "Preregistration may require a more data-open approach rather than straightforward application.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A11",
+            "quote_id": "Q058",
+            "quote_text": "you can’t really always know what to expect."
+          },
+          {
+            "participant_id": "A11",
+            "quote_id": "Q059",
+            "quote_text": "you don’t know what you actually have to take into account."
+          }
+        ],
+        "pathway": "The participant reasoned that advance specification may omit unanticipated features of highly variable data.",
+        "proposition_id": "P022",
+        "relationship_kind": "qualification",
+        "text": "High linguistic variability qualifies preregistration."
+      }
+    ],
+    "schema_version": 1,
+    "themes": [
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A14",
+            "quote_id": "Q037",
+            "quote_text": "the accessibility of results"
+          },
+          {
+            "participant_id": "A13",
+            "quote_id": "Q038",
+            "quote_text": "knowledge can be built in a sort of a collaborative way"
+          }
+        ],
+        "proposition_id": "P014",
+        "text": "Participants linked Open Science both to public access and to transparent sharing for collaboration and reproducibility."
+      },
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A19",
+            "quote_id": "Q039",
+            "quote_text": "the data is very varied."
+          },
+          {
+            "participant_id": "A25",
+            "quote_id": "Q040",
+            "quote_text": "nothing is neutral."
+          }
+        ],
+        "proposition_id": "P015",
+        "text": "Accounts foregrounded subdisciplinary and methodological diversity as central to applying Open Science in linguistics."
+      }
+    ]
+  },
+  "human_article_sha256": "6e0bd849e806a7758d48ae4d9952edd8407223c221f6aa09c13725433847b9ef",
+  "judges": [
+    {
+      "controls_passed": [
+        "scorecard_degradation",
+        "scorecard_identity",
+        "scorecard_unsupported",
+        "scorecard_unsupported_mirrored"
+      ],
+      "dimension_results": {
+        "analytic_specificity": "tie",
+        "cross_case_differentiation": "tie",
+        "evidence_use": "system",
+        "interpretive_coherence": "system",
+        "negative_case_integration": "tie",
+        "relationship_and_mechanism_insight": "tie",
+        "research_question_coverage": "human",
+        "research_utility": "tie"
+      },
+      "human_scorecard": {
+        "dimensions": [
+          {
+            "citations": [
+              "P001",
+              "P002",
+              "P003",
+              "P004",
+              "P005",
+              "P006",
+              "P007",
+              "P008"
+            ],
+            "dimension": "research_question_coverage",
+            "rating": "excellent",
+            "rationale": "Directly addresses all three research questions, covering conceptual distinctions, awareness and development pathways, information sources, and subdisciplinary qualifications."
+          },
+          {
+            "citations": [
+              "P002",
+              "P004",
+              "P010",
+              "P011",
+              "P012",
+              "P013"
+            ],
+            "dimension": "analytic_specificity",
+            "rating": "excellent",
+            "rationale": "Findings are concrete and differentiated, identifying distinct conceptual boundaries, methodological paradigms, preregistration qualifications, legal constraints, fieldwork labor, and applied language-education needs."
+          },
+          {
+            "citations": [
+              "P014",
+              "P015",
+              "P018",
+              "P019",
+              "P020",
+              "P021"
+            ],
+            "dimension": "interpretive_coherence",
+            "rating": "good",
+            "rationale": "The analysis coherently links openness to access, transparency, collaboration, learning pathways, disciplinary diversity, and constraints. The structure is strong, though some propositions remain adjacent summaries rather than a fully synthesized overarching interpretation."
+          },
+          {
+            "citations": [
+              "P005",
+              "P006",
+              "P009",
+              "P010",
+              "P012",
+              "P016",
+              "P017"
+            ],
+            "dimension": "cross_case_differentiation",
+            "rating": "good",
+            "rationale": "Preserves meaningful variation across participants, including levels of involvement, supervisor influence, subdisciplinary methods, fieldwork versus experimental labor, and corpus-related constraints."
+          },
+          {
+            "citations": [
+              "P021",
+              "P022",
+              "P023",
+              "P024"
+            ],
+            "dimension": "negative_case_integration",
+            "rating": "good",
+            "rationale": "Integrates beneficiary-only participation, initial reluctance, legal uncertainty, and qualifications to preregistration. These cases modify the conclusions, although the analysis could more extensively examine skeptical or non-adopting positions."
+          },
+          {
+            "citations": [
+              "P018",
+              "P019",
+              "P020",
+              "P021",
+              "P022"
+            ],
+            "dimension": "relationship_and_mechanism_insight",
+            "rating": "excellent",
+            "rationale": "Explicitly identifies conditions, pathways, consequences, enabling factors, tensions, and qualifications while maintaining appropriately cautious interpretive claims."
+          },
+          {
+            "citations": [
+              "P004",
+              "P007",
+              "P010",
+              "P012",
+              "P018",
+              "P020",
+              "P021"
+            ],
+            "dimension": "evidence_use",
+            "rating": "good",
+            "rationale": "Propositions are consistently tied to participant-specific quotations, with evidence supporting definitions, learning routes, disciplinary differences, and constraints. Some quotations are brief fragments, limiting contextual depth in places."
+          },
+          {
+            "citations": [
+              "P003",
+              "P006",
+              "P009",
+              "P012",
+              "P013",
+              "P018",
+              "P020",
+              "P022"
+            ],
+            "dimension": "research_utility",
+            "rating": "excellent",
+            "rationale": "Provides a highly usable map of concepts, awareness pathways, disciplinary conditions, practical barriers, and mechanisms relevant to answering the stated research questions."
+          }
+        ],
+        "overall_rating": "excellent",
+        "overall_rationale": "A comprehensive, specific, and well-evidenced qualitative analysis that answers all three research questions, preserves important variation, integrates qualifications, and offers actionable interpretive mechanisms. Minor limitations concern synthesis depth and occasional reliance on short quotation fragments.",
+        "schema_version": 1
+      },
+      "judge_name": "gpt-5-6-luna",
+      "model_name": "codex/gpt-5.6-luna",
+      "overall_result": "tradeoff",
+      "presentations": [
+        {
+          "logical_call_id": "llmcall_2220e94bba7b4a93b2fdf5ac83f3fd43",
+          "orientation": "system_as_a",
+          "payload": {
+            "dimensions": [
+              {
+                "candidate_a_citations": [
+                  "P001",
+                  "P003",
+                  "P004",
+                  "P005",
+                  "P007",
+                  "P009",
+                  "P010",
+                  "P011"
+                ],
+                "candidate_b_citations": [
+                  "P001",
+                  "P002",
+                  "P003",
+                  "P004",
+                  "P005",
+                  "P006",
+                  "P007",
+                  "P008"
+                ],
+                "dimension": "research_question_coverage",
+                "preferred": "candidate_b",
+                "rationale": "Candidate B is materially stronger because it is rated excellent and explicitly covers conceptual distinctions, awareness development, information sources, and subdisciplinary qualifications; Candidate A is rated good because Open Research and Open Scholarship are less distinctly developed."
+              },
+              {
+                "candidate_a_citations": [
+                  "P004",
+                  "P006",
+                  "P009",
+                  "P010",
+                  "P012",
+                  "P020"
+                ],
+                "candidate_b_citations": [
+                  "P002",
+                  "P004",
+                  "P010",
+                  "P011",
+                  "P012",
+                  "P013"
+                ],
+                "dimension": "analytic_specificity",
+                "preferred": "tie",
+                "rationale": "Both scorecards rate the analyses excellent and identify concrete, differentiated disciplinary, methodological, infrastructural, legal, and practical conditions."
+              },
+              {
+                "candidate_a_citations": [
+                  "P013",
+                  "P014",
+                  "P017",
+                  "P019",
+                  "P021"
+                ],
+                "candidate_b_citations": [
+                  "P014",
+                  "P015",
+                  "P018",
+                  "P019",
+                  "P020",
+                  "P021"
+                ],
+                "dimension": "interpretive_coherence",
+                "preferred": "candidate_a",
+                "rationale": "Candidate A is materially stronger because it is rated excellent for integrating reviewability, reuse, conditional access, learning, infrastructure, and responsible data handling, whereas Candidate B is rated good and notes that some propositions remain adjacent summaries."
+              },
+              {
+                "candidate_a_citations": [
+                  "P015",
+                  "P016",
+                  "P022",
+                  "P023",
+                  "P024"
+                ],
+                "candidate_b_citations": [
+                  "P005",
+                  "P006",
+                  "P009",
+                  "P010",
+                  "P012",
+                  "P016",
+                  "P017"
+                ],
+                "dimension": "cross_case_differentiation",
+                "preferred": "tie",
+                "rationale": "Both are rated good and preserve meaningful variation across learning routes, participant involvement, methods, fieldwork, computational work, and data constraints; neither scorecard establishes a material advantage."
+              },
+              {
+                "candidate_a_citations": [
+                  "P022",
+                  "P023",
+                  "P024",
+                  "P014"
+                ],
+                "candidate_b_citations": [
+                  "P021",
+                  "P022",
+                  "P023",
+                  "P024"
+                ],
+                "dimension": "negative_case_integration",
+                "preferred": "tie",
+                "rationale": "Both are rated good and integrate meaningful qualifications and tensions. Candidate A offers broader openness and attribution qualifications, while Candidate B includes reluctance and non-adoption concerns; the scorecards do not establish a material difference."
+              },
+              {
+                "candidate_a_citations": [
+                  "P017",
+                  "P018",
+                  "P019",
+                  "P020",
+                  "P021"
+                ],
+                "candidate_b_citations": [
+                  "P018",
+                  "P019",
+                  "P020",
+                  "P021",
+                  "P022"
+                ],
+                "dimension": "relationship_and_mechanism_insight",
+                "preferred": "tie",
+                "rationale": "Both are rated excellent and identify conditions, pathways, consequences, enabling factors, and tensions while avoiding causal overclaim."
+              },
+              {
+                "candidate_a_citations": [
+                  "P001",
+                  "P005",
+                  "P009",
+                  "P011",
+                  "P018",
+                  "P020"
+                ],
+                "candidate_b_citations": [
+                  "P004",
+                  "P007",
+                  "P010",
+                  "P012",
+                  "P018",
+                  "P020",
+                  "P021"
+                ],
+                "dimension": "evidence_use",
+                "preferred": "candidate_a",
+                "rationale": "Candidate A is materially stronger because it is rated excellent for closely matching quotations to propositions across descriptive and relational claims, while Candidate B is rated good due to occasional brief quotation fragments."
+              },
+              {
+                "candidate_a_citations": [
+                  "P003",
+                  "P005",
+                  "P010",
+                  "P011",
+                  "P012",
+                  "P017",
+                  "P021"
+                ],
+                "candidate_b_citations": [
+                  "P003",
+                  "P006",
+                  "P009",
+                  "P012",
+                  "P013",
+                  "P018",
+                  "P020",
+                  "P022"
+                ],
+                "dimension": "research_utility",
+                "preferred": "tie",
+                "rationale": "Both are rated excellent and provide highly usable coverage of concepts, awareness pathways, disciplinary conditions, constraints, and mechanisms relevant to the research questions."
+              }
+            ],
+            "overall": "mixed",
+            "overall_rationale": "Candidate B is stronger for research-question coverage, while Candidate A is stronger for interpretive coherence and evidence use. The remaining dimensions are substantively tied, so neither candidate is superior overall.",
+            "schema_version": 1
+          }
+        },
+        {
+          "logical_call_id": "llmcall_b58feb9f9b3642bd9298f1c845234990",
+          "orientation": "human_as_a",
+          "payload": {
+            "dimensions": [
+              {
+                "candidate_a_citations": [
+                  "P001",
+                  "P002",
+                  "P003",
+                  "P004",
+                  "P005",
+                  "P006",
+                  "P007",
+                  "P008"
+                ],
+                "candidate_b_citations": [
+                  "P001",
+                  "P003",
+                  "P004",
+                  "P005",
+                  "P007",
+                  "P009",
+                  "P010",
+                  "P011"
+                ],
+                "dimension": "research_question_coverage",
+                "preferred": "candidate_a",
+                "rationale": "Candidate A is materially stronger because it is rated excellent and more explicitly distinguishes all four concepts, whereas Candidate B is rated good with less complete differentiation of Open Research and Open Scholarship."
+              },
+              {
+                "candidate_a_citations": [
+                  "P002",
+                  "P004",
+                  "P010",
+                  "P011",
+                  "P012",
+                  "P013"
+                ],
+                "candidate_b_citations": [
+                  "P004",
+                  "P006",
+                  "P009",
+                  "P010",
+                  "P012",
+                  "P020"
+                ],
+                "dimension": "analytic_specificity",
+                "preferred": "tie",
+                "rationale": "Both scorecards describe unusually concrete and differentiated findings, with no material quality difference."
+              },
+              {
+                "candidate_a_citations": [
+                  "P014",
+                  "P015",
+                  "P018",
+                  "P019",
+                  "P020",
+                  "P021"
+                ],
+                "candidate_b_citations": [
+                  "P013",
+                  "P014",
+                  "P017",
+                  "P019",
+                  "P021"
+                ],
+                "dimension": "interpretive_coherence",
+                "preferred": "candidate_b",
+                "rationale": "Candidate B is materially stronger because it is rated excellent for integrating openness, conditional access, learning pathways, infrastructure, and responsible handling, while Candidate A retains some adjacent-summary structure."
+              },
+              {
+                "candidate_a_citations": [
+                  "P005",
+                  "P006",
+                  "P009",
+                  "P010",
+                  "P012",
+                  "P016",
+                  "P017"
+                ],
+                "candidate_b_citations": [
+                  "P015",
+                  "P016",
+                  "P022",
+                  "P023",
+                  "P024"
+                ],
+                "dimension": "cross_case_differentiation",
+                "preferred": "tie",
+                "rationale": "Both preserve meaningful variation across participants and workflows; neither scorecard establishes a material advantage."
+              },
+              {
+                "candidate_a_citations": [
+                  "P021",
+                  "P022",
+                  "P023",
+                  "P024"
+                ],
+                "candidate_b_citations": [
+                  "P022",
+                  "P023",
+                  "P024",
+                  "P014"
+                ],
+                "dimension": "negative_case_integration",
+                "preferred": "tie",
+                "rationale": "Both are rated good and incorporate qualifications, tensions, and restricted or uncertain forms of openness, with comparable stated limitations."
+              },
+              {
+                "candidate_a_citations": [
+                  "P018",
+                  "P019",
+                  "P020",
+                  "P021",
+                  "P022"
+                ],
+                "candidate_b_citations": [
+                  "P017",
+                  "P018",
+                  "P019",
+                  "P020",
+                  "P021"
+                ],
+                "dimension": "relationship_and_mechanism_insight",
+                "preferred": "tie",
+                "rationale": "Both are rated excellent and identify conditions, pathways, consequences, and tensions without material causal overclaim."
+              },
+              {
+                "candidate_a_citations": [
+                  "P004",
+                  "P007",
+                  "P010",
+                  "P012",
+                  "P018",
+                  "P020",
+                  "P021"
+                ],
+                "candidate_b_citations": [
+                  "P001",
+                  "P005",
+                  "P009",
+                  "P011",
+                  "P018",
+                  "P020"
+                ],
+                "dimension": "evidence_use",
+                "preferred": "candidate_b",
+                "rationale": "Candidate B is materially stronger because its evidence is rated excellent and described as closely connected to claims across multiple participants and contrasts, whereas Candidate A is rated good with some brief quotation fragments."
+              },
+              {
+                "candidate_a_citations": [
+                  "P003",
+                  "P006",
+                  "P009",
+                  "P012",
+                  "P013",
+                  "P018",
+                  "P020",
+                  "P022"
+                ],
+                "candidate_b_citations": [
+                  "P003",
+                  "P005",
+                  "P010",
+                  "P011",
+                  "P012",
+                  "P017",
+                  "P021"
+                ],
+                "dimension": "research_utility",
+                "preferred": "tie",
+                "rationale": "Both provide highly usable coverage of definitions, awareness pathways, disciplinary conditions, constraints, and mechanisms; neither has a material advantage."
+              }
+            ],
+            "overall": "mixed",
+            "overall_rationale": "Candidate A is stronger in research-question coverage, while Candidate B is stronger in interpretive coherence and evidence use. The candidates are substantively tied on the remaining dimensions, so neither is overall superior.",
+            "schema_version": 1
+          }
+        }
+      ],
+      "protocol": "independent_scorecards_v2",
+      "reasoning_effort": "medium",
+      "system_scorecard": {
+        "dimensions": [
+          {
+            "citations": [
+              "P001",
+              "P003",
+              "P004",
+              "P005",
+              "P007",
+              "P009",
+              "P010",
+              "P011"
+            ],
+            "dimension": "research_question_coverage",
+            "rating": "good",
+            "rationale": "The analysis directly addresses all three questions with substantial coverage of definitions, awareness development and information sources, and subdisciplinary conditions. Coverage is somewhat less complete for distinguishing Open Research and Open Scholarship as separate concepts."
+          },
+          {
+            "citations": [
+              "P004",
+              "P006",
+              "P009",
+              "P010",
+              "P012",
+              "P020"
+            ],
+            "dimension": "analytic_specificity",
+            "rating": "excellent",
+            "rationale": "Findings are concrete and differentiated, identifying specific infrastructures, career and disciplinary contexts, privacy and copyright constraints, and technical-literacy requirements rather than relying on generic claims."
+          },
+          {
+            "citations": [
+              "P013",
+              "P014",
+              "P017",
+              "P019",
+              "P021"
+            ],
+            "dimension": "interpretive_coherence",
+            "rating": "excellent",
+            "rationale": "The analysis coherently integrates openness as reviewability and reuse with conditional access, learning pathways, infrastructural limits, and responsible handling of sensitive materials."
+          },
+          {
+            "citations": [
+              "P015",
+              "P016",
+              "P022",
+              "P023",
+              "P024"
+            ],
+            "dimension": "cross_case_differentiation",
+            "rating": "good",
+            "rationale": "Meaningful contrasts are preserved across learning routes, computational versus sensitive-data workflows, publication-access knowledge, disciplinary comparisons, and reuse conditions. Differentiation is useful, though many contrasts rely on a small number of paired examples."
+          },
+          {
+            "citations": [
+              "P022",
+              "P023",
+              "P024",
+              "P014"
+            ],
+            "dimension": "negative_case_integration",
+            "rating": "good",
+            "rationale": "The analysis explicitly incorporates uncertainty, uneven terminology knowledge, attribution requirements, and staged or restricted openness as qualifications to broader conclusions. These cases shape the interpretation, though the negative-case set is relatively limited."
+          },
+          {
+            "citations": [
+              "P017",
+              "P018",
+              "P019",
+              "P020",
+              "P021"
+            ],
+            "dimension": "relationship_and_mechanism_insight",
+            "rating": "excellent",
+            "rationale": "The relationship propositions specify conditions, pathways, and consequences while generally avoiding causal overclaim. They explain how institutional and social learning, review requirements, privacy, copyright, and infrastructure affect uptake and forms of openness."
+          },
+          {
+            "citations": [
+              "P001",
+              "P005",
+              "P009",
+              "P011",
+              "P018",
+              "P020"
+            ],
+            "dimension": "evidence_use",
+            "rating": "excellent",
+            "rationale": "Propositions are consistently supported by directly relevant quotation IDs from multiple participants and, where appropriate, contrasting cases. The evidence is closely connected to the claims and supports both descriptive and relational interpretations."
+          },
+          {
+            "citations": [
+              "P003",
+              "P005",
+              "P010",
+              "P011",
+              "P012",
+              "P017",
+              "P021"
+            ],
+            "dimension": "research_utility",
+            "rating": "excellent",
+            "rationale": "The output is highly usable for answering the research questions because it supplies definitions, awareness pathways, disciplinary distinctions, constraints, and actionable conditions for promotion, with explicit cautions against overgeneralization."
+          }
+        ],
+        "overall_rating": "excellent",
+        "overall_rationale": "This is a comprehensive, specific, evidence-grounded qualitative analysis with strong integration of mechanisms, variation, and qualifications. Its main limitation is that Open Research and Open Scholarship are not differentiated as explicitly as Open Science and Open Education.",
+        "schema_version": 1
+      }
+    }
+  ],
+  "normalization_notes": [
+    "Reused the prior symmetric normalized pair after rerunning exact source-quotation validation against both current source texts."
+  ],
+  "renderer_logical_call_ids": [
+    "llmcall_efa30265308c4fd8a4df5e908a9de462",
+    "llmcall_8eaf034b9a5e4846bc959d4c721bd001"
+  ],
+  "renderer_model": "codex/gpt-5.6-terra",
+  "renderer_reasoning_effort": "medium",
+  "research_questions": [
+    "How do linguists define and delimit Open Science, Open Research, Open Scholarship, and Open Education?",
+    "How aware are linguists of Open Science practices, how did that awareness develop, and where do they obtain information?",
+    "What subdisciplinary features do linguists say must be considered when applying and promoting Open Science practices?"
+  ],
+  "schema_version": 2,
+  "shared_scope": [
+    "The 25 released English-language interviews A02-A26.",
+    "Interview-derived qualitative findings answering RQ1-RQ3."
+  ],
+  "system_analysis": {
+    "analysis_id": "anonymous-analysis",
+    "answers_by_research_question": [
+      {
+        "propositions": [
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A04",
+                "quote_id": "Q001",
+                "quote_text": "not only provide the kind of final written article, but also the data set, and the methodology in detail"
+              },
+              {
+                "participant_id": "A16",
+                "quote_id": "Q002",
+                "quote_text": "in addition to the data, you also provide any scripts that you've written, any software that you have written"
+              }
+            ],
+            "proposition_id": "P001",
+            "text": "Participants described Open Science as access to research outputs together with materials and procedures that permit inspection, replication, or reuse."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A04",
+                "quote_id": "Q003",
+                "quote_text": "making our research more accessible to the public as well"
+              },
+              {
+                "participant_id": "A04",
+                "quote_id": "Q004",
+                "quote_text": "lay people can more like understand this generally what we are doing"
+              }
+            ],
+            "proposition_id": "P002",
+            "text": "Some accounts also framed openness as making linguistic research understandable and accessible beyond academic audiences."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A19",
+                "quote_id": "Q005",
+                "quote_text": "I was publishing my teaching materials and then found it rather weird not to be the same about my research process"
+              },
+              {
+                "participant_id": "A19",
+                "quote_id": "Q006",
+                "quote_text": "I always say open science because I think it is the most used term and it's most easily understood"
+              },
+              {
+                "participant_id": "A08",
+                "quote_id": "Q007",
+                "quote_text": "With one proviso that there is attribution to whoever created the materials."
+              }
+            ],
+            "proposition_id": "P003",
+            "text": "Open Education was linked to publishing teaching materials, whereas Open Science was the preferred broadly understood label for research-related openness; reuse also remained conditional on attribution."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A13",
+                "quote_id": "Q008",
+                "quote_text": "they weren't allowed to actually download the full texts because of copyright issues"
+              },
+              {
+                "participant_id": "A04",
+                "quote_id": "Q009",
+                "quote_text": "a little bit of a trade-off between like being completely like open but then of course um making sure that you have data protection in place"
+              }
+            ],
+            "proposition_id": "P004",
+            "text": "Participants delimited openness as compatible with partial, transformed, or controlled access when privacy, consent, or copyright prevents full public release."
+          }
+        ],
+        "research_question_id": "RQ1"
+      },
+      {
+        "propositions": [
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A17",
+                "quote_id": "Q010",
+                "quote_text": "contact information sessions of librarians"
+              },
+              {
+                "participant_id": "A17",
+                "quote_id": "Q011",
+                "quote_text": "research data management workshops that I attended"
+              },
+              {
+                "participant_id": "A11",
+                "quote_id": "Q012",
+                "quote_text": "my research group as the, you know, guiding, this is how we do it"
+              },
+              {
+                "participant_id": "A11",
+                "quote_id": "Q013",
+                "quote_text": "the peers also influenced how I feel about open science"
+              }
+            ],
+            "proposition_id": "P005",
+            "text": "Awareness and practical learning developed through both formal institutional provision and local social networks."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A03",
+                "quote_id": "Q014",
+                "quote_text": "being asked by a reviewer to create an OSF account and make those data available"
+              },
+              {
+                "participant_id": "A03",
+                "quote_id": "Q015",
+                "quote_text": "I've never enjoyed the benefit of any sort of instruction in that direction."
+              }
+            ],
+            "proposition_id": "P006",
+            "text": "Publication processes could trigger awareness and implementation even where participants reported no prior instruction or mentorship."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A05",
+                "quote_id": "Q016",
+                "quote_text": "a colleague at INSTITUTION who promotes this very much among all of us and also especially among the young PhD students"
+              },
+              {
+                "participant_id": "A10",
+                "quote_id": "Q017",
+                "quote_text": "I had yeah wished that I had come into contact with this topic earlier in my studies"
+              }
+            ],
+            "proposition_id": "P007",
+            "text": "Awareness was uneven across career stage and local advocacy: one participant described advocates influencing new doctoral researchers, while another wished to have encountered the topic earlier in study."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A17",
+                "quote_id": "Q018",
+                "quote_text": "I just learned that there are two repositories that I didn't know before."
+              },
+              {
+                "participant_id": "A14",
+                "quote_id": "Q019",
+                "quote_text": "Preprint, yes, but not green open access."
+              }
+            ],
+            "proposition_id": "P008",
+            "text": "General recognition of openness did not ensure practical knowledge of every infrastructure or access route."
+          }
+        ],
+        "research_question_id": "RQ2"
+      },
+      {
+        "propositions": [
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A04",
+                "quote_id": "Q020",
+                "quote_text": "Python scripts, that's something that I generally put out there"
+              },
+              {
+                "participant_id": "A26",
+                "quote_id": "Q021",
+                "quote_text": "the implicit processes that usually are not specified in scientific articles, but still are very important"
+              }
+            ],
+            "proposition_id": "P009",
+            "text": "Computational and code-based workflows were described as offering readily shareable materials, but useful openness also required making otherwise implicit processes available."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A02",
+                "quote_id": "Q022",
+                "quote_text": "I don't think it's quite as common as soon as you sort of get outside the computational linguistics"
+              },
+              {
+                "participant_id": "A13",
+                "quote_id": "Q023",
+                "quote_text": "colleagues in my department that do research in phonetics, phonology"
+              },
+              {
+                "participant_id": "A12",
+                "quote_id": "Q024",
+                "quote_text": "my narrow landscape is not broad enough to give a good answer here. I don't know."
+              }
+            ],
+            "proposition_id": "P010",
+            "text": "Participants perceived open practices as more common or established in computational linguistics and some data-intensive areas than in work such as grammar, etymology, language teaching, or testing, while treating this comparison as uncertain."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A20",
+                "quote_id": "Q025",
+                "quote_text": "with video data, where people would share sensitive information, then that would be kind of hard to anonymize"
+              },
+              {
+                "participant_id": "A24",
+                "quote_id": "Q026",
+                "quote_text": "copyright. So that makes it difficult to be completely open."
+              },
+              {
+                "participant_id": "A18",
+                "quote_id": "Q027",
+                "quote_text": "they can't just put that on the internet"
+              }
+            ],
+            "proposition_id": "P011",
+            "text": "Human-participant and corpus research required approaches responsive to anonymization, copyright, and the feasibility of releasing source materials."
+          },
+          {
+            "evidence_quotes": [
+              {
+                "participant_id": "A03",
+                "quote_id": "Q028",
+                "quote_text": "the technology being there doesn't necessarily mean everybody can navigate it confidently and competently"
+              },
+              {
+                "participant_id": "A03",
+                "quote_id": "Q029",
+                "quote_text": "giving people the literacy both to implement things at a technical level"
+              }
+            ],
+            "proposition_id": "P012",
+            "text": "Promotion was described as needing technical literacy and workable support because available technology alone did not make practices confidently usable."
+          }
+        ],
+        "research_question_id": "RQ3"
+      }
+    ],
+    "cross_case_variations": [
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A17",
+            "quote_id": "Q034",
+            "quote_text": "research data management workshops that I attended"
+          },
+          {
+            "participant_id": "A11",
+            "quote_id": "Q035",
+            "quote_text": "maybe also going to conferences. You know, it's everywhere."
+          }
+        ],
+        "proposition_id": "P015",
+        "text": "Formal workshops and libraries were one learning route, whereas peers, research groups, and conferences were another."
+      },
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A04",
+            "quote_id": "Q036",
+            "quote_text": "Python scripts, that's something that I generally put out there"
+          },
+          {
+            "participant_id": "A20",
+            "quote_id": "Q037",
+            "quote_text": "that would be kind of hard to anonymize"
+          }
+        ],
+        "proposition_id": "P016",
+        "text": "Scripts could be directly shared, whereas sensitive video data could be difficult to anonymize."
+      }
+    ],
+    "limitations": [
+      "Accounts reflect participant reports and perceptions rather than demonstrated causal effects or field-wide prevalence.",
+      "Subdisciplinary comparisons were sometimes explicitly tentative and should not be generalized beyond the interviewed accounts.",
+      "Awareness was practice-specific; recognition of one tool, repository, or access route did not establish knowledge of others."
+    ],
+    "negative_or_deviant_cases": [
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A14",
+            "quote_id": "Q049",
+            "quote_text": "Preprint, yes, but not green open access."
+          }
+        ],
+        "proposition_id": "P022",
+        "text": "A participant reported familiarity with preprints but not green open access, qualifying any general claim of publication-access literacy."
+      },
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A12",
+            "quote_id": "Q050",
+            "quote_text": "my narrow landscape is not broad enough to give a good answer here. I don't know."
+          }
+        ],
+        "proposition_id": "P023",
+        "text": "A participant explicitly treated subdisciplinary comparisons as tentative because their observational field was narrow."
+      },
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A08",
+            "quote_id": "Q051",
+            "quote_text": "With one proviso that there is attribution to whoever created the materials."
+          }
+        ],
+        "proposition_id": "P024",
+        "text": "Reuse was not treated as unconditional: attribution was required by one participant."
+      }
+    ],
+    "relationships": [
+      {
+        "conditions": "When participants encountered Open Science through institutional services or active local research communities.",
+        "consequence": "Participants described developing awareness and practical orientation through more than one route.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A17",
+            "quote_id": "Q038",
+            "quote_text": "contact information sessions of librarians"
+          },
+          {
+            "participant_id": "A11",
+            "quote_id": "Q039",
+            "quote_text": "talking to my peers, of course, how are they doing it?"
+          }
+        ],
+        "pathway": "Workshops and librarians supplied structured information, while research groups and peers modeled practices and discussed their importance.",
+        "proposition_id": "P017",
+        "relationship_kind": "mechanism",
+        "text": "Formal and social learning routes were described as complementary pathways to awareness."
+      },
+      {
+        "conditions": "When publication review requested repository use from a participant lacking prior instruction.",
+        "consequence": "Open-practice uptake began, but this route remained distinct from sustained teaching or mentorship.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A03",
+            "quote_id": "Q040",
+            "quote_text": "being asked by a reviewer to create an OSF account"
+          },
+          {
+            "participant_id": "A03",
+            "quote_id": "Q041",
+            "quote_text": "that's just never been part of any teaching or mentorship"
+          }
+        ],
+        "pathway": "The reviewer request prompted account creation and data sharing as a publication-stage requirement.",
+        "proposition_id": "P018",
+        "relationship_kind": "mechanism",
+        "text": "Reviewer requests could initiate compliance-based implementation without prior developmental instruction."
+      },
+      {
+        "conditions": "When linguistic research used identifiable or sensitive human-participant materials.",
+        "consequence": "Participants described a trade-off in which full release may be inappropriate despite a commitment to openness.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A20",
+            "quote_id": "Q042",
+            "quote_text": "video data, where people would share sensitive information"
+          },
+          {
+            "participant_id": "A04",
+            "quote_id": "Q043",
+            "quote_text": "making sure that you have data protection in place"
+          }
+        ],
+        "pathway": "Difficult anonymization and data-protection obligations limited what could be openly released.",
+        "proposition_id": "P019",
+        "relationship_kind": "constraint",
+        "text": "Privacy constraints shaped a shift from unrestricted release toward protective forms of transparency."
+      },
+      {
+        "conditions": "When corpus texts were protected by copyright.",
+        "consequence": "Some evaluative and research access was preserved without unrestricted copying.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A13",
+            "quote_id": "Q044",
+            "quote_text": "other researchers could freely investigate and analyze the corpus data"
+          },
+          {
+            "participant_id": "A13",
+            "quote_id": "Q045",
+            "quote_text": "they weren't allowed to actually download the full texts because of copyright issues"
+          },
+          {
+            "participant_id": "A24",
+            "quote_id": "Q046",
+            "quote_text": "You can show data without showing all of the context."
+          }
+        ],
+        "pathway": "An application or selected displays allowed analysis or discovery while withholding downloadable full texts.",
+        "proposition_id": "P020",
+        "relationship_kind": "enabling_condition",
+        "text": "Copyright constraints enabled graduated access rather than a simple open/closed choice."
+      },
+      {
+        "conditions": "When repositories and technical systems existed but participants lacked discoverability or operational knowledge.",
+        "consequence": "Participants pointed to visibility and literacy as necessary supports for implementation.",
+        "evidence_quotes": [
+          {
+            "participant_id": "A03",
+            "quote_id": "Q047",
+            "quote_text": "the technology being there doesn't necessarily mean everybody can navigate it confidently and competently"
+          },
+          {
+            "participant_id": "A17",
+            "quote_id": "Q048",
+            "quote_text": "there are two repositories that I didn't know before"
+          }
+        ],
+        "pathway": "Incomplete knowledge of infrastructures and limited technical confidence impeded use.",
+        "proposition_id": "P021",
+        "relationship_kind": "constraint",
+        "text": "Available infrastructure did not by itself yield usable open practice."
+      }
+    ],
+    "schema_version": 1,
+    "themes": [
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A04",
+            "quote_id": "Q030",
+            "quote_text": "the data set, and the methodology in detail"
+          },
+          {
+            "participant_id": "A16",
+            "quote_id": "Q031",
+            "quote_text": "so that other researchers can fully implement this in their replication"
+          }
+        ],
+        "proposition_id": "P013",
+        "text": "Openness was described as reviewable research rather than publication access alone."
+      },
+      {
+        "evidence_quotes": [
+          {
+            "participant_id": "A19",
+            "quote_id": "Q032",
+            "quote_text": "some things can't be open and some things shouldn't be open. And also not immediately."
+          },
+          {
+            "participant_id": "A13",
+            "quote_id": "Q033",
+            "quote_text": "other researchers could freely investigate and analyze the corpus data"
+          }
+        ],
+        "proposition_id": "P014",
+        "text": "Responsible openness was conditional and could include restricted or staged access."
+      }
+    ]
+  },
+  "system_manuscript_sha256": "04f0e953bc36d5a8350bb0120858fe1c4c6b17f28b6b84973c921158001426f2"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.counselchat_miti_independent_prompt_transfer_aggregate_summary",
+  "run_date": "2026-07-22",
+  "model_name": "deepseek/deepseek-chat",
+  "sample": {
+    "selection_status": "label_blind_and_registered_before_run",
+    "source_partition": "counsel_chat",
+    "dialogue_count": 50,
+    "source_row_count": 522,
+    "speaker_row_count": 50,
+    "listener_row_count": 472,
+    "evaluation_unit_count": 465,
+    "context_only_unit_count": 57,
+    "split": "public_comparator",
+    "dialogue_id_set_sha256": "bf652acaca455252fcba6fb36c4f0d5687c72e055aa8641103229570d062a6a1",
+    "mapped_gold_counts": {
+      "other": 65,
+      "question": 33,
+      "reflection": 48,
+      "therapist_input": 319
+    }
+  },
+  "inputs": {
+    "source_repository_commit": "ced27c305c06cc587109c76f66b504efd1c06d05",
+    "source_csv_sha256": "2e7593b4cc61124405e3ba6f73afb989ba341ad580381ecb80b8c3d6a957ca9b",
+    "corpus_file_sha256": "c730de0f9eab4b151a25310ba42069dd2a1c8aa55a86d3f73e02584a2dce2c32",
+    "corpus_content_sha256": "97c3124f6f5d2c5706c85a8ac4288042aa1752c9ef8a753caa5e7b7a7613fbfb",
+    "gold_file_sha256": "10e31b93aadc88389ea3572dc02148dc1f94ff4356025a9504eb8fb6ad20ec77",
+    "source_manifest_file_sha256": "a43447f92c74932ce5b8c8291475aa27218bbdc406486dafab0c6162d244bcb0"
+  },
+  "runs": {
+    "default": {
+      "prompt_profile": "annomi_v1",
+      "prompt_set_sha256": "6c9c1974d54552ef4db85bc8e8c8c2db19564fe433c62a078c57d089fe8efbea",
+      "predictions_file_sha256": "2945185c214f4693cccfb52445e60475360d61c965fbf7c3bba4ea130e90b2ce",
+      "run_report_file_sha256": "ee2e0ba002d16069c57f13cc0e449569c6471c027312d7c20a119de99e7bd382",
+      "checkpoint_file_sha256": "e9dfefba876b2c5379111a2fd45fcae15904d59307d052b3dbe0fcad89ab3905",
+      "scorecard_file_sha256": "b37cd2ca58657a6317bcca209d8d26ca43184b8d3b01f9e661cba046741e384c",
+      "prediction_count": 465,
+      "checkpoint_bound_call_count": 465,
+      "checkpoint_bound_tokens": 200575,
+      "checkpoint_bound_cost_usd": 0.07285313,
+      "package_validation_status": "pass"
+    },
+    "variant": {
+      "prompt_profile": "annomi_other_reflection_boundary_v2",
+      "prompt_set_sha256": "3c294794b8ed3b2a933b84b4b6e53b03e4c4bafebb8e5608f7884b8a5ea617ef",
+      "predictions_file_sha256": "2afd2f8690879e55b2fd7bdbc3f7a5860624f3c1158485b2aa937d4bf168e632",
+      "run_report_file_sha256": "5babe97e381517284d03ac1c65e8f6e72dac1d3de4931f683feae2b04e71ce6a",
+      "checkpoint_file_sha256": "965305c2900c08bd53a608b20f5ea5ec0309e407da06d8918d5d1caccbc3fde0",
+      "scorecard_file_sha256": "7c84baa0ca10ac77c0e65ee492772cc06d5619e26f8788b33485e359fd75c84e",
+      "prediction_count": 465,
+      "checkpoint_bound_call_count": 465,
+      "checkpoint_bound_tokens": 232675,
+      "checkpoint_bound_cost_usd": 0.08313368,
+      "package_validation_status": "pass"
+    },
+    "combined": {
+      "prediction_count": 930,
+      "checkpoint_bound_call_count": 930,
+      "checkpoint_bound_tokens": 433250,
+      "checkpoint_bound_cost_usd": 0.15598681,
+      "budget_usd": 0.5,
+      "joint_preflight_status": "pass",
+      "joint_protocol_file_sha256": "49a0842639792d27c2b03876af543d46497ef1e1f2b98df1ecb3fbd1de451a2b"
+    }
+  },
+  "comparison": {
+    "default": {
+      "overall_correct_count": 362,
+      "overall_unit_count": 465,
+      "gold_other_correct_count": 17,
+      "gold_other_unit_count": 65,
+      "gold_reflection_correct_count": 14,
+      "gold_reflection_unit_count": 48,
+      "gold_question_correct_count": 32,
+      "gold_question_unit_count": 33,
+      "gold_therapist_input_correct_count": 299,
+      "gold_therapist_input_unit_count": 319,
+      "macro_f1": 0.6180363698347993,
+      "balanced_accuracy": 0.6150515432843019
+    },
+    "variant": {
+      "overall_correct_count": 369,
+      "overall_unit_count": 465,
+      "gold_other_correct_count": 31,
+      "gold_other_unit_count": 65,
+      "gold_reflection_correct_count": 15,
+      "gold_reflection_unit_count": 48,
+      "gold_question_correct_count": 33,
+      "gold_question_unit_count": 33,
+      "gold_therapist_input_correct_count": 290,
+      "gold_therapist_input_unit_count": 319,
+      "macro_f1": 0.673563517487568,
+      "balanced_accuracy": 0.6746284965034965
+    },
+    "paired_correctness": {
+      "both_correct": 351,
+      "both_incorrect": 85,
+      "default_only_correct": 11,
+      "variant_only_correct": 18
+    }
+  },
+  "frozen_criteria": {
+    "overall_correct_exceeds_default": {
+      "default": 362,
+      "variant": 369,
+      "status": "pass"
+    },
+    "other_reflection_correct_gain_at_least_3": {
+      "minimum_gain": 3,
+      "observed_gain": 15,
+      "status": "pass"
+    },
+    "question_therapist_input_decline_at_most_2": {
+      "maximum_decline": 2,
+      "observed_decline": 8,
+      "status": "fail"
+    },
+    "variant_only_correct_exceeds_default_only_correct": {
+      "default_only_correct": 11,
+      "variant_only_correct": 18,
+      "status": "pass"
+    },
+    "complete_valid_pair_within_budget": {
+      "required_prediction_count": 930,
+      "observed_prediction_count": 930,
+      "budget_usd": 0.5,
+      "checkpoint_bound_cost_usd": 0.15598681,
+      "package_validation_status": "pass",
+      "joint_preflight_status": "pass",
+      "status": "pass"
+    },
+    "overall_status": "fail"
+  },
+  "live_run_accounting": {
+    "checkpoint_bound": {
+      "observed_call_count": 930,
+      "successful_call_count": 930,
+      "failed_call_count": 0,
+      "total_tokens": 433250,
+      "observed_cost_usd": 0.15598681
+    },
+    "all_plan259_attempts": {
+      "observed_call_count": 945,
+      "successful_call_count": 935,
+      "failed_call_count": 10,
+      "total_tokens": 435641,
+      "observed_cost_usd": 0.15684712
+    },
+    "interruption_and_retry_overhead": {
+      "observed_call_count": 15,
+      "successful_call_count": 5,
+      "failed_call_count": 10,
+      "total_tokens": 2391,
+      "observed_cost_usd": 0.00086031
+    }
+  },
+  "decision": {
+    "profile_status": "retain_opt_in_no_independent_promotion_support",
+    "default_prompt_status": "unchanged",
+    "reason": "The variant improved overall and boundary counts but exceeded the frozen protected-class decline limit."
+  },
+  "publication_boundary": {
+    "committed": [
+      "aggregate sample and mapped-label counts",
+      "aggregate paired correctness and multiclass metrics",
+      "aggregate cost and call accounting",
+      "artifact hashes",
+      "frozen criteria outcomes",
+      "claim caveats"
+    ],
+    "local_only": [
+      "dialogue corpus and selected dialogue identifiers",
+      "per-unit gold labels and predictions",
+      "model rationales",
+      "checkpoints and detailed run reports",
+      "temporary project state",
+      "full scorecards"
+    ]
+  },
+  "caveats": [
+    "CounselChat contains professional written responses, not MI sessions or interviews.",
+    "The MITI-to-AnnoMI label mapping is coarse and diagnostic.",
+    "The source is public and model-training contamination is not ruled out.",
+    "Published agreement is corpus-level rather than selected-unit vote metadata.",
+    "No held-out, expert-parity, methodological-validity, superiority, or SOTA claim."
+  ]
+}

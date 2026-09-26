@@ -1,0 +1,149 @@
+{
+  "algorithms": {
+    "authority_duplication": "configured derived surfaces lacking a derived/pointer authority declaration or generated marker; candidate count requires human fact-class review",
+    "broken_links": "visible local Markdown targets whose workspace-relative path does not exist; anchors are not validated; wikilinks_included=false",
+    "entrypoint": "shortest local-link graph distance from the authentic root entrypoint; null means unreachable",
+    "orphans": "Markdown files with zero inbound local links, excluding configured paths, README/CLAUDE/AGENTS, and underscore-prefixed system pages"
+  },
+  "authority": {
+    "configured_derived_surfaces": [
+      {
+        "declared_authority": "derived-router",
+        "exists": true,
+        "explicitly_derived": true,
+        "generated_marker": false,
+        "path": "wiki/README.md"
+      }
+    ],
+    "duplicate_active_authority_candidates": 0
+  },
+  "context_cost": {
+    "held_out_file_back": {
+      "estimated_tokens": 2841,
+      "files": [
+        {
+          "exists": true,
+          "path": "docs/HISTORICAL_EVIDENCE_LEDGER.md",
+          "utf8_bytes": 11361
+        }
+      ],
+      "token_estimator": "utf8-bytes-ceil-div-4",
+      "utf8_bytes": 11361
+    },
+    "orientation": {
+      "estimated_tokens": 1930,
+      "files": [
+        {
+          "exists": true,
+          "path": "README.md",
+          "utf8_bytes": 5609
+        },
+        {
+          "exists": true,
+          "path": "wiki/README.md",
+          "utf8_bytes": 2110
+        }
+      ],
+      "token_estimator": "utf8-bytes-ceil-div-4",
+      "utf8_bytes": 7719
+    },
+    "query_selection": {
+      "configured": true,
+      "exists": true,
+      "file_backs": [
+        {
+          "actual_sha256": "dc6e751990df6a90ab8e8100c7864cb42b9f61c55af87720eadda20700a91834",
+          "exists": true,
+          "expected_sha256": "dc6e751990df6a90ab8e8100c7864cb42b9f61c55af87720eadda20700a91834",
+          "hash_matches": true,
+          "path": "raw/sources/2026/src-repository-1a7ca9b14932/source.md"
+        },
+        {
+          "actual_sha256": "a3185321fb7ce7131cab809b15c99606c3316bdb51a9b937383c7032a1d3a2f8",
+          "exists": true,
+          "expected_sha256": "a3185321fb7ce7131cab809b15c99606c3316bdb51a9b937383c7032a1d3a2f8",
+          "hash_matches": true,
+          "path": "wiki/README.md"
+        }
+      ],
+      "path": ".wiki/state/query-receipt.json",
+      "telemetry": {
+        "budget_bytes": 4096,
+        "candidates_considered": 6,
+        "estimated_tokens": 276,
+        "excluded_by_budget": 0,
+        "excluded_by_limit": 0,
+        "matched_candidates": 2,
+        "selected_context_bytes": 1103,
+        "selected_results": 2,
+        "token_estimator": "utf8-bytes-ceil-div-4",
+        "truncated": false
+      },
+      "valid": true
+    }
+  },
+  "entrypoint": {
+    "layers": [
+      {
+        "exists": true,
+        "hops_from_root": 0,
+        "path": "README.md",
+        "role": "overview"
+      },
+      {
+        "exists": true,
+        "hops_from_root": 1,
+        "path": "wiki/README.md",
+        "role": "derived_topic"
+      },
+      {
+        "exists": true,
+        "hops_from_root": 1,
+        "path": "docs/VISION_AND_ARCHITECTURE.md",
+        "role": "native_authority"
+      },
+      {
+        "exists": true,
+        "hops_from_root": 1,
+        "path": "docs/HISTORICAL_EVIDENCE_LEDGER.md",
+        "role": "exact_evidence"
+      }
+    ],
+    "root": "README.md",
+    "within_four_hops": true
+  },
+  "inventory": {
+    "markdown_files": 91,
+    "markdown_utf8_bytes": 516580
+  },
+  "lifecycle": {
+    "broken_link_details": [],
+    "broken_links": 0,
+    "orphan_paths": [
+      ".claude/commands/doublecheck.md",
+      ".claude/commands/implement.md",
+      ".claude/commands/plan.md",
+      ".claude/commands/update_claudemd.md",
+      "docs/DEFAULT_PATH_OPERATIONAL_CREDIBILITY_POLICY.md",
+      "docs/EVALUATION_HARNESS.md",
+      "docs/THEORY_ENCODING_DECISION_GUIDE.md",
+      "docs/THEORY_ENCODING_GUIDE.md",
+      "docs/adr/0001_qualitative_coding_methodology_spine.md",
+      "docs/adr/0002_risk_ordered_end_to_end_evidence_strategy.md",
+      "docs/adr/0003_separate_codebook_exemplars_from_evidence_coverage.md",
+      "docs/adr/0004_opt_in_synthesis_entailment_verifier.md",
+      "docs/benchmarks/neutral_theory_roundtrip_v2_2026_08_05/EVAL_DECISION_SIGNOFF.md",
+      "docs/benchmarks/neutral_theory_shallow_ir_v3_2026_08_05/EXTERNAL_REVIEW.md",
+      "docs/benchmarks/theory_roundtrip_plan347_v2_2026_08_05/SIGNOFF.md",
+      "docs/plans/HELD_OUT_MULTI_REVIEWER_CORPUS_DISCOVERY.md",
+      "docs/plans/TEMPLATE.md",
+      "public_demo_assets/open_science/ATTRIBUTION.md"
+    ],
+    "orphans": 18,
+    "stale": null,
+    "stale_note": "Generic scan cannot establish generated freshness; run the repository-native generator/check and the governed wiki strict lint separately."
+  },
+  "project": "qualitative_coding",
+  "revision": "bd46ed9ad3a82b963f3a7103625d98631baf9df5",
+  "schema_version": 1
+}

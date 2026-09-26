@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "packet_id": "css-s0-iran-election-2024-framing-v3-frozen-1",
+  "packet_sha256": "ea803b85cbb8ca73d8da2ab03883e39f85ac62375d1952d960321faab21eee8e",
+  "study_id": "css-iran-election-2024-framing",
+  "study_specification_sha256": "08e320e2fbcac40a1aa48e595a93aa508366145f042dc81f7e576f82a19b8f9a",
+  "theory_artifact_id": "tf-op-framing-theory-entman-1993-f1-v1",
+  "theory_artifact_sha256": "460e4d6de1dedc2cfa5cff7262244a7d7e6b3a046f3b90fe9a6e7d78f00af3d9",
+  "windows_sha256": "82693bfd821ee99f6b15ec9e7747ab4e70d16d3cef1428d64a7d7e410a6ed37f",
+  "functions": [
+    "problem_definition",
+    "causal_diagnosis",
+    "moral_evaluation",
+    "treatment_recommendation"
+  ],
+  "instruments": [
+    {
+      "resource_id": "odni-2024-08-19-joint",
+      "window_count": 7,
+      "window_denominator_sha256": "e9dd1667f4b12a3edc4ce455a0448951583117d75f0ed0103ca787829b9275f0",
+      "coding_allowed": true,
+      "coding_blocker": null
+    },
+    {
+      "resource_id": "odni-2024-09-18-joint",
+      "window_count": 7,
+      "window_denominator_sha256": "0a51d893462535ede0df7b302074e6917847e36a7b5e0517aca83615113aa318",
+      "coding_allowed": true,
+      "coding_blocker": null
+    },
+    {
+      "resource_id": "doj-2024-09-26-indictment",
+      "window_count": 37,
+      "window_denominator_sha256": "694519c3417e7323e258164cdcde682a32739f73304ae5e5fd92fdde429bb200",
+      "coding_allowed": false,
+      "coding_blocker": "The only available source view is unreviewed OCR; emit not_observable."
+    },
+    {
+      "resource_id": "treasury-2024-09-27-sanctions",
+      "window_count": 23,
+      "window_denominator_sha256": "6bc11cc11abf55ca180a00af82d8994b3e1057f67858861df621060704539e8f",
+      "coding_allowed": true,
+      "coding_blocker": null
+    }
+  ],
+  "restricted_source_bytes_included": false
+}

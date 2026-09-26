@@ -1,0 +1,69 @@
+{
+  "schema_version": "brumaire-theory-roundtrip/1",
+  "source_identity": {
+    "case_name": "18 Brumaire",
+    "outcome": "Napoleon Bonaparte's 18 Brumaire coup and the creation of the Consulate",
+    "focal_window": "1799-10 to 1799-12",
+    "theory_material_sha256": "17718b96cc12dcc0556277aeb0160a7bc22aa32905635ebac8bfa5176a330c03",
+    "process_tracing_result_sha256": "d9bcfa25b07c38b893405c29e51bd1d0c995efa6389bb530c2f59ae16cf7b782",
+    "process_tracing_export_sha256": "996a8d0ffa04978551d6bedef53e12d8f09f4c6d8ad136251f67ee76c7a4ab5c",
+    "process_tracing_report_sha256": "70467f5064ceaff76a4f9600cb6173beaa3f7f336bfaf2d1bed0576274014a2b",
+    "inference_mode": "theory_first",
+    "inference_status": "exploratory_post_selection"
+  },
+  "theory_material": "Use these frameworks to sharpen rival hypotheses. Treat them as theory lenses,\nnot as source facts.\n\nFramework 1: Elite coordination and constitutional revision.\nWhen fragmented office-holding elites face a weak constitutional order, they may\ncoordinate around rule revision to protect property, offices, and order. This\nframework predicts early civilian plotting, financial and administrative allies,\nformal legal language, reduced representative bodies, and a stronger executive\ndesigned before full military coercion becomes necessary.\n\nFramework 2: Personalist military takeover and praetorian conversion.\nWhen a prestigious commander controls troops at a moment of legislative crisis,\nhe can convert an elite constitutional plot into personal rule. This framework\npredicts armed positioning, intimidation or dispersal of representative bodies,\nfamily or factional brokers who translate force into legality, and a final\nconstitution that gives the commander disproportionate appointment and decision\npowers.\n\nFramework 3: Contingent institutional path closure.\nInstitutions can be weak but still have plausible development paths until\nspecific episodes close them. This framework predicts evidence that the Directory\nretained some electoral, press, and republican capacity before Brumaire, and that\nthe decisive change occurred when the 19 Brumaire crisis transformed a planned\nrevision into a coercive constitutional break.",
+  "rivals": [
+    {
+      "hypothesis_id": "h1",
+      "name": "Elite coordination and constitutional revision",
+      "authoritative_statement": "Fragmented civilian elites coordinated to revise the constitution, using Napoleon as an instrument to secure property and order before converting the revision into a stronger executive regime.",
+      "condition": "Fragmented civilian elites faced a weak constitutional order.",
+      "mechanism": "They coordinated a constitutional revision and recruited Napoleon as military leverage.",
+      "outcome": "Representative power was reduced and executive dominance institutionalized."
+    },
+    {
+      "hypothesis_id": "h2",
+      "name": "Personalist military conversion",
+      "authoritative_statement": "Napoleon Bonaparte converted military prestige and troop control into personal rule, using intimidation and elite brokers to transform a constitutional crisis into the Consulate.",
+      "condition": "Napoleon controlled military force during a legislative crisis.",
+      "mechanism": "Coercion and elite brokerage translated military control into legality.",
+      "outcome": "The settlement concentrated appointment and decision power in Napoleon."
+    },
+    {
+      "hypothesis_id": "h3",
+      "name": "Contingent institutional path closure",
+      "authoritative_statement": "Specific episodes during the 19 Brumaire crisis closed previously viable republican paths, making the Consulate the contingent result of institutional breakdown rather than the predetermined product of elite design or personal ambition.",
+      "condition": "Weak republican institutions retained plausible alternative paths before Brumaire.",
+      "mechanism": "The crisis disrupted coordination and closed those paths through procedural rupture.",
+      "outcome": "The Consulate became viable after alternative trajectories were eliminated."
+    }
+  ],
+  "method_result": {
+    "source_group_count": 7,
+    "evidence_item_count": 82,
+    "mechanism_stage_count": 9,
+    "observed_sequence_count": 6,
+    "unresolved_link_count": 2,
+    "contested_causal_link_count": 1,
+    "reviewed_claim_count": 115,
+    "post_selection_evidence_count": 82,
+    "comparative_support_count": 0,
+    "verdict_count": 0,
+    "result_status": "no_independent_comparative_verdict",
+    "result_explanation": "The three substantive rivals were refined after the corpus was exposed. All 82 evidence items therefore became post-selection for the final rivals: they remain useful for mechanism reconstruction, but cannot independently rank or confirm those rivals.",
+    "retained_rival_ids": ["h1", "h2", "h3"],
+    "researcher_action": "Retain all three rivals as candidates, freeze their current wording before another test, and evaluate them against distinct newly admitted evidence.",
+    "next_evidence": [
+      "Private correspondence among Sieyes, Bonaparte, Lucien, Murat, Roederer, Talleyrand, and allied intermediaries.",
+      "Contemporaneous military orders, dispatches, and police reports linking troop positioning, Lucien's intervention, and the expulsion of representatives.",
+      "Council attendance lists, minutes, chamber accounts, and orders for the 18–19 Brumaire sessions.",
+      "Drafts and working papers for the Constitution of Year VIII compared with Sieyes's earlier revision designs."
+    ]
+  },
+  "non_claims": [
+    "The accepted Process Tracing export contains no comparative-support rows and no verdicts.",
+    "The corpus-bound mechanism analysis does not independently confirm or rank the three rivals.",
+    "No revised theory is adopted from this replay.",
+    "This replay demonstrates one bounded handoff; it does not adopt a universal cross-method schema."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.d7_retrieval_comparison_protocol",
+  "protocol_id": "scifact-d7-public-comparator-lexical-top5-v1",
+  "project_id": "scifact-d7-public-comparator-v1",
+  "dataset_name": "SciFact public development contradiction subset",
+  "split": "public_comparator",
+  "gold_set_id": "scifact-development-contradiction-public-comparator-v1",
+  "corpus_sha256": "d166c06ad8fa1e9f01c5a1ae2e6123f775e362ee5191b7e27786bf8a313362d2",
+  "project_state_sha256": "fefe8b87e8ac55c00d7933e1ef4f676a973b0a3091fe7ce048a4c74fd30652ce",
+  "prompt_frozen": false,
+  "contamination_checked": false,
+  "registered_before_run": true,
+  "expected_predictions": [
+    {
+      "baseline_name": "retrieval_lexical_bm25_top5",
+      "baseline_mode": "retrieval",
+      "model": null,
+      "retrieval_mode": "lexical_bm25",
+      "candidates_per_claim": 5,
+      "max_targets": 64,
+      "embedding_model": null,
+      "embedding_dimensions": null,
+      "trace_id": "qualitative_coding/d7-retrieval/scifact-d7-public-comparator-v1/plan263-lexical-top5",
+      "max_budget": 0.0,
+      "prediction_file_sha256": null
+    }
+  ],
+  "success_criteria": [
+    "The unchanged lexical_bm25 export considers all 64 selected target claims with at most five candidates per claim.",
+    "Gold, state, corpus, retrieval parameters, and output hashes validate through the strict comparison preflight.",
+    "Exact-span and diagnostic overlap metrics are reported descriptively without a post-hoc promotion threshold or superiority claim."
+  ],
+  "metric_criteria": [],
+  "caution": "Public scientific fact-verification comparator only; not held-out, contamination-cleared, interview-domain, expert-parity, methodological-validity, superiority, or SOTA evidence."
+}

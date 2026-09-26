@@ -1,0 +1,110 @@
+{
+  "application_count": 6,
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "ee319b995337e716ed35d0e1324efd93e6ed8e0b70b6159d03037b00a34f9118",
+      "size_bytes": 2187
+    },
+    {
+      "path": "REVIEWER_EVIDENCE.md",
+      "sha256": "5a6b15f01c9505f696353aef00899bc6a9c399990e751dcb94c80cfab03e66be",
+      "size_bytes": 2035
+    },
+    {
+      "path": "analysis/input_lineage.json",
+      "sha256": "c7e023c269a1f97bb7044b913e95362eabacf0f5328a7b70ff99a7a434eaeb23",
+      "size_bytes": 1081
+    },
+    {
+      "path": "analysis/project_state.json",
+      "sha256": "0b37040de8fc8d51c5b8e518e448af5f720f751ed8408defd7ccbdd60b4db964",
+      "size_bytes": 33467
+    },
+    {
+      "path": "analysis/review_summary.json",
+      "sha256": "2de131b62f63ad3f034514b3a96039564c7d87b17d018ee8b7c6a4651a058cf2",
+      "size_bytes": 282
+    },
+    {
+      "path": "analysis/reviewer_report.md",
+      "sha256": "aabfa72e46440b9c46aa4f5cc5d403e8c2d063f6cc16f079c481e79616a30084",
+      "size_bytes": 11056
+    },
+    {
+      "path": "benchmark_artifacts/20260722T154500000000Z-reviewer-demo-phase0/manifest.json",
+      "sha256": "96ba03c426f9174a2389015fad96dc51ec755626c0b9981120dee1d93c20b19f",
+      "size_bytes": 2713
+    },
+    {
+      "path": "benchmark_artifacts/20260722T154500000000Z-reviewer-demo-phase0/scorecard.json",
+      "sha256": "96fa3f65339adfcce48a3bce4278ec164db511f29cd94528fe6d994c1ee063f4",
+      "size_bytes": 14413
+    },
+    {
+      "path": "benchmark_artifacts/20260722T154500000000Z-reviewer-demo-phase0/timing_d10.json",
+      "sha256": "bbf074eede2f235ea60b5c554ede56cb8f1cb5b1f623da36874bd2283a9ba268",
+      "size_bytes": 1358
+    },
+    {
+      "path": "sanitized_package/documents/doc-avery.txt",
+      "sha256": "5fb180b9c571de2dd21c773547b72737e14128ee96ccd80b17e9464d4c443c90",
+      "size_bytes": 203
+    },
+    {
+      "path": "sanitized_package/documents/doc-jordan.txt",
+      "sha256": "2dfe1496673323e865cd77e783ad791058ed6e29d1510fe418533c8d4130c666",
+      "size_bytes": 238
+    },
+    {
+      "path": "sanitized_package/manifest.json",
+      "sha256": "d96ed8da7be7c8a86ad1549abfa3452e66fdc06515cb3d80c48955abfa4125f8",
+      "size_bytes": 1862
+    },
+    {
+      "path": "sanitized_package/release_decision_summary.json",
+      "sha256": "5d073bc53bb2e106e7710dc116a6f34b2764ab3307680b4b40662c2aa6fe7b12",
+      "size_bytes": 651
+    },
+    {
+      "path": "sanitized_package/residual_risk.json",
+      "sha256": "cff87e3ed3c5c1b2640fa9d456a047b1d578b425344ddcc707404888cc370933",
+      "size_bytes": 732
+    },
+    {
+      "path": "sanitized_package/validation_report.json",
+      "sha256": "a931c045b6bd10ede381ab3cd32128d6d5b4a4063bbb175346154414f74c6dd3",
+      "size_bytes": 498
+    }
+  ],
+  "candidate_count": 14,
+  "caveats": [
+    "Every source, identifier, participant, and statement is hand-authored synthetic fixture content.",
+    "Human decision rows are workflow fixtures authorized for this public test, not expert adjudication.",
+    "Phase 0 reports structural fixture metrics only; D3/D7 gold and D10 observability are absent and unestimated.",
+    "The analysis is deterministic and hand-authored; it is not a live LLM run or methodological-validity, representativeness, privacy, or SOTA evidence."
+  ],
+  "claim_count": 4,
+  "code_count": 3,
+  "decision_count": 14,
+  "document_count": 2,
+  "generated_at": "2026-07-22T15:30:00Z",
+  "manifest_sha256": "8b15a5ec625bf42e80234b31d4bc2356f902cc2919b665b19c9a1cdde5d08dcb",
+  "package_type": "synthetic_sanitized_reviewer_walkthrough",
+  "phase0_artifact_manifest": "benchmark_artifacts/20260722T154500000000Z-reviewer-demo-phase0/manifest.json",
+  "phase0_scorecard_sha256": "96fa3f65339adfcce48a3bce4278ec164db511f29cd94528fe6d994c1ee063f4",
+  "phase0_verification_status": "verified",
+  "producer_commit": "e0978248bf3f5ece857f3671b3589bc7fdbf5fed",
+  "release_class": "public",
+  "review_decision_count": 4,
+  "reviewer_evidence_brief": "REVIEWER_EVIDENCE.md",
+  "sanitizer_manifest_sha256": "4263cc123e5bd4abfc352454d5f5d171457cb86b0a80ed0b09d01d64ab863bdf",
+  "schema_version": 1,
+  "source_kind": "synthetic_fixture",
+  "transformation_action_counts": {
+    "generalize": 2,
+    "pseudonymize": 6,
+    "redact": 2
+  },
+  "transformation_count": 10
+}

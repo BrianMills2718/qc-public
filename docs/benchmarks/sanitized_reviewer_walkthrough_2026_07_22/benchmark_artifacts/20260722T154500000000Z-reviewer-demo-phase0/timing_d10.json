@@ -1,0 +1,34 @@
+{
+  "artifact_type": "qualitative_coding.phase0_d10_timing",
+  "cost_latency_d10": {
+    "note": "D10 cost/latency requires real llm_client observability rows; do not estimate from ProjectState.",
+    "project": "qualitative_coding",
+    "reason": "Observability DB not found: __plan247_no_observability_db__.sqlite",
+    "source": "__plan247_no_observability_db__.sqlite",
+    "status": "not_available",
+    "trace_match": {
+      "mode": "prefix",
+      "value": "qualitative_coding/project/reviewer-demo"
+    }
+  },
+  "note": "D10 timing artifact packages local Phase 0 timing metadata for review. It is not public benchmark timing evidence, a baseline comparison, or a SOTA claim.",
+  "runtime_environment": {
+    "logical_cpu_count": 20,
+    "machine": "x86_64",
+    "os": {
+      "release": "6.6.114.1-microsoft-standard-WSL2",
+      "system": "Linux"
+    },
+    "python": {
+      "implementation": "CPython",
+      "version": "3.12.3"
+    }
+  },
+  "schema_version": 1,
+  "source_file": "scorecard.json",
+  "wall_clock_d10": {
+    "note": "D10 wall-clock runtime requires recorded project-run metadata; do not estimate it from stage timestamps or summed LLM-call latency.",
+    "reason": "No ProjectState.config.extra['run_timing'] metadata found; run the project through `project run` to record wall-clock timing.",
+    "status": "not_available"
+  }
+}

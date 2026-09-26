@@ -1,0 +1,372 @@
+{
+  "analytic_goal_sha256": "cea8652e22b7b2d6a214dfb8b44dfd487d2009d3079cb25a67c10c96460f1f24",
+  "baseline_manuscript_sha256": null,
+  "input_policy": "qc_artifacts_only_no_human_paper",
+  "logical_call_ids": [
+    "llmcall_c2f05e5678e34969980c1f92f1c9b594",
+    "llmcall_1639b66f7e6b4bfc92c86a1545c31ce2",
+    "llmcall_3b177421b9cc4a9bb91423bd9a8e0286",
+    "llmcall_940548e98be4454b9f9f56e6f90db5d5"
+  ],
+  "model_name": "openrouter/openai/gpt-5.6-terra",
+  "prompt_revision": "analysis-manuscript-qc-only-v3-argument-variation-exact-quotes",
+  "proposal": {
+    "abstract": {
+      "quote_aliases": [],
+      "reference_aliases": [
+        "RQ1_ANSWER",
+        "RQ1_BLOCK_1",
+        "RQ1_BLOCK_3",
+        "RQ1_BLOCK_5",
+        "RQ2_ANSWER",
+        "RQ2_BLOCK_2",
+        "RQ3_ANSWER",
+        "RQ3_BLOCK_2",
+        "REL_11",
+        "REL_17",
+        "REL_23"
+      ],
+      "text": "Linguists described Open Science primarily as access to publications together with transparent research materials and procedures, but they did not equate openness with universal public release. Their accounts differentiated research-oriented openness from Open Education, linked access to equity and public benefit, and treated documentation as essential for making data, code, and decisions usable. Awareness developed unevenly through local networks, formal instruction, publication encounters, and self-directed learning. Participants further situated feasible practice in the conditions of particular linguistic work: computational and corpus workflows often supported sharing of code and documentation, whereas copyright, consent, privacy, identifiability, and labor shaped partial or controlled forms of access. These accounts portray openness as a calibrated practice of reviewability, reuse, and access rather than a uniform disclosure requirement."
+    },
+    "conclusion": {
+      "heading": "Conclusion",
+      "paragraphs": [
+        {
+          "quote_aliases": [],
+          "reference_aliases": [
+            "RQ1_ANSWER",
+            "RQ1_BLOCK_5",
+            "RQ2_ANSWER",
+            "RQ3_ANSWER",
+            "RQ3_BLOCK_7",
+            "REL_17",
+            "REL_18",
+            "REL_23"
+          ],
+          "text": "For these linguists, Open Science meant accessible and reviewable scholarship, not indiscriminate release of every research file. Participants described feasible forms of openness through documentation and sharing practices calibrated to data, consent, copyright, analytic purpose, and disciplinary positioning. This account retains a commitment to access, scrutiny, and reuse while recognizing that transparent partial or controlled access may be the appropriate practice for sensitive and context-bound linguistic research."
+        }
+      ]
+    },
+    "discussion": {
+      "heading": "Discussion",
+      "paragraphs": [
+        {
+          "quote_aliases": [],
+          "reference_aliases": [
+            "RQ1_ANSWER",
+            "RQ1_BLOCK_1",
+            "RQ1_BLOCK_3",
+            "RQ1_BLOCK_6",
+            "REL_11",
+            "REL_16",
+            "REL_18",
+            "REL_23",
+            "REL_29"
+          ],
+          "text": "Taken together, the findings describe openness as calibrated reviewability. Its core meaning joined access to publications with access to the materials and decisions needed to understand research, but documentation determined whether shared materials could actually be interpreted and reused. The distinction between research-oriented terms and Open Education further shows that openness can address research transparency, teaching and learning, public communication, and equity without reducing these purposes to a single vocabulary."
+        },
+        {
+          "quote_aliases": [],
+          "reference_aliases": [
+            "RQ2_BLOCK_2",
+            "RQ2_BLOCK_5",
+            "RQ3_BLOCK_2",
+            "RQ3_BLOCK_6",
+            "RQ3_BLOCK_7",
+            "REL_04",
+            "REL_06",
+            "REL_08",
+            "REL_10",
+            "REL_13",
+            "REL_17",
+            "REL_31",
+            "REL_35"
+          ],
+          "text": "Learning pathways and subdisciplinary conditions clarify why a single compliance model does not fit the accounts. Peers, mentors, formal instruction, publication encounters, and local examples made practices knowable, while capacity, career concerns, copyright, privacy, and data characteristics shaped whether and how practices could be implemented. Practice-specific promotion can therefore treat controlled, partial, delayed, or transformed access as a legitimate response to research conditions, while still seeking transparent accounts of decisions and available materials."
+        }
+      ]
+    },
+    "introduction": {
+      "heading": "Introduction",
+      "paragraphs": [
+        {
+          "quote_aliases": [],
+          "reference_aliases": [
+            "RQ1_BLOCK_3",
+            "RQ1_BLOCK_4",
+            "RQ2_ANSWER",
+            "RQ2_BLOCK_2",
+            "RQ3_ANSWER",
+            "RQ3_BLOCK_6",
+            "REL_02",
+            "REL_15"
+          ],
+          "text": "This manuscript addresses three questions: how linguists define and distinguish Open Science, Open Research, Open Scholarship, and Open Education; how awareness of open practices develops and where information is obtained; and which subdisciplinary conditions shape application and promotion. The questions matter together because the meaning of openness, the routes through which it becomes known, and the material conditions of linguistic research each delimit what a workable practice can be."
+        }
+      ]
+    },
+    "keywords": [
+      "Open Science",
+      "linguistics",
+      "research transparency",
+      "open education",
+      "research data",
+      "awareness",
+      "subdisciplinary variation"
+    ],
+    "limitations": {
+      "heading": "Limitations",
+      "paragraphs": [
+        {
+          "quote_aliases": [],
+          "reference_aliases": [
+            "RQ2_ANSWER",
+            "RQ3_BLOCK_5",
+            "REL_05",
+            "REL_08",
+            "REL_22",
+            "REL_24"
+          ],
+          "text": "The accounts support a descriptive mapping of participants\u2019 experiences and perceptions, not estimates of how common particular practices are across linguistics. Reported contrasts among subdisciplines are situated judgments that may reflect local institutional settings, research groups, training, adjacent disciplinary connections, and individual experience. The material also cannot establish whether a learning route, mandate, or practice condition produces subsequent uptake; it identifies relationships and tensions described by participants."
+        }
+      ]
+    },
+    "results": [
+      {
+        "heading": "Openness Joined Access to Reviewable Research Work",
+        "paragraphs": [
+          {
+            "quote_aliases": [
+              "QUOTE_002",
+              "QUOTE_011"
+            ],
+            "reference_aliases": [
+              "RQ1_ANSWER",
+              "RQ1_BLOCK_1",
+              "RQ1_BLOCK_6",
+              "REL_18",
+              "REL_20",
+              "REL_23"
+            ],
+            "text": "Participants defined Open Science through public access and through the inspectability of the work behind a publication. Data, methods, code, and scripts mattered because they could permit another researcher to follow, evaluate, replicate, or reanalyse a result; openness therefore extended beyond the final text. One account described submitting scripts with a publication while recognizing that public availability would make replication more fully implementable, whereas another described routinely placing Python scripts where they might assist another researcher."
+          },
+          {
+            "quote_aliases": [
+              "QUOTE_023",
+              "QUOTE_043"
+            ],
+            "reference_aliases": [
+              "RQ1_BLOCK_1",
+              "RQ1_BLOCK_6",
+              "RQ3_BLOCK_1",
+              "REL_23",
+              "REL_25"
+            ],
+            "text": "Availability alone was not treated as sufficient. In corpus, annotation, and code-based work, documentation of processing, annotation, methodological choices, and version changes made materials interpretable rather than merely downloadable. This emphasis includes tools themselves: a shared linguistic application without an explanation of its processing or code left the analytic pathway opaque, even where researchers commonly shared methods, scripts, and code."
+          }
+        ]
+      },
+      {
+        "heading": "Terms Shared a Family Resemblance but Marked Different Scopes",
+        "paragraphs": [
+          {
+            "quote_aliases": [
+              "QUOTE_042",
+              "QUOTE_038"
+            ],
+            "reference_aliases": [
+              "RQ1_BLOCK_3",
+              "REL_16",
+              "REL_29",
+              "REL_34"
+            ],
+            "text": "The labels Open Science, Open Research, Open Scholarship, and Open Education were related through a willingness to share, but participants assigned them different emphases. Some participants described Open Science as a suitable umbrella for research practice in linguistics, while Open Research and Open Scholarship could name a broader scope. Open Education was distinguished by its teaching, learning, and dissemination orientation, even when it provided an entry point into research openness through publication of teaching materials."
+          },
+          {
+            "quote_aliases": [
+              "QUOTE_035",
+              "QUOTE_056"
+            ],
+            "reference_aliases": [
+              "RQ1_BLOCK_3",
+              "REL_32",
+              "REL_34"
+            ],
+            "text": "Terminological fit also reflected linguistics\u2019 mixed positioning across scientific and humanities-oriented work. Some participants found Open Science sufficiently inclusive for linguistics, while others located themselves more strongly in the humanities and argued that openness terminology should be broadened beyond the hard sciences. This variation did not reject openness; it showed that labels can foreground different audiences, materials, and disciplinary identities."
+          }
+        ]
+      },
+      {
+        "heading": "Awareness Emerged Through Uneven and Situated Learning Routes",
+        "paragraphs": [
+          {
+            "quote_aliases": [
+              "QUOTE_020",
+              "QUOTE_010"
+            ],
+            "reference_aliases": [
+              "RQ2_ANSWER",
+              "RQ2_BLOCK_2",
+              "RQ2_BLOCK_5",
+              "REL_03",
+              "REL_06"
+            ],
+            "text": "Awareness of open practices ranged from limited or late exposure to detailed familiarity with repositories, sharing, and transparent workflows. Participants learned through peers, supervisors, research groups, conferences, workshops, libraries, courses, and online examples rather than through a consistently established route of disciplinary training. A researcher who noticed data and code links in published work inferred a practical model for sharing, while another reported that a reviewer\u2019s request to create a repository account prompted engagement in the absence of prior instruction."
+          },
+          {
+            "quote_aliases": [
+              "QUOTE_013",
+              "QUOTE_030"
+            ],
+            "reference_aliases": [
+              "RQ2_BLOCK_2",
+              "RQ2_BLOCK_3",
+              "RQ2_BLOCK_4",
+              "REL_01",
+              "REL_04",
+              "REL_35"
+            ],
+            "text": "Formal provision supplied practical orientation but did not eliminate uneven knowledge. Library contacts and research-data-management workshops could introduce data-management plans and folder structures, and doctoral courses could help participants who did not know where to look or what openness meant. At the same time, participants described awareness as practice-specific: endorsement of sharing did not necessarily entail knowing which repositories were relevant, and a desire for earlier exposure included wanting to learn the issues, tools, and possible practices during undergraduate study."
+          }
+        ]
+      },
+      {
+        "heading": "Local Examples Made Open Practices Visible",
+        "paragraphs": [
+          {
+            "quote_aliases": [
+              "QUOTE_003",
+              "QUOTE_040"
+            ],
+            "reference_aliases": [
+              "RQ2_BLOCK_2",
+              "RQ2_BLOCK_5",
+              "REL_03",
+              "REL_05",
+              "REL_06"
+            ],
+            "text": "Local networks made open practices visible by supplying examples, encouragement, and opportunities to discuss implementation. A colleague who actively promoted openness among colleagues and doctoral researchers was said to have an effect, while an early-career researcher described a research group, peers, conferences, and community discussion as shaping the perceived importance of sharing. These accounts position awareness as relational and locally enacted rather than solely an individual acquisition of technical information."
+          },
+          {
+            "quote_aliases": [
+              "QUOTE_041",
+              "QUOTE_037"
+            ],
+            "reference_aliases": [
+              "RQ2_BLOCK_2",
+              "RQ2_BLOCK_5",
+              "REL_01",
+              "REL_03",
+              "REL_05",
+              "REL_24",
+              "REL_33"
+            ],
+            "text": "Learning also occurred in incremental encounters with concrete problems and resources. Preparing a conference workshop made one participant more attentive to software functionalities and developed awareness in small steps. In a contrasting setting, classroom questions about whether data were available, coded, or annotated made openness part of ordinary scholarly inquiry. Such examples show that practical questions about materials and workflow can give general principles an operational form."
+          }
+        ]
+      },
+      {
+        "heading": "Data Conditions Defined Feasible Forms of Access",
+        "paragraphs": [
+          {
+            "quote_aliases": [
+              "QUOTE_044",
+              "QUOTE_046"
+            ],
+            "reference_aliases": [
+              "RQ1_BLOCK_4",
+              "RQ1_BLOCK_5",
+              "RQ3_BLOCK_2",
+              "REL_14",
+              "REL_21",
+              "REL_26",
+              "REL_27"
+            ],
+            "text": "Participants qualified openness by consent, privacy, and identifiability. Human-subject recordings, video, and sensitive linguistic materials could not always be made public, particularly when anonymization was difficult or would alter features central to the analysis. A researcher working with questionnaires emphasized that anonymous research use did not imply permission to publish the materials online, and another identified video containing sensitive information as particularly difficult to anonymize."
+          },
+          {
+            "quote_aliases": [
+              "QUOTE_036",
+              "QUOTE_034"
+            ],
+            "reference_aliases": [
+              "RQ1_BLOCK_5",
+              "RQ3_BLOCK_2",
+              "REL_07",
+              "REL_09",
+              "REL_17",
+              "REL_19"
+            ],
+            "text": "These constraints supported a continuum rather than a binary between open and closed. Participants described transcripts, annotations, excerpts, derived measures, controlled systems, or access by request as ways to provide meaningful access without releasing sensitive or copyrighted source materials. For example, a corpus could be investigated through an internally developed application without permitting download of full texts, and copyright could be addressed by showing data without distributing the entire textual context."
+          }
+        ]
+      },
+      {
+        "heading": "Subdisciplinary Workflows Shaped What Could Be Shared and How",
+        "paragraphs": [
+          {
+            "quote_aliases": [
+              "QUOTE_006",
+              "QUOTE_026"
+            ],
+            "reference_aliases": [
+              "RQ3_ANSWER",
+              "RQ3_BLOCK_3",
+              "RQ3_BLOCK_4",
+              "REL_20",
+              "REL_22",
+              "REL_24"
+            ],
+            "text": "Computational, corpus, phonetic, and related data-intensive work was often described as affording visible sharing of scripts, code, corpora, and documentation. Yet participants did not present these settings as uniformly open. One account linked subdisciplinary contact with areas such as medicine and phonetics or phonology to stronger open-science practices, while another contrasted the greater familiarity of computational linguistics and digital humanities with uncertainty about practices in work on grammar or etymology."
+          },
+          {
+            "quote_aliases": [
+              "QUOTE_032",
+              "QUOTE_001"
+            ],
+            "reference_aliases": [
+              "RQ3_BLOCK_3",
+              "RQ3_BLOCK_6",
+              "REL_09",
+              "REL_17",
+              "REL_19",
+              "REL_20"
+            ],
+            "text": "Corpus work illustrates why data type and ownership must be considered together. Public or community-serving corpora can support reuse, but proprietary texts, labor-intensive corpus creation, and restrictions on download can delay or limit release. One participant sought even searchable or local access to a corpus that could not simply be placed online, while another reported uncertainty about the legal entitlement to share a corpus publicly. These cases show how copyright and access design can shape corpus openness."
+          },
+          {
+            "quote_aliases": [
+              "QUOTE_052",
+              "QUOTE_054"
+            ],
+            "reference_aliases": [
+              "RQ1_BLOCK_4",
+              "RQ3_BLOCK_5",
+              "REL_25",
+              "REL_28",
+              "REL_33"
+            ],
+            "text": "Research aims and analytic traditions further qualified the standards participants considered appropriate. Quantitative, experimental, and corpus research could foreground reproducibility, whereas qualitative, ethnographic, and interpretive work required documentation of situated selections, annotation, mediation, and researcher position rather than exact replication as the sole criterion. Exploratory work also required transparent adaptation when data differed from expectations or when researchers altered an analysis. Participants\u2019 subfield comparisons were situated perceptions, however, and should not be read as rankings or evidence of uniform disciplinary differences."
+          }
+        ]
+      }
+    ],
+    "title": "Open Science in Linguistics: Meanings, Learning Pathways, and Context-Sensitive Practice"
+  },
+  "reasoning_effort": "medium",
+  "relationship_core_sha256": "8043e14c08afd43cf6d03ab43d023e8e0947bfc888dcced8e035f00973a4c25e",
+  "research_report_sha256": "86a53294926555ddfd97d9a44cae6ecd8d08b1d8a0f158f5a56fe925d5cdd08a",
+  "schema_version": 1,
+  "semantic_audit": {
+    "defects": [],
+    "is_valid": true
+  },
+  "source_state_sha256": "c2d2f7caad36e97609b021eb23c16dfedf420489728427189b04e3a9f81e01a9",
+  "status": "source_audited_draft",
+  "trace_ids": [
+    "qualitative_coding/plan343/open-science-analysis-manuscript-v3-resume-20260803/correct-2",
+    "qualitative_coding/plan343/open-science-analysis-manuscript-v3-final-20260803/verify",
+    "qualitative_coding/plan343/open-science-analysis-manuscript-v3-final-20260803/correct",
+    "qualitative_coding/plan343/open-science-analysis-manuscript-v3-final-20260803/verify-corrected"
+  ]
+}

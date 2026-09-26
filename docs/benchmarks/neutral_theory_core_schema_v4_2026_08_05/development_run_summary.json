@@ -1,0 +1,21 @@
+{
+  "decision": "revise_before_heldout",
+  "error": "1 validation error for CoreTheoryExtractionIR\npropositions.0.root.relation.participants.0.node.collection\n  Value error, Unordered collections cannot assign member order [type=value_error, input_value={'qualifiers': [], 'node_... 'minimum_satisfied': 2}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+  "error_type": "ValidationError",
+  "executed_revision": "3a82a553916ba9ab75ed43f2c5470254b0d01ef7",
+  "passed": false,
+  "preflight": {
+    "corruption_failures": [
+      "missing recursive semantic relation: inhibits"
+    ],
+    "passed": true,
+    "positive_failures": [],
+    "prior_noncanonical_output_rejected": true,
+    "prior_rejection_mentions_core_terms": true
+  },
+  "protocol_sha256": "58d5874d9340ed13eb7c70624bb1709abeab3c95b286cb63570aaf32a4d363a1",
+  "response_schema_sha256": "1fdfe90572692a06a8e4f290c2e3fc247609b94de47f2e3fa3def9a8f8be2ca4",
+  "schema_version": 1,
+  "status": "invalid_before_scoring",
+  "trace_id": "qualitative_coding/theory-core-schema-v4-development/encoder"
+}

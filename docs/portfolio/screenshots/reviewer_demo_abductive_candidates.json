@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.portfolio_ui_screenshot",
+  "screenshot_file": "reviewer_demo_abductive_candidates.png",
+  "screenshot_sha256": "d1757c09179dad834721894247d20a48dc29ed5754095c7acef310458556617b",
+  "screenshot_size_bytes": 116940,
+  "width_px": 1424,
+  "height_px": 1305,
+  "captured_at": "2026-07-22T18:24:03Z",
+  "route": "http://127.0.0.1:8010/review/reviewer-demo",
+  "project_id": "reviewer-demo",
+  "review_mode": "abductive_candidates",
+  "project_state_file": "../../benchmarks/sanitized_reviewer_walkthrough_2026_07_22/analysis/project_state.json",
+  "project_state_sha256": "0b37040de8fc8d51c5b8e518e448af5f720f751ed8408defd7ccbdd60b4db964",
+  "capture": {
+    "browser": "Google Chrome",
+    "browser_version": "150.0.7871.130",
+    "mode": "headless=new",
+    "device_scale_factor": 1,
+    "requested_window": "1440x1400",
+    "captured_viewport": "1424x1305",
+    "activation": "Chrome DevTools Protocol button click"
+  },
+  "visible_checks": [
+    "Reviewer Demo: Shift Coordination",
+    "Abductive Candidates",
+    "2 candidates",
+    "Treat every candidate as a provisional hypothesis, not causal proof.",
+    "patterns: pattern:reviewer_demo:consensus_code:C_VISIBILITY",
+    "Mechanism",
+    "Rival explanations",
+    "Observable implications",
+    "Evidence gaps",
+    "Approve",
+    "Reject",
+    "Modify"
+  ],
+  "caveats": [
+    "This is a real local browser render backed by hand-authored synthetic fixture state.",
+    "The image demonstrates browser workflow and presentation only; it is not candidate-quality, causal, process-tracing, model-quality, privacy, expert-validity, timing/cost, methodological-validity, representativeness, parity, superiority, or SOTA evidence.",
+    "Browser rendering can vary across versions and platforms; the committed PNG, not pixel-identical recapture, is the hash-bound artifact."
+  ]
+}

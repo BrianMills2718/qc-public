@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "plan": 317,
+  "date": "2026-07-23",
+  "decision": "invalid",
+  "independent_signoff": "SIGNED-OFF",
+  "failure_boundary": "publication_direct_quotation_guard",
+  "model": "openrouter/openai/gpt-5-mini",
+  "configured_timeout_seconds": 240,
+  "configured_num_retries": 0,
+  "configured_max_output_tokens": 6000,
+  "physical_attempt_start_count": 1,
+  "second_attempt_start_count": 0,
+  "successful_call_count": 1,
+  "retry_count": 0,
+  "cost_usd": 0.05248175,
+  "prompt_tokens": 175399,
+  "completion_tokens": 4316,
+  "reasoning_tokens": 1728,
+  "total_tokens": 179715,
+  "publication_count": 0,
+  "outcome_readout_count": 0,
+  "input_state_unchanged": true,
+  "single_quotation_trigger_count": 2,
+  "trigger_fields": [
+    "cross_cutting_patterns[1]",
+    "actionable_recommendations[5].title"
+  ]
+}

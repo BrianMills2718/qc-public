@@ -1,0 +1,9 @@
+{
+  "backlinks": "wiki/_backlinks.json",
+  "backup": null,
+  "catalog": "wiki/_catalog.md",
+  "event": ".wiki/events/20260901T091206161905Z-45a9581f.json",
+  "reverse_manifest": ".wiki/state/reverse-manifest.json",
+  "sources": "wiki/_sources.md"
+}
+

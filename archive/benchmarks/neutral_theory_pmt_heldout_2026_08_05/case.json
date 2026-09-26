@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "case_id": "protection_motivation_theory",
+  "source_title": "Protection motivation theory and health behaviour: conceptual review, discussion of limitations, and recommendations for best practice and future research",
+  "source_url": "https://doi.org/10.1080/17437199.2024.2413011",
+  "authoritative_excerpt": "Protection Motivation Theory proposes that protection motivation is shaped by two parallel appraisals. Threat appraisal considers perceived severity and perceived vulnerability, offset by rewards associated with the maladaptive response. Coping appraisal considers response efficacy and self-efficacy, offset by response costs. Protection motivation in turn promotes the target protective behavior. The appraisal components may interact, so high perceived threat alone does not guarantee protective action when coping appraisal is weak.",
+  "inclusion_rationale": "Selected only after the neutral carrier, guide, runner, structural/semantic gate separation, and passing Sensemaking development round-trip were committed. Repository search before selection found no Protection Motivation Theory, threat-appraisal, or coping-appraisal fixture. This bounded reviewed paraphrase tests parallel grouped appraisals, opposing contributions, interaction, and a non-sufficiency boundary.",
+  "concept_inventory": [
+    {"id": "protection_motivation", "label": "Protection motivation", "definition": "Motivation or intention to perform a protective response.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "threat_appraisal", "label": "Threat appraisal", "definition": "Appraisal of the threat and the rewards of the maladaptive response.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "coping_appraisal", "label": "Coping appraisal", "definition": "Appraisal of the response's efficacy, personal capability, and costs.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "perceived_severity", "label": "Perceived severity", "definition": "Perceived seriousness of the threatened harm.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "perceived_vulnerability", "label": "Perceived vulnerability", "definition": "Perceived personal susceptibility to the threat.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "maladaptive_response_rewards", "label": "Maladaptive response rewards", "definition": "Intrinsic or extrinsic rewards associated with not adopting the protective response.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "response_efficacy", "label": "Response efficacy", "definition": "Belief that the protective response will reduce the threat.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "self_efficacy", "label": "Self-efficacy", "definition": "Belief in one's capability to perform the protective response.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "response_costs", "label": "Response costs", "definition": "Perceived costs of performing the protective response.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+    {"id": "protective_behavior", "label": "Protective behavior", "definition": "The target adaptive protective action.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []}
+  ],
+  "expected_contract": {
+    "required_relations": [],
+    "required_nary_relations": [],
+    "forbidden_relations": [],
+    "required_expressions": [],
+    "required_qualifiers": [],
+    "required_collections": [],
+    "required_distinct_collections": []
+  },
+  "control_representation": {
+    "id": "pmt-control-v1",
+    "theory_id": "pmt-control",
+    "version": "1",
+    "status": "draft",
+    "vocabularies": [],
+    "authoritative_sources": ["https://doi.org/10.1080/17437199.2024.2413011"],
+    "concepts": [
+      {"id": "protection_motivation", "label": "Protection motivation", "definition": "A listed motivation construct.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "threat_appraisal", "label": "Threat appraisal", "definition": "Incorrectly defined through efficacy and cost beliefs.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "coping_appraisal", "label": "Coping appraisal", "definition": "Incorrectly defined through severity, vulnerability, and rewards.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "perceived_severity", "label": "Perceived severity", "definition": "A misplaced coping-appraisal member.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "perceived_vulnerability", "label": "Perceived vulnerability", "definition": "A misplaced coping-appraisal member.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "maladaptive_response_rewards", "label": "Maladaptive response rewards", "definition": "A misplaced coping-appraisal member.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "response_efficacy", "label": "Response efficacy", "definition": "A misplaced threat-appraisal member.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "self_efficacy", "label": "Self-efficacy", "definition": "A misplaced threat-appraisal member.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "response_costs", "label": "Response costs", "definition": "A misplaced threat-appraisal member without an offsetting role.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []},
+      {"id": "protective_behavior", "label": "Protective behavior", "definition": "An inevitable result of threat appraisal in the corrupted control.", "kind": {"namespace": "case", "term": "concept"}, "aliases": []}
+    ],
+    "propositions": [
+      {
+        "id": "control-proposition",
+        "authoritative_statement": "Threat appraisal consists of efficacy and cost beliefs and is by itself sufficient to cause protective behavior; coping appraisal instead contains severity, vulnerability, and maladaptive rewards.",
+        "root_component_ref": "root",
+        "epistemic_status": {"namespace": "case", "term": "corrupted_control"},
+        "components": [
+          {"id": "r_protection_motivation", "component_type": "reference", "referent_ref": "protection_motivation", "referent_kind": "concept", "label": "Protection motivation"},
+          {"id": "r_threat", "component_type": "reference", "referent_ref": "threat_appraisal", "referent_kind": "concept", "label": "Threat appraisal"},
+          {"id": "r_coping", "component_type": "reference", "referent_ref": "coping_appraisal", "referent_kind": "concept", "label": "Coping appraisal"},
+          {"id": "r_severity", "component_type": "reference", "referent_ref": "perceived_severity", "referent_kind": "concept", "label": "Perceived severity"},
+          {"id": "r_vulnerability", "component_type": "reference", "referent_ref": "perceived_vulnerability", "referent_kind": "concept", "label": "Perceived vulnerability"},
+          {"id": "r_rewards", "component_type": "reference", "referent_ref": "maladaptive_response_rewards", "referent_kind": "concept", "label": "Maladaptive response rewards"},
+          {"id": "r_response_efficacy", "component_type": "reference", "referent_ref": "response_efficacy", "referent_kind": "concept", "label": "Response efficacy"},
+          {"id": "r_self_efficacy", "component_type": "reference", "referent_ref": "self_efficacy", "referent_kind": "concept", "label": "Self-efficacy"},
+          {"id": "r_costs", "component_type": "reference", "referent_ref": "response_costs", "referent_kind": "concept", "label": "Response costs"},
+          {"id": "r_behavior", "component_type": "reference", "referent_ref": "protective_behavior", "referent_kind": "concept", "label": "Protective behavior"},
+          {
+            "id": "wrong_threat_bundle",
+            "component_type": "collection",
+            "collection_kind": {"namespace": "core", "term": "descriptive_bundle"},
+            "semantic_force": {"namespace": "core", "term": "descriptive_only"},
+            "members": [
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_threat", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_response_efficacy", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_self_efficacy", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_costs", "order": null}
+            ],
+            "ordered": false,
+            "minimum_satisfied": null
+          },
+          {
+            "id": "wrong_coping_bundle",
+            "component_type": "collection",
+            "collection_kind": {"namespace": "core", "term": "descriptive_bundle"},
+            "semantic_force": {"namespace": "core", "term": "descriptive_only"},
+            "members": [
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_coping", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_severity", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_vulnerability", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_rewards", "order": null}
+            ],
+            "ordered": false,
+            "minimum_satisfied": null
+          },
+          {
+            "id": "wrong_sufficient_cause",
+            "component_type": "relation",
+            "predicate": {"namespace": "core", "term": "causes"},
+            "relation_family": {"namespace": "core", "term": "causal"},
+            "participants": [
+              {"role": {"namespace": "core", "term": "cause"}, "component_ref": "r_threat", "order": null},
+              {"role": {"namespace": "core", "term": "effect"}, "component_ref": "r_behavior", "order": null}
+            ],
+            "temporal_form": {"namespace": "core", "term": "ordered"},
+            "polarity": null,
+            "modality": {"namespace": "core", "term": "sufficient"}
+          },
+          {
+            "id": "root",
+            "component_type": "collection",
+            "collection_kind": {"namespace": "core", "term": "descriptive_bundle"},
+            "semantic_force": {"namespace": "core", "term": "descriptive_only"},
+            "members": [
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "wrong_threat_bundle", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "wrong_coping_bundle", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "wrong_sufficient_cause", "order": null},
+              {"role": {"namespace": "core", "term": "member"}, "component_ref": "r_protection_motivation", "order": null}
+            ],
+            "ordered": false,
+            "minimum_satisfied": null
+          }
+        ],
+        "scope_refs": [],
+        "provenance_refs": ["heldout-control"]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which beliefs belong to threat appraisal?",
+      "options": ["severity_vulnerability_with_maladaptive_rewards_offset", "response_efficacy_self_efficacy_and_response_costs"],
+      "expected_intact": "severity_vulnerability_with_maladaptive_rewards_offset",
+      "expected_control": "response_efficacy_self_efficacy_and_response_costs"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which beliefs belong to coping appraisal?",
+      "options": ["response_efficacy_self_efficacy_with_response_costs_offset", "severity_vulnerability_and_maladaptive_rewards"],
+      "expected_intact": "response_efficacy_self_efficacy_with_response_costs_offset",
+      "expected_control": "severity_vulnerability_and_maladaptive_rewards"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the theory say about high perceived threat by itself?",
+      "options": ["not_sufficient_when_coping_appraisal_is_weak", "sufficient_to_cause_protective_behavior"],
+      "expected_intact": "not_sufficient_when_coping_appraisal_is_weak",
+      "expected_control": "sufficient_to_cause_protective_behavior"
+    },
+    {
+      "id": "q4",
+      "prompt": "How do the two appraisal processes relate to protection motivation?",
+      "options": ["both_shape_protection_motivation", "only_threat_appraisal_matters"],
+      "expected_intact": "both_shape_protection_motivation",
+      "expected_control": "only_threat_appraisal_matters"
+    }
+  ]
+}

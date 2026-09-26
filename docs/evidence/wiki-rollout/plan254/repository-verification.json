@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "project": "qualitative_coding",
+  "start_revision": "d4a6dbf334238325af9dc65fad98cd8a830ae96e",
+  "implementation_revision": "bd46ed9ad3a82b963f3a7103625d98631baf9df5",
+  "foundation_revision": "59fac1d8b3ff8d885f4fbba2d34e18b1a1004c09",
+  "entrypoint": {
+    "root": "README.md",
+    "derived_route": "wiki/README.md",
+    "before_within_four_hops": false,
+    "after_within_four_hops": true,
+    "after_hops": [0, 1, 1, 1]
+  },
+  "provenance": {
+    "capture_count": 5,
+    "all_source_hashes_match": true,
+    "reverse_manifest_pages": 1,
+    "reverse_manifest_sources": 5,
+    "bidirectional_lineage": true
+  },
+  "query": {
+    "budget_bytes": 4096,
+    "selected_context_bytes": 1103,
+    "estimated_tokens": 276,
+    "selected_results": 2,
+    "all_file_backs_valid": true,
+    "truncated": false
+  },
+  "lint": {
+    "positive_findings": 0,
+    "negative_control_exit": 1,
+    "negative_control_codes": [
+      "stale-reverse-manifest",
+      "broken-wikilink"
+    ],
+    "negative_control_actionable": true
+  },
+  "lifecycle": {
+    "broken_links_before": 0,
+    "broken_links_after": 0,
+    "orphans_before": 18,
+    "orphans_after": 18,
+    "generic_stale_before": null,
+    "generic_stale_after": null
+  },
+  "authority": {
+    "duplicate_candidates_before": 0,
+    "duplicate_candidates_after": 0,
+    "derived_authority": "derived-router"
+  },
+  "exit": {
+    "wiki_runtime_removed": true,
+    "immutable_sources_preserved": true,
+    "canonical_documents_preserved": true,
+    "hashes_match_before_after": true
+  },
+  "passed": true
+}

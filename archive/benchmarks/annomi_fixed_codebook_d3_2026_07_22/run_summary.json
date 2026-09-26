@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.annomi_fixed_codebook_d3_aggregate_summary",
+  "generated_at": "2026-07-22T13:46:54.737581Z",
+  "dataset": {
+    "name": "AnnoMI ten-rater dialogues",
+    "split": "public_comparator",
+    "document_count": 7,
+    "segment_count": 428,
+    "code_count": 7,
+    "corpus_sha256": "45923c11cb8cd4b87f8f0b5330da70c737db764a1cdf1ef6fd2c4bc02316b4cf",
+    "codebook_sha256": "910abd1f530e20567c4ea2d30b5b5dd51bfff2ebb95976bcb7e47e32086ebf03",
+    "source_manifest_file_sha256": "80c9484d53a58e24e79f9977138d52f45afa75320c12b35a181322e4e9a86108",
+    "d3_gold_file_sha256": "c2c4ba578f177742f9b1077b4b6dae24c145e4322bde2ffc170680b88439b0d8"
+  },
+  "run": {
+    "model_name": "deepseek/deepseek-chat",
+    "trace_id": "qualitative_coding/d3-fixed-codebook/annomi-deepseek-2026-07-22-v1",
+    "batch_size": 24,
+    "batch_count": 18,
+    "prediction_count": 428,
+    "prompt_set_sha256": "a198a745c600be9bbe29e404eb1f91aa167a327b154a577b3586273f9372aeff",
+    "predictions_file_sha256": "3f71134b93d043e07ebc10e6d32e42bbba0609b58d90b0d3998c03ee3ec731e9",
+    "protocol_file_sha256": "f810d8369d73ce2a43a47a0dd6fd8bc15ec53ca894af32df1800126917a9020d",
+    "run_report_file_sha256": "c9588aaf091ea3fbf3c5b72065e758727d84d45fa1fa422ca172dcc013cdf5b3",
+    "scorecard_file_sha256": "20d278ee0a9e0c0956b0c3648fdaa6e02603d343178e07ead52136340b99da28",
+    "package_validation_status": "pass",
+    "comparison_preflight_status": "pass"
+  },
+  "exact_anchor_metrics": {
+    "gold_count": 428,
+    "predicted_count": 428,
+    "true_positives": 346,
+    "false_positives": 82,
+    "false_negatives": 82,
+    "recall": 0.8084112149532711,
+    "precision": 0.8084112149532711,
+    "f1": 0.808411214953271,
+    "recall_wilson_95": {
+      "lower": 0.768448264578645,
+      "upper": 0.8428872026572973
+    },
+    "precision_wilson_95": {
+      "lower": 0.768448264578645,
+      "upper": 0.8428872026572973
+    }
+  },
+  "label_counts": {
+    "gold": {
+      "change": 40,
+      "neutral": 139,
+      "other": 62,
+      "question": 66,
+      "reflection": 44,
+      "sustain": 33,
+      "therapist_input": 44
+    },
+    "predicted": {
+      "change": 67,
+      "neutral": 121,
+      "other": 41,
+      "question": 68,
+      "reflection": 56,
+      "sustain": 24,
+      "therapist_input": 51
+    }
+  },
+  "observability": {
+    "call_count": 428,
+    "successful_calls": 428,
+    "errored_calls": 0,
+    "total_cost_usd": 0.0675004855,
+    "prompt_tokens": 179205,
+    "completion_tokens": 13328,
+    "total_tokens": 192533,
+    "summed_latency_s": 4089.845,
+    "mean_latency_s": 9.55571261682243,
+    "max_latency_s": 43.655,
+    "route_certification_note": "OpenRouter generation metadata remained unavailable for some successful calls; prediction and cost/latency observability rows were retained."
+  },
+  "publication_boundary": {
+    "committed": [
+      "aggregate counts",
+      "aggregate exact-anchor metrics",
+      "cost and latency aggregates",
+      "artifact hashes",
+      "claim caveats"
+    ],
+    "local_only": [
+      "dialogue corpus",
+      "per-utterance gold and predictions",
+      "model rationales",
+      "temporary project state",
+      "full scorecard"
+    ]
+  },
+  "caveats": [
+    "Public comparator; not held out and model-training contamination is not ruled out.",
+    "Human-performed demonstrations, not natural clinical sessions.",
+    "No D7, expert-parity, methodological-validity, superiority, or SOTA claim."
+  ]
+}

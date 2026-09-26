@@ -1,0 +1,12 @@
+{
+  "action": "rebuild",
+  "data": {
+    "backup": null,
+    "pages": 1,
+    "sources": 5
+  },
+  "id": "20260901T091104802471Z-e86b7186",
+  "message": "Rebuilt generated wiki navigation",
+  "schema_version": 1,
+  "timestamp": "2026-09-01T09:11:04.802Z"
+}

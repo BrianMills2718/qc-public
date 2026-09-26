@@ -1,0 +1,91 @@
+# Minimal governed-repo relationships graph scaffold.
+
+required_reading:
+  defaults:
+    - AGENTS.md
+
+governance: []
+
+# Doc-code couplings: when a `sources` file changes, the coupled `docs` should
+# be reconsidered.
+#
+# Current repo policy keeps these `soft: true` so they remain review prompts,
+# not merge blockers: "you touched invariant-bearing code; check the doc still
+# matches." This is intentional while the repo is still aligning policy,
+# cleanup, and default enforcement. A later hardening slice may selectively
+# promote some couplings to hard checks once the canonical/default workflow is
+# settled.
+#
+# Not vacuous: `make docs-check` (`--validate-config`) still verifies every doc
+# path here exists, so the configuration itself cannot silently rot.
+couplings:
+  - sources: ["qc_clean/core/grounding.py", "qc_clean/core/segmentation.py"]
+    docs: ["docs/METHODS_AND_THEORY.md", "docs/EVALUATION_HARNESS.md"]
+    description: "Grounding, source identity, segment coverage, and evaluation accounting must track this code"
+    soft: true
+  - sources: ["qc_clean/core/bench.py"]
+    docs: ["docs/EVALUATION_HARNESS.md"]
+    description: "Phase 0 scorecard implements harness D1/D2; keep the harness doc's 'implemented vs to-be-built' status honest"
+    soft: true
+  - sources: ["qc_clean/core/pipeline/stages/negative_case.py"]
+    docs: ["docs/METHODS_AND_THEORY.md"]
+    description: "Evidence challenge and non-retrieval boundaries depend on what this stage actually re-examines"
+    soft: true
+  - sources:
+      - "qc_cli.py"
+      - "qc_clean/core/cli/commands/project.py"
+      - "qc_clean/core/export/data_exporter.py"
+      - "tests/test_qdpx_export.py"
+      - "tests/test_project_commands.py"
+    docs: ["README.md", "AGENTS.md", "docs/CURRENT_STATE_AND_ROADMAP.md"]
+    description: "CLI/project export surfaces and QDPX interoperability claims must stay aligned"
+    soft: true
+  - sources: ["tests/test_e2e.py"]
+    docs: ["README.md", "AGENTS.md", "docs/CURRENT_STATE_AND_ROADMAP.md"]
+    description: "Live E2E flow list, provider key, and software-validation claims must track the actual live_llm suite"
+    soft: true
+  - sources:
+      - "qc_clean/core/pipeline/irr.py"
+      - "qc_clean/core/cli/commands/project.py"
+      - "qc_clean/core/export/data_exporter.py"
+      - "qc_mcp_server.py"
+      - "tests/test_irr.py"
+      - "tests/test_irr_application_level.py"
+      - "tests/test_mcp_server.py"
+      - "tests/test_e2e.py"
+      - "docs/HISTORICAL_EVIDENCE_LEDGER.md"
+    docs: ["docs/METHODS_AND_THEORY.md", "docs/EVALUATION_HARNESS.md", "AGENTS.md", "README.md", "docs/plans/AGENTS.md"]
+    description: "IRR implementation, CLI/export/MCP surfaces, denominator caveats, claim discipline, and roadmap must stay synchronized"
+    soft: true
+  - sources: ["Makefile"]
+    docs: ["README.md", "AGENTS.md"]
+    description: "Agent-facing command docs must match deterministic/live test target semantics"
+    soft: true
+  - sources:
+      - "hooks/pre-commit"
+      - "meta-process.yaml"
+      - "scripts/meta/check_reachability.py"
+      - "scripts/meta/repo_stats_block.py"
+    docs: ["docs/DOCUMENTATION_MAP.md"]
+    description: "Accretion-detector governance tooling (reachability ratchet, repo-stats counters, pre-commit wiring) must stay documented in the repo's doc map when its config or wiring changes"
+    soft: false
+
+architecture: []
+adrs: {}
+
+# Optional scoped file coverage policy.
+# - managed: files under managed include that are NOT explicitly registered
+#   in governance/couplings/architecture will trigger policy actions.
+# - unmanaged: files outside managed scope.
+#
+# Set managed.mode: hard-fail to require an explicit registration for every
+# managed file before edits are allowed. Set managed.mode: warn to log soft warnings
+# instead. Keep generated/large directories out of scope with managed.exclude.
+#
+# file_scope:
+#   managed:
+#     include: ["**"]
+#     exclude: [".venv/**", ".claude/**", "generated/**"]
+#     mode: warn
+#   unmanaged:
+#     mode: ignore

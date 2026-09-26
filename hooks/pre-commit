@@ -1,0 +1,72 @@
+#!/bin/bash
+# Pre-commit hook for qualitative_coding.
+#
+# Two accretion-detector/governance checks, both from
+# ACCRETION_DETECTOR_ROLLOUT_BRIEF.md in project-meta:
+#   1. Doc-code coupling gate (scripts/relationships.yaml)
+#   2. Module-reachability ratchet (meta-process.yaml quality.reachability)
+#
+# Both are hard-blocking by default. Each has a narrow, logged bypass.
+
+set -e
+
+REPO_ROOT=$(git rev-parse --show-toplevel)
+cd "$REPO_ROOT"
+
+# Helper: find a script at either scripts/ or scripts/meta/.
+# scripts/ is checked first: scripts/check_doc_coupling.py in this repo is a
+# deliberate compatibility wrapper delegating to scripts/meta/check_doc_coupling.py,
+# but scripts/meta/ could otherwise hold a stale self-installed copy that
+# silently shadows the canonical scripts/ entrypoint -- the find_script()
+# shadowing-bug class documented in ACCRETION_DETECTOR_ROLLOUT_BRIEF.md's
+# rollout notes. Checking scripts/ first avoids that class of bug.
+find_script() {
+    local name="$1"
+    if [[ -f "$REPO_ROOT/scripts/$name" ]]; then
+        echo "$REPO_ROOT/scripts/$name"
+    elif [[ -f "$REPO_ROOT/scripts/meta/$name" ]]; then
+        echo "$REPO_ROOT/scripts/meta/$name"
+    fi
+}
+
+echo "Running pre-commit governance checks..."
+
+# 1. Doc-coupling check
+DOC_COUPLING=$(find_script "check_doc_coupling.py")
+if [[ -n "$DOC_COUPLING" ]]; then
+    echo "Checking doc-code coupling..."
+    DOC_COUPLING_ARGS=(--staged --strict)
+    if [[ -f "$REPO_ROOT/.doc-coupling-acks" ]]; then
+        DOC_COUPLING_ARGS+=(--ack-file "$REPO_ROOT/.doc-coupling-acks")
+    fi
+    if ! python3 "$DOC_COUPLING" "${DOC_COUPLING_ARGS[@]}"; then
+        echo ""
+        echo "Doc-coupling finding detected."
+        echo "Run 'python3 $DOC_COUPLING --suggest' to see which docs to update."
+        echo "Or create .doc-coupling-acks with a reason for each unchanged authority."
+        echo ""
+        exit 1
+    fi
+fi
+
+# 2. Module-reachability ratchet. REACHABILITY_RATCHET=off is a named, logged
+# bypass -- see ACCRETION_DETECTOR_ROLLOUT_BRIEF.md section 10a.
+REACHABILITY=$(find_script "check_reachability.py")
+if [[ -n "$REACHABILITY" ]] && [[ "${REACHABILITY_RATCHET:-on}" != "off" ]]; then
+    echo "Checking module reachability..."
+    if ! python3 "$REACHABILITY" --project-root "$REPO_ROOT" --check; then
+        echo ""
+        echo "Reachability regression: a module became unreachable from every"
+        echo "declared entrypoint since the baseline."
+        echo "Wire it to an entrypoint, delete it, or add it to"
+        echo "quality.reachability.dynamic in meta-process.yaml with a comment"
+        echo "saying why it's only reached by string import."
+        echo "Bypass once with REACHABILITY_RATCHET=off git commit ... (logged, narrow)."
+        echo ""
+        exit 1
+    fi
+elif [[ -n "$REACHABILITY" ]]; then
+    echo "Reachability ratchet bypassed via REACHABILITY_RATCHET=off."
+fi
+
+echo "Pre-commit checks passed!"

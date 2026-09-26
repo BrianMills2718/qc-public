@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.open_science_target_only_plan303",
+  "plan": 303,
+  "document_count": 25,
+  "participant_target_count": 628,
+  "participant_atom_count": 630,
+  "interviewer_atom_count": 647,
+  "decision_counts": {
+    "coded": 469,
+    "no_code": 159
+  },
+  "application_count": 835,
+  "claim_count": 1070,
+  "verified_participant_claim_anchor_count": 62910,
+  "successful_call_count": 31,
+  "recorded_successful_cost_usd": 0.3697946,
+  "account_usage_delta_upper_bound_usd": 0.424798501,
+  "interrupted_invocation": {
+    "count": 1,
+    "timeout_attempt_count": 4,
+    "unmatched_started_attempt_count": 1,
+    "promoted_output": false
+  },
+  "finding_dispositions": {
+    "recovered_supported": 2,
+    "partial_supported": 3,
+    "missed_despite_available_evidence": 1,
+    "system_overreach_or_contradiction": 2
+  },
+  "synthesis_quotation_check": {
+    "quoted_snippet_count": 12,
+    "exact_source_match_count": 3,
+    "typography_normalized_source_match_count": 4,
+    "attribution_failure": true
+  },
+  "decision": "invalid",
+  "counterfactual_decision_without_attribution_failure": "continue-synthesis",
+  "independent_signoff": "SIGNED-OFF",
+  "claim_boundary": {
+    "complete_selected_corpus": true,
+    "causal_preprocessing_benefit": false,
+    "heldout": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "default_change": false,
+    "sota": false
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.scifact_d7_document_first_confirmation_summary",
+  "protocol_id": "scifact-d7-document-first-confirmation-top5-v1",
+  "inputs": {
+    "project_id": "scifact-d7-public-comparator-v1",
+    "project_state_sha256": "fefe8b87e8ac55c00d7933e1ef4f676a973b0a3091fe7ce048a4c74fd30652ce",
+    "corpus_sha256": "d166c06ad8fa1e9f01c5a1ae2e6123f775e362ee5191b7e27786bf8a313362d2",
+    "gold_file_sha256": "73730d9607d89ec07fd1c62416d92feab6d80b89963c700f0d1eb8674f8985cd",
+    "gold_anchor_count": 131,
+    "target_claim_count": 64,
+    "candidates_per_claim": 5,
+    "max_budget": 0.0
+  },
+  "prediction_sha256": {
+    "lexical_bm25": "13a64c37d3cb4325ae263b4a496f795109c1d8061f4d22550ae282517a4136f0",
+    "lexical_bm25_document_first": "71651ecc9f4699cbada7383460536aad0f4fbeb38b9f653f91838b15e7ef43ff"
+  },
+  "results": {
+    "lexical_bm25": {
+      "true_positives": 29,
+      "false_positives": 291,
+      "false_negatives": 102,
+      "recall": 0.22137404580152673,
+      "precision": 0.090625,
+      "f1": 0.1286031042128603,
+      "exact_hit_claims": 24,
+      "gold_document_only_claims": 17,
+      "no_gold_document_claims": 23
+    },
+    "lexical_bm25_document_first": {
+      "true_positives": 41,
+      "false_positives": 279,
+      "false_negatives": 90,
+      "recall": 0.31297709923664124,
+      "precision": 0.128125,
+      "f1": 0.1818181818181818,
+      "exact_hit_claims": 33,
+      "gold_document_only_claims": 17,
+      "no_gold_document_claims": 14
+    }
+  },
+  "decision": {
+    "status": "nominated_for_separate_default_promotion_review",
+    "all_metric_criteria_passed": true,
+    "no_gold_document_guard_passed": true,
+    "default_changed": false
+  },
+  "verification": {
+    "protocol_sha256": "632c7f1b62a6d70ce27409470b10d1cce78549e255d4cecf19fb0b85ac178168",
+    "comparison_report_sha256": "924be42fc3b478866c3d85de6693d699bf5fe76ad8129304d6562cc8175397ba",
+    "localization_sha256": "8699c8a763dcd23ef78b877fec15321707a0eb98d39f369ade0ea333c69e72ac",
+    "artifact_manifest_sha256": "b74d33a6e0a1264e09525d01ec68fe29bccbdf3a6c9966bc3f0760dd91368471",
+    "prediction_package_valid": true,
+    "protocol_preflight_passed": true,
+    "artifact_verified": true,
+    "prediction_rerun_byte_identical": true,
+    "localization_rerun_byte_identical": true
+  },
+  "cost": {
+    "network_calls": 0,
+    "embedding_calls": 0,
+    "llm_calls": 0,
+    "paid_api_cost_usd": 0.0
+  },
+  "claims": {
+    "held_out": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

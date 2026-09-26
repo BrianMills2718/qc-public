@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "invalid_run",
+  "reason": "The first encoder completed, but the runner failed while serializing the llm_client LLMCallResult receipt before retaining its structured output. The concurrent second encoder was cancelled. No reviewer calls ran and no result was scored.",
+  "failed_boundary": "runner_receipt_serialization",
+  "completed_calls": 1,
+  "trace_id": "qualitative_coding/plan347/theory-roundtrip-v1/encoder-a",
+  "logical_call_id": "llmcall_e64dd4c910ed4a96813e9e5efdb963f1",
+  "model": "codex/gpt-5.6-terra",
+  "billing_mode": "subscription_included",
+  "marginal_cost": 0.0,
+  "observed_total_tokens": 17530,
+  "disposition": "Excluded under the frozen invalid-run rule. A fresh v2 trace and protocol must be used after the receipt adapter is fixed."
+}

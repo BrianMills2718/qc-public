@@ -1,0 +1,451 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G1-U1",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G1",
+      "design_revision": "2026-07-29-aw343-g1-v2",
+      "spec_revision": "2026-07-29-aw343-g1-u1-v1",
+      "title": "Provider-free RQ1 report walking skeleton",
+      "class": "implementation",
+      "objective": "Prove the report contracts, source resolution, package custody, API, HTML, and Markdown path with the canonical RQ1 fixture before any provider call.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": [
+          "Typed report proposal/package/read contracts and role rules",
+          "Provider-free canonical RQ1 fixture and negative controls",
+          "Public package manifest/load projection",
+          "Direct partial-report HTML, JSON, and Markdown routes"
+        ],
+        "excluded": [
+          "Provider calls or generated Open Science report content",
+          "Default walkthrough promotion",
+          "RQ2-RQ3, knowledge graph, deployment"
+        ]
+      },
+      "inputs": [
+        {"kind": "bounded_design", "id": "AW-343-G1", "revision": "2026-07-29-aw343-g1-v2"},
+        {"kind": "repository", "id": "qualitative_coding", "revision": "6b85177"}
+      ],
+      "outputs": [
+        "Provider-free ResearchReportPackage and ResearchReportRead seam",
+        "Direct browser-rendered RQ1 fixture with exact evidence step-down",
+        "Focused positive and negative contract/API/UI tests"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/core/research_report.py", "repository": "qualitative_coding", "access": "exclusive", "coordination_key": "aw343-report"},
+        {"kind": "repository_path", "target": "qc_clean/core/public_demo.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report"},
+        {"kind": "repository_path", "target": "qc_clean/plugins/api/api_server.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report"},
+        {"kind": "repository_path", "target": "qc_clean/plugins/api/public_demo_ui.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report"},
+        {"kind": "repository_path", "target": "tests/test_research_report.py", "repository": "qualitative_coding", "access": "exclusive", "coordination_key": "aw343-report"},
+        {"kind": "repository_path", "target": "tests/test_public_demo.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report"}
+      ],
+      "acceptance": [
+        {"id": "U1-A1", "criterion": "A valid RQ1 fixture projects through package, API, HTML, and Markdown with identical block order and exact evidence links.", "evidence_required": ["Focused contract test", "Focused API/UI test"], "negative_control": "Unknown or wrong-kind reference rejects the whole report."},
+        {"id": "U1-A2", "criterion": "Every report role enforces its design reference rule and complete coverage cannot be claimed by a partial package.", "evidence_required": ["Both-sign role-rule tests"], "negative_control": "Single-case comparison, relationship-only evidence, unsupported qualification, and incomplete complete-package fixtures fail."},
+        {"id": "U1-A3", "criterion": "State, goal, audit, profile, source-span, quote, and manifest drift fail before partial rendering.", "evidence_required": ["Hash/source corruption tests"], "negative_control": "A corrupt report cannot silently fall back to the legacy write-up."},
+        {"id": "U1-A4", "criterion": "Legacy public examples without reports retain their current routes and report availability is false.", "evidence_required": ["Compatibility regression test"], "negative_control": "No report link is shown for an unavailable report."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "accepted",
+      "record_version": 2
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G1-U2",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G1",
+      "design_revision": "2026-07-29-aw343-g1-v2",
+      "spec_revision": "2026-07-29-aw343-g1-u2-v1",
+      "title": "Generate and present the first real RQ1 report",
+      "class": "integration",
+      "objective": "Run one bounded schema-valid RQ1 generation over the frozen compact catalog, install the valid partial package, and present G1-CP1 for user review.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": ["One zero-retry RQ1 model call", "Exact trace and observed cost", "Partial Open Science report package", "G1-CP1 direct browser checkpoint"],
+        "excluded": ["Prompt/model comparison campaign", "RQ1 polish beyond checkpoint defects", "RQ2-RQ3", "Walkthrough promotion"]
+      },
+      "inputs": [
+        {"kind": "work_unit", "id": "AW343-G1-U1", "revision": "2026-07-29-aw343-g1-u1-v1"},
+        {"kind": "public_example", "id": "open-science-goal-aware", "revision": "01dd21e"}
+      ],
+      "outputs": ["Validated real partial ResearchReportPackage", "Retained exact LLM trace/cost record", "Direct G1-CP1 review URL and brief"],
+      "dependencies": [
+        {"unit_id": "AW343-G1-U1", "type": "hard", "gate": {"type": "unit_status", "required_status": "accepted"}, "rationale": "Paid semantic generation must consume the verified fail-closed report seam."}
+      ],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/core/research_report.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report"},
+        {"kind": "data", "target": "public_demo_assets/open_science/research_report.json", "access": "exclusive", "coordination_key": "aw343-report"},
+        {"kind": "external_system", "target": "configured LLM provider", "access": "write", "coordination_key": "aw343-report-generation"},
+        {"kind": "route", "target": "/public/example/report", "access": "write", "coordination_key": "aw343-report"}
+      ],
+      "acceptance": [
+        {"id": "U2-A1", "criterion": "One zero-retry call returns a structurally valid RQ1 proposal whose answer, case variation, qualification/negative case, and relationship blocks satisfy the role rules.", "evidence_required": ["Exact full trace", "Validated package"], "negative_control": "Any invalid response stops without package mutation or fallback model."},
+        {"id": "U2-A2", "criterion": "Every displayed block reaches complete source evidence and the partial state is unmistakable.", "evidence_required": ["Desktop and narrow-mobile browser walkthrough", "Source-link checks"], "negative_control": "The partial report is absent from the default complete-report walkthrough step."},
+        {"id": "U2-A3", "criterion": "G1-CP1 is presented with a direct link and explicit review brief.", "evidence_required": ["Checkpoint handoff recorded in active plan"], "negative_control": "Silence is not recorded as acceptance."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "changes_requested",
+      "record_version": 6
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G1-U2S",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G1",
+      "design_revision": "2026-07-29-aw343-g1-v2",
+      "spec_revision": "2026-07-29-aw343-g1-u2s-v1",
+      "title": "Correct the participant-evidence source boundary",
+      "class": "correction",
+      "objective": "Separate participant responses from interviewer prompts, retain only participant-grounded semantic evidence, and rebuild every dependent public artifact before report expansion.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": [
+          "Numbered and inline-markup speaker-boundary parsing",
+          "Explicit target-speaker evidence projection with exact-span custody",
+          "Dependent claim, pattern, profile, evidence-audit, report, and manifest regeneration or invalidation",
+          "Corrected public checkpoint with complete participant quotes and interviewer context"
+        ],
+        "excluded": [
+          "Recoding when retained semantic emphasis already identifies participant evidence",
+          "String-based semantic role inference",
+          "RQ2-RQ3 report expansion",
+          "Knowledge-graph or manuscript features"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "work_unit",
+          "id": "AW343-G1-U2",
+          "revision": "2026-07-29-aw343-g1-u2-v1"
+        },
+        {
+          "kind": "stakeholder_review",
+          "id": "G1-CP1R-source-role-audit",
+          "revision": "2026-07-29"
+        }
+      ],
+      "outputs": [
+        "Reusable fail-closed source-role projection",
+        "Corrected hash-bound Open Science public package",
+        "Source-role accounting record and browser-reviewable checkpoint"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "AW343-G1-U2",
+          "type": "correction",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "changes_requested"
+          },
+          "rationale": "The real report review exposed interviewer prompts being counted as respondent evidence."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "target": "qc_clean/core/source_roles.py",
+          "repository": "qualitative_coding",
+          "access": "exclusive",
+          "coordination_key": "aw343-source-role"
+        },
+        {
+          "kind": "data",
+          "target": "public_demo_assets/open_science",
+          "access": "exclusive",
+          "coordination_key": "aw343-source-role"
+        },
+        {
+          "kind": "route",
+          "target": "/public/example",
+          "access": "write",
+          "coordination_key": "aw343-source-role"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "U2S-A1",
+          "criterion": "Every numbered participant label is a structural boundary and every retained application is anchored to exactly one complete configured participant turn.",
+          "evidence_required": ["Parser and projection tests", "Complete 25-document projection audit"],
+          "negative_control": "Missing policy, missing emphasis, unknown speaker, unmapped emphasis, or multi-turn target evidence fails loudly."
+        },
+        {
+          "id": "U2S-A2",
+          "criterion": "Interviewer-only applications are absent from primary analysis, mixed applications retain only participant emphasis, and interviewer turns remain available as context.",
+          "evidence_required": ["Exact retained/excluded/mixed accounting", "Representative source-step-down browser check"],
+          "negative_control": "No interviewer prompt may contribute to participant occurrence counts or support labels."
+        },
+        {
+          "id": "U2S-A3",
+          "criterion": "Every hash-bound downstream artifact is rebuilt against the corrected state or made explicitly unavailable; no stale reference or digest is installed.",
+          "evidence_required": ["Manifest verification", "Reference-integrity tests", "Full public browser walkthrough"],
+          "negative_control": "The installer rejects any old audit, profile, report, comparison, or derived package bound to the prior state."
+        },
+        {
+          "id": "U2S-A4",
+          "criterion": "The corrected report remains partial RQ1 and is reviewed before RQ1 completion work resumes.",
+          "evidence_required": ["Direct checkpoint URL and review brief"],
+          "negative_control": "RQ1 polish and RQ2-RQ3 remain blocked until the corrected checkpoint is accepted."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "status": "accepted",
+      "record_version": 3
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G1-U3",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G1",
+      "design_revision": "2026-07-29-aw343-g1-v2",
+      "spec_revision": "2026-07-29-aw343-g1-u3-v1",
+      "title": "Finish the RQ1 report experience",
+      "class": "implementation",
+      "objective": "Apply accepted G1-CP1 direction to the reusable report presentation and present the complete RQ1 vertical as G1-CP2.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": ["Accepted RQ1 revisions", "Final RQ1 hierarchy/navigation/tooltips", "Responsive/keyboard/print behavior", "G1-CP2"],
+        "excluded": ["RQ2-RQ3 generation", "Knowledge graph", "Walkthrough promotion"]
+      },
+      "inputs": [{"kind": "work_unit", "id": "AW343-G1-U2S", "revision": "2026-07-29-aw343-g1-u2s-v1"}],
+      "outputs": ["Accepted reusable RQ1 report shape", "G1-CP2 browser checkpoint"],
+      "dependencies": [
+        {"unit_id": "AW343-G1-U2S", "type": "hard", "gate": {"type": "unit_status", "required_status": "accepted"}, "rationale": "Presentation changes must follow acceptance of the corrected participant-evidence checkpoint."}
+      ],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/plugins/api/public_demo_ui.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report"},
+        {"kind": "route", "target": "/public/example/report", "access": "write", "coordination_key": "aw343-report"}
+      ],
+      "acceptance": [
+        {"id": "U3-A1", "criterion": "The accepted RQ1 content is scannable, consistently emphasized, navigable, source-steppable, responsive, keyboard usable, and equivalent in Markdown/print.", "evidence_required": ["Focused UI tests", "Desktop/mobile/keyboard/print walkthrough"], "negative_control": "No wall-of-text, all-bold, overflow, inconsistent-navigation, or context-loss regression."},
+        {"id": "U3-A2", "criterion": "G1-CP2 is explicitly accepted before complete-report expansion.", "evidence_required": ["Checkpoint disposition in active plan"], "negative_control": "RQ2-RQ3 work remains blocked while G1-CP2 is pending."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "accepted",
+      "record_version": 2
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G1-U4",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G1",
+      "design_revision": "2026-07-29-aw343-g1-v2",
+      "spec_revision": "2026-07-29-aw343-g1-u4-v1",
+      "title": "Complete the RQ1-RQ3 report draft",
+      "class": "integration",
+      "objective": "Extend the accepted RQ1 contract to every frozen research question and present the complete review-ready report as G1-CP3 before walkthrough promotion.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": ["RQ2-RQ3 generation", "Complete report coverage", "Shared HTML/JSON/Markdown/print projection", "G1-CP3"],
+        "excluded": ["Canonical deployment/promotion", "G1-CP4", "Knowledge graph", "Semantic critic"]
+      },
+      "inputs": [{"kind": "work_unit", "id": "AW343-G1-U3", "revision": "2026-07-29-aw343-g1-u3-v1"}],
+      "outputs": ["Complete review-ready ResearchReportPackage", "G1-CP3 browser checkpoint"],
+      "dependencies": [
+        {"unit_id": "AW343-G1-U3", "type": "hard", "gate": {"type": "unit_status", "required_status": "accepted"}, "rationale": "The full report must reuse the user-accepted RQ1 semantic and display shape."}
+      ],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/core/research_report.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report"},
+        {"kind": "data", "target": "public_demo_assets/open_science/research_report.json", "access": "exclusive", "coordination_key": "aw343-report"},
+        {"kind": "route", "target": "/public/example/report", "access": "write", "coordination_key": "aw343-report"}
+      ],
+      "acceptance": [
+        {"id": "U4-A1", "criterion": "The complete package covers every frozen RQ exactly once in order and preserves all role, source, and format-parity rules.", "evidence_required": ["Complete-package contract tests", "Full report browser/export verification"], "negative_control": "Missing, duplicate, reordered, or unbound RQ content rejects the package."},
+        {"id": "U4-A2", "criterion": "G1-CP3 is presented and accepted before any canonical walkthrough promotion or deployment unit is designed.", "evidence_required": ["Checkpoint disposition in active plan"], "negative_control": "The default walkthrough remains unchanged while review is pending."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "accepted",
+      "record_version": 2
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G1-U5",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G1",
+      "design_revision": "2026-07-29-aw343-g1-v2",
+      "spec_revision": "2026-07-30-aw343-g1-u5-v1",
+      "title": "Promote the accepted report into the canonical walkthrough",
+      "class": "integration",
+      "objective": "Make the accepted complete report the main narrative step between research context and analytic drilldowns, deploy the exact revision, and present G1-CP4 for observation.",
+      "profile": "small",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": ["Ordered overview, research, report, and evidence navigation", "Retained code, case, finding, insight, and graph drilldowns", "Provider-free browser regression", "Canonical Mac mini deployment", "G1-CP4"],
+        "excluded": ["Regenerating the stale Plan #339 comparison", "G2 knowledge-view semantics", "G3 manuscript generation", "New provider calls"]
+      },
+      "inputs": [{"kind": "work_unit", "id": "AW343-G1-U4", "revision": "2026-07-29-aw343-g1-u4-v1"}],
+      "outputs": ["Canonical overview-to-report-to-evidence walkthrough", "Deployment and rollback evidence", "G1-CP4 browser checkpoint"],
+      "dependencies": [
+        {"unit_id": "AW343-G1-U4", "type": "hard", "gate": {"type": "unit_status", "required_status": "accepted"}, "rationale": "Only the explicitly accepted complete report may replace the preview path in the default walkthrough."}
+      ],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/plugins/api/public_demo_ui.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-report-promotion"},
+        {"kind": "route", "target": "/public/example", "access": "write", "coordination_key": "aw343-report-promotion"},
+        {"kind": "route", "target": "/public/example/report", "access": "write", "coordination_key": "aw343-report-promotion"},
+        {"kind": "deployment_target", "target": "qc-public-demo", "access": "exclusive", "coordination_key": "aw343-report-promotion"}
+      ],
+      "acceptance": [
+        {"id": "U5-A1", "criterion": "The displayed review order and every Previous/Next control follow research context to complete report to code/evidence and then retain the established drilldowns.", "evidence_required": ["Focused navigation contract tests", "Desktop browser screenshots and task journey"], "negative_control": "No partial preview card, duplicate report step, skipped report, or mismatched overview/navigation order."},
+        {"id": "U5-A2", "criterion": "The exact promoted revision passes package, API, browser-console, source-link, export-parity, excluded-route, and rollback checks on the canonical public URL.", "evidence_required": ["Provider-free public browser suite", "Healthy canonical container and stopped rollback receipt"], "negative_control": "A local pass, image build, or HTTP 200 alone does not establish canonical promotion."},
+        {"id": "U5-A3", "criterion": "G1-CP4 is explicitly observed before the G1 report outcome is called complete.", "evidence_required": ["Stakeholder checkpoint disposition in active plan"], "negative_control": "Deployment without stakeholder observation remains in progress."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "accepted",
+      "record_version": 2
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G2-U1",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G2",
+      "design_revision": "2026-07-29-aw343-g2-v1",
+      "spec_revision": "2026-07-30-aw343-g2-u1-v1",
+      "title": "Source-audit the existing analytic relationships",
+      "class": "implementation",
+      "objective": "Classify the complete endpoint passage pool for every existing analytic relationship and attach one source-bound, hash-verified audit package without altering the frozen analysis state.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": ["Typed relationship evidence-audit contract", "Complete endpoint candidate pools", "Supporting, qualifying, contradictory, and unrelated dispositions", "Exact source and trace custody", "Public package attachment"],
+        "excluded": ["Relationship rediscovery", "Graph rendering", "Case-profile regeneration", "Frozen ProjectState mutation", "Manuscript generation"]
+      },
+      "inputs": [{"kind": "work_unit", "id": "AW343-G1-U5", "revision": "2026-07-30-aw343-g1-u5-v1"}],
+      "outputs": ["Hash-bound relationship_evidence_audit.json", "Validated source-resolved relationship audit projection", "Reusable generation script and tests"],
+      "dependencies": [
+        {"unit_id": "AW343-G1-U5", "type": "hard", "gate": {"type": "unit_status", "required_status": "accepted"}, "rationale": "Relationship traversal follows the accepted complete-report semantics and canonical walkthrough."}
+      ],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/core/relationship_evidence_audit.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-g2-knowledge"},
+        {"kind": "data", "target": "public_demo_assets/open_science/relationship_evidence_audit.json", "access": "exclusive", "coordination_key": "aw343-g2-knowledge"},
+        {"kind": "repository_path", "target": "qc_clean/core/public_demo.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-g2-knowledge"}
+      ],
+      "acceptance": [
+        {"id": "G2-U1-A1", "criterion": "Every existing analytic relationship is audited against the exact deduplicated union of its two endpoint-code passage pools, with source text, interval, and hash validation.", "evidence_required": ["Candidate-universe contract tests", "Complete eight-relationship package verification"], "negative_control": "Unknown, duplicate, drifted, omitted, or cross-state evidence identities reject the package."},
+        {"id": "G2-U1-A2", "criterion": "The model classifies direct support, qualification, and contradiction while deterministic code computes the exact unrelated remainder and passage/interview counts; endpoint prevalence and model confidence are never substituted for relationship occurrence.", "evidence_required": ["Strict structured-output tests", "Inspected full relationship traces and projected counts"], "negative_control": "A relationship with zero direct support remains visibly unsupported rather than inheriting endpoint counts."},
+        {"id": "G2-U1-A3", "criterion": "The public example manifest hash-binds the audit and package verification fails loudly on content or source-state drift.", "evidence_required": ["Manifest attachment and tamper tests", "Public package verification"], "negative_control": "An unattached local output or unchecked JSON file does not satisfy the unit."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "accepted",
+      "record_version": 2
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G2-U2",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G2",
+      "design_revision": "2026-07-29-aw343-g2-v1",
+      "spec_revision": "2026-07-30-aw343-g2-u2-v1",
+      "title": "Project the code-by-case and relationship knowledge view",
+      "class": "integration",
+      "objective": "Answer which cases take which positions on a selected code and which cases support, qualify, or contradict an audited relationship through one accessible public list/table and typed API projection.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": ["All 125 existing case-profile positions", "Code and case filtering", "Relationship disposition list/detail", "Exact profile and source step-down", "Canonical walkthrough integration", "G2-CP1"],
+        "excluded": ["Node-link graph", "Demographic inference", "New semantic generation", "Mobile layout", "Manuscript generation"]
+      },
+      "inputs": [
+        {"kind": "work_unit", "id": "AW343-G2-U1", "revision": "2026-07-30-aw343-g2-u1-v1"},
+        {"kind": "artifact", "id": "case_profiles.json", "revision": "public-example-v5"}
+      ],
+      "outputs": ["Typed cross-case knowledge projection", "Canonical public list/table and evidence detail routes", "G2-CP1 browser checkpoint"],
+      "dependencies": [
+        {"unit_id": "AW343-G2-U1", "type": "hard", "gate": {"type": "unit_status", "required_status": "accepted"}, "rationale": "The public relationship view cannot claim occurrence or disposition counts before the exact audit package passes."}
+      ],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/plugins/api/public_demo_ui.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-g2-knowledge"},
+        {"kind": "route", "target": "/public/example/knowledge", "access": "write", "coordination_key": "aw343-g2-knowledge"},
+        {"kind": "route", "target": "/public/example/data/knowledge", "access": "write", "coordination_key": "aw343-g2-knowledge"},
+        {"kind": "deployment_target", "target": "qc-public-demo", "access": "exclusive", "coordination_key": "aw343-g2-knowledge"}
+      ],
+      "acceptance": [
+        {"id": "G2-U2-A1", "criterion": "All 125 source-bound profile positions are represented exactly once per case assertion and can be filtered by code and case without semantic regeneration.", "evidence_required": ["Projection accounting tests", "Typed JSON API checks"], "negative_control": "Code-application counts, summaries, or inferred demographics cannot stand in for profile positions."},
+        {"id": "G2-U2-A2", "criterion": "A visitor can select one code, compare matching case positions, open a profile and complete source passage, then inspect one relationship's supporting, qualifying, contradictory, and unrelated evidence with explicit passage/interview denominators.", "evidence_required": ["Desktop browser critical-flow journey", "Direct-entry, refresh, console, network, and dense-state screenshots"], "negative_control": "No dashboard, graph, unlabeled count, contextless quote, or UI-only business rule passes."},
+        {"id": "G2-U2-A3", "criterion": "The view extends the established walkthrough without removing or stranding the report, hierarchy, case, finding, insight, relationship, entity, or guest-analysis capabilities, and G2-CP1 is presented for stakeholder observation.", "evidence_required": ["Preservation browser matrix", "Checkpoint disposition in active plan"], "negative_control": "Technical deployment without the preserved walkthrough or stakeholder review remains in progress."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "accepted",
+      "record_version": 3
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "AW343-G2-U3",
+      "initiative_id": "AW-343",
+      "goal_id": "AW-343-G2",
+      "design_revision": "2026-07-30-aw343-g2-v2",
+      "spec_revision": "2026-07-30-aw343-g2-u3-v1",
+      "title": "Render the source-audited labeled analytic graph",
+      "class": "integration",
+      "objective": "Let a visitor trace every accepted analytic relationship as a directed labeled edge, inspect the selected code or relationship, and step down to the same source audit without replacing the accessible list/detail workflow.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "host_workspace",
+      "scope": {
+        "included": ["Strict analytic graph read projection", "Every linked code and audited relationship", "Directed edge labels", "Code and relationship inspector", "Search and fit controls", "Accessible relationship list preservation", "Canonical deployment", "G2-CP2"],
+        "excluded": ["Relationship discovery or regeneration", "New semantic judgment", "Frequency-weighted styling", "Code-hierarchy graph", "Entity expansion", "Mobile layout", "Manuscript generation", "Generic graph-platform infrastructure"]
+      },
+      "inputs": [
+        {"kind": "work_unit", "id": "AW343-G2-U2", "revision": "2026-07-30-aw343-g2-u2-v1"},
+        {"kind": "artifact", "id": "relationship_evidence_audit.json", "revision": "public-example-v5"}
+      ],
+      "outputs": ["Typed analytic relationship graph projection and JSON route", "Directed labeled graph integrated with the accepted relationship list/detail view", "G2-CP2 browser checkpoint"],
+      "dependencies": [
+        {"unit_id": "AW343-G2-U2", "type": "hard", "gate": {"type": "unit_status", "required_status": "accepted"}, "rationale": "The graph may only visualize the stakeholder-accepted audited relationship and code-by-case semantics."}
+      ],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "target": "qc_clean/core/cross_case_knowledge.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-g2-graph"},
+        {"kind": "repository_path", "target": "qc_clean/plugins/api/public_demo_ui.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-g2-graph"},
+        {"kind": "repository_path", "target": "qc_clean/plugins/api/api_server.py", "repository": "qualitative_coding", "access": "write", "coordination_key": "aw343-g2-graph"},
+        {"kind": "route", "target": "/public/example/data/analytic-relationship-graph", "access": "write", "coordination_key": "aw343-g2-graph"},
+        {"kind": "route", "target": "/public/example/graphs", "access": "write", "coordination_key": "aw343-g2-graph"},
+        {"kind": "deployment_target", "target": "qc-public-demo", "access": "exclusive", "coordination_key": "aw343-g2-graph"}
+      ],
+      "acceptance": [
+        {"id": "G2-U3-A1", "criterion": "The typed projection represents every linked code and audited relationship exactly once with stable IDs, direction, disposition counts, rationale, conditions, consequences, and evidence links.", "evidence_required": ["Positive projection contract test", "Duplicate, missing-endpoint, and audit-drift negative tests", "Typed HTTP response check"], "negative_control": "The browser cannot infer, merge, drop, or invent nodes, edges, relationship types, or semantic counts."},
+        {"id": "G2-U3-A2", "criterion": "The public 15-node, eight-edge, seven-component graph renders without node-label overlap; edge types are readable; selecting a code or relationship opens the correct non-occluding details and source step-down.", "evidence_required": ["Desktop browser graph journey", "Rendered node-overlap check", "Node and edge inspector assertions", "Dense-state screenshot inspection"], "negative_control": "A mounted canvas, unlabeled arrows, hidden inspector, or visually overlapping graph does not pass."},
+        {"id": "G2-U3-A3", "criterion": "Direct entry, refresh, search, fit, existing relationship cards, complete audits, entity pathways, and the rest of the ordered walkthrough remain usable on the canonical public deployment, followed by G2-CP2 stakeholder observation.", "evidence_required": ["Full provider-free desktop browser journey", "Public API and health checks", "Exact image revision and rollback receipt", "Stakeholder checkpoint disposition"], "negative_control": "Technical graph success that strands the accessible list, entity map, or another walkthrough stage remains in progress."}
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "status": "in_progress",
+      "record_version": 1
+    }
+  ]
+}

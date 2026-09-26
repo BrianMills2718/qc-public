@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.annomi_d3_multiclass_aggregate_summary",
+  "replay_date": "2026-07-22",
+  "model_name": "deepseek/deepseek-chat",
+  "trace_id": "qualitative_coding/d3-fixed-codebook/annomi-deepseek-2026-07-22-v1",
+  "new_model_calls": 0,
+  "inputs": {
+    "corpus_sha256": "45923c11cb8cd4b87f8f0b5330da70c737db764a1cdf1ef6fd2c4bc02316b4cf",
+    "gold_file_sha256": "793b7fa5ea629c88e09a056dad6322abf0f9b646063f06318a05736c8d4c7722",
+    "source_manifest_file_sha256": "936dc3335d4557b92c40d95e878475af7a1d82065ae7a749e9ff10d809881757",
+    "predictions_file_sha256": "3f71134b93d043e07ebc10e6d32e42bbba0609b58d90b0d3998c03ee3ec731e9"
+  },
+  "outputs": {
+    "gold_validation_file_sha256": "ce8bfd99b2587ef2bac5699366052a5180dd9b2b7f6c2918dc81f83bb38d6b59",
+    "comparison_preflight_file_sha256": "c379d790480a9244b50c04ee79274ffe0aafddc1707345f984d3be7c7702e60d",
+    "scorecard_file_sha256": "3dc569a73f77fb411006a8786df054a031ae62ed1ba74bb0514dcb659f3e982b",
+    "gold_validation_status": "pass",
+    "comparison_preflight_status": "pass",
+    "multiclass_status": "scored"
+  },
+  "exact_anchor_metrics": {
+    "gold_count": 428,
+    "predicted_count": 428,
+    "true_positives": 346,
+    "false_positives": 82,
+    "false_negatives": 82,
+    "recall": 0.8084112149532711,
+    "precision": 0.8084112149532711,
+    "f1": 0.808411214953271
+  },
+  "multiclass_metrics": {
+    "gold_unit_count": 428,
+    "predicted_unit_count": 428,
+    "correct_unit_count": 346,
+    "missing_prediction_unit_count": 0,
+    "extra_prediction_unit_count": 0,
+    "unit_accuracy": 0.8084112149532711,
+    "macro_f1": 0.7839852247870264,
+    "balanced_accuracy": 0.8016461066588707
+  },
+  "code_family_metrics": {
+    "annomi.client_talk_type": {
+      "gold_unit_count": 212,
+      "correct_label_count": 165,
+      "label_accuracy": 0.7783018867924528,
+      "macro_f1": 0.7212397156322391,
+      "balanced_accuracy": 0.7438376571470097,
+      "predicted_outside_family_count": 0
+    },
+    "annomi.main_therapist_behaviour": {
+      "gold_unit_count": 216,
+      "correct_label_count": 181,
+      "label_accuracy": 0.8379629629629629,
+      "macro_f1": 0.8310443566531167,
+      "balanced_accuracy": 0.8450024437927663,
+      "predicted_outside_family_count": 0
+    }
+  },
+  "per_label_f1": {
+    "annomi.client_talk_type.change": 0.6355140186915889,
+    "annomi.client_talk_type.neutral": 0.8615384615384616,
+    "annomi.client_talk_type.sustain": 0.6666666666666667,
+    "annomi.main_therapist_behaviour.other": 0.7766990291262136,
+    "annomi.main_therapist_behaviour.question": 0.9253731343283583,
+    "annomi.main_therapist_behaviour.reflection": 0.7799999999999999,
+    "annomi.main_therapist_behaviour.therapist_input": 0.8421052631578948
+  },
+  "gold_tie_metadata": {
+    "modal_tie_unit_count": 14,
+    "modal_tie_rate": 0.03271028037383177,
+    "by_group": {
+      "client_talk_type": 10,
+      "main_therapist_behaviour": 4
+    },
+    "note": "Tied units retain the dataset authors' published resolution and are not treated as unanimous labels."
+  },
+  "publication_boundary": {
+    "committed": [
+      "aggregate metrics",
+      "aggregate tie counts",
+      "artifact hashes",
+      "claim caveats"
+    ],
+    "local_only": [
+      "dialogue corpus",
+      "per-unit gold and predictions",
+      "model rationales",
+      "temporary project state",
+      "full scorecard"
+    ]
+  },
+  "caveats": [
+    "Public comparator; not held out and contamination is not ruled out.",
+    "Human-performed demonstrations, not natural clinical sessions.",
+    "No D7, expert-parity, methodological-validity, superiority, or SOTA claim."
+  ]
+}

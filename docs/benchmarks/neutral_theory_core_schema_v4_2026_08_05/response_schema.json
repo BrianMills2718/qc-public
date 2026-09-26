@@ -1,0 +1,696 @@
+{
+  "$defs": {
+    "CoreExtractedCollection": {
+      "additionalProperties": false,
+      "properties": {
+        "collection_kind": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Collection Kind",
+          "type": "string"
+        },
+        "members": {
+          "items": {
+            "$ref": "#/$defs/CoreExtractedCollectionMember"
+          },
+          "minItems": 1,
+          "title": "Members",
+          "type": "array"
+        },
+        "minimum_satisfied": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Minimum Satisfied"
+        },
+        "node_type": {
+          "const": "collection",
+          "default": "collection",
+          "title": "Node Type",
+          "type": "string"
+        },
+        "ordered": {
+          "default": false,
+          "title": "Ordered",
+          "type": "boolean"
+        },
+        "qualifiers": {
+          "items": {
+            "$ref": "#/$defs/ExtractedQualifier"
+          },
+          "title": "Qualifiers",
+          "type": "array"
+        },
+        "semantic_force": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Semantic Force",
+          "type": "string"
+        }
+      },
+      "required": [
+        "collection_kind",
+        "semantic_force",
+        "members"
+      ],
+      "title": "CoreExtractedCollection",
+      "type": "object"
+    },
+    "CoreExtractedCollectionMember": {
+      "additionalProperties": false,
+      "properties": {
+        "node": {
+          "discriminator": {
+            "mapping": {
+              "collection": "#/$defs/CoreExtractedCollection",
+              "expression": "#/$defs/CoreExtractedExpression",
+              "reference": "#/$defs/ExtractedReference",
+              "relation": "#/$defs/CoreExtractedRelation"
+            },
+            "propertyName": "node_type"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/ExtractedReference"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedRelation"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedCollection"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedExpression"
+            }
+          ],
+          "title": "Node"
+        },
+        "order": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order"
+        },
+        "role": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "node"
+      ],
+      "title": "CoreExtractedCollectionMember",
+      "type": "object"
+    },
+    "CoreExtractedExpression": {
+      "additionalProperties": false,
+      "properties": {
+        "formalism_ref": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Formalism Ref"
+        },
+        "node_type": {
+          "const": "expression",
+          "default": "expression",
+          "title": "Node Type",
+          "type": "string"
+        },
+        "notation": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notation"
+        },
+        "operands": {
+          "items": {
+            "$ref": "#/$defs/CoreExtractedExpressionOperand"
+          },
+          "minItems": 1,
+          "title": "Operands",
+          "type": "array"
+        },
+        "operator": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Operator",
+          "type": "string"
+        },
+        "qualifiers": {
+          "items": {
+            "$ref": "#/$defs/ExtractedQualifier"
+          },
+          "title": "Qualifiers",
+          "type": "array"
+        },
+        "result": {
+          "$ref": "#/$defs/ExtractedReference"
+        }
+      },
+      "required": [
+        "operator",
+        "operands",
+        "result"
+      ],
+      "title": "CoreExtractedExpression",
+      "type": "object"
+    },
+    "CoreExtractedExpressionOperand": {
+      "additionalProperties": false,
+      "properties": {
+        "node": {
+          "discriminator": {
+            "mapping": {
+              "collection": "#/$defs/CoreExtractedCollection",
+              "expression": "#/$defs/CoreExtractedExpression",
+              "reference": "#/$defs/ExtractedReference",
+              "relation": "#/$defs/CoreExtractedRelation"
+            },
+            "propertyName": "node_type"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/ExtractedReference"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedRelation"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedCollection"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedExpression"
+            }
+          ],
+          "title": "Node"
+        },
+        "order": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order"
+        },
+        "role": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "node"
+      ],
+      "title": "CoreExtractedExpressionOperand",
+      "type": "object"
+    },
+    "CoreExtractedProposition": {
+      "additionalProperties": false,
+      "properties": {
+        "authoritative_statement": {
+          "minLength": 1,
+          "title": "Authoritative Statement",
+          "type": "string"
+        },
+        "epistemic_status": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Epistemic Status",
+          "type": "string"
+        },
+        "key": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Key",
+          "type": "string"
+        },
+        "provenance_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Provenance Refs",
+          "type": "array"
+        },
+        "root": {
+          "discriminator": {
+            "mapping": {
+              "collection": "#/$defs/CoreExtractedCollection",
+              "expression": "#/$defs/CoreExtractedExpression",
+              "reference": "#/$defs/ExtractedReference",
+              "relation": "#/$defs/CoreExtractedRelation"
+            },
+            "propertyName": "node_type"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/ExtractedReference"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedRelation"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedCollection"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedExpression"
+            }
+          ],
+          "title": "Root"
+        },
+        "scope_concept_keys": {
+          "items": {
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Scope Concept Keys",
+          "type": "array"
+        }
+      },
+      "required": [
+        "key",
+        "authoritative_statement",
+        "epistemic_status",
+        "root"
+      ],
+      "title": "CoreExtractedProposition",
+      "type": "object"
+    },
+    "CoreExtractedRelation": {
+      "additionalProperties": false,
+      "description": "A recursive relation whose predicate and relation roles are schema-owned.",
+      "properties": {
+        "modality": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "^[a-z][a-z0-9_]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Modality"
+        },
+        "node_type": {
+          "const": "relation",
+          "default": "relation",
+          "title": "Node Type",
+          "type": "string"
+        },
+        "participants": {
+          "items": {
+            "$ref": "#/$defs/CoreExtractedRelationParticipant"
+          },
+          "minItems": 2,
+          "title": "Participants",
+          "type": "array"
+        },
+        "polarity": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "^[a-z][a-z0-9_]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Polarity"
+        },
+        "predicate": {
+          "enum": [
+            "constitutes",
+            "defines",
+            "causes",
+            "influences",
+            "contributes_to",
+            "enables",
+            "characterizes",
+            "interacts_with",
+            "precedes",
+            "feeds_back_to",
+            "promotes",
+            "inhibits"
+          ],
+          "title": "Predicate",
+          "type": "string"
+        },
+        "qualifiers": {
+          "items": {
+            "$ref": "#/$defs/ExtractedQualifier"
+          },
+          "title": "Qualifiers",
+          "type": "array"
+        },
+        "relation_family": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Relation Family",
+          "type": "string"
+        },
+        "temporal_form": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "^[a-z][a-z0-9_]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Temporal Form"
+        }
+      },
+      "required": [
+        "predicate",
+        "relation_family",
+        "participants"
+      ],
+      "title": "CoreExtractedRelation",
+      "type": "object"
+    },
+    "CoreExtractedRelationParticipant": {
+      "additionalProperties": false,
+      "description": "A model-facing relation participant constrained to canonical core roles.",
+      "properties": {
+        "node": {
+          "discriminator": {
+            "mapping": {
+              "collection": "#/$defs/CoreExtractedCollection",
+              "expression": "#/$defs/CoreExtractedExpression",
+              "reference": "#/$defs/ExtractedReference",
+              "relation": "#/$defs/CoreExtractedRelation"
+            },
+            "propertyName": "node_type"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/ExtractedReference"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedRelation"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedCollection"
+            },
+            {
+              "$ref": "#/$defs/CoreExtractedExpression"
+            }
+          ],
+          "title": "Node"
+        },
+        "order": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order"
+        },
+        "role": {
+          "enum": [
+            "constituent",
+            "constituted",
+            "definiens",
+            "defined",
+            "cause",
+            "effect",
+            "source",
+            "target",
+            "contributor",
+            "outcome",
+            "enabler",
+            "enabled",
+            "subject",
+            "property",
+            "participant",
+            "earlier",
+            "later",
+            "later_process",
+            "earlier_process",
+            "influence",
+            "process"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "node"
+      ],
+      "title": "CoreExtractedRelationParticipant",
+      "type": "object"
+    },
+    "ExtractedConcept": {
+      "additionalProperties": false,
+      "description": "One stable referent selected by the semantic extractor.",
+      "properties": {
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "definition": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Definition"
+        },
+        "key": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Key",
+          "type": "string"
+        },
+        "kind": {
+          "default": "concept",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Kind",
+          "type": "string"
+        },
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "label"
+      ],
+      "title": "ExtractedConcept",
+      "type": "object"
+    },
+    "ExtractedQualifier": {
+      "additionalProperties": false,
+      "description": "A boundary attached directly to the node it qualifies.",
+      "properties": {
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExtractedReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "effect": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Effect",
+          "type": "string"
+        },
+        "qualifier_kind": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Qualifier Kind",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExtractedReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "qualifier_kind",
+        "effect"
+      ],
+      "title": "ExtractedQualifier",
+      "type": "object"
+    },
+    "ExtractedReference": {
+      "additionalProperties": false,
+      "properties": {
+        "node_type": {
+          "const": "reference",
+          "default": "reference",
+          "title": "Node Type",
+          "type": "string"
+        },
+        "qualifiers": {
+          "items": {
+            "$ref": "#/$defs/ExtractedQualifier"
+          },
+          "title": "Qualifiers",
+          "type": "array"
+        },
+        "referent_key": {
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Referent Key",
+          "type": "string"
+        },
+        "referent_kind": {
+          "default": "concept",
+          "enum": [
+            "concept",
+            "proposition",
+            "external"
+          ],
+          "title": "Referent Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "referent_key"
+      ],
+      "title": "ExtractedReference",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Model-facing core IR with recursive predicate and relation-role enums.",
+  "properties": {
+    "authoritative_sources": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Authoritative Sources",
+      "type": "array"
+    },
+    "concepts": {
+      "items": {
+        "$ref": "#/$defs/ExtractedConcept"
+      },
+      "minItems": 1,
+      "title": "Concepts",
+      "type": "array"
+    },
+    "propositions": {
+      "items": {
+        "$ref": "#/$defs/CoreExtractedProposition"
+      },
+      "minItems": 1,
+      "title": "Propositions",
+      "type": "array"
+    },
+    "status": {
+      "default": "draft",
+      "enum": [
+        "draft",
+        "published",
+        "retired"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "theory_id": {
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "title": "Theory Id",
+      "type": "string"
+    },
+    "version": {
+      "minLength": 1,
+      "title": "Version",
+      "type": "string"
+    },
+    "vocabulary_namespace": {
+      "const": "core",
+      "default": "core",
+      "title": "Vocabulary Namespace",
+      "type": "string"
+    }
+  },
+  "required": [
+    "theory_id",
+    "version",
+    "authoritative_sources",
+    "concepts",
+    "propositions"
+  ],
+  "title": "CoreTheoryExtractionIR",
+  "type": "object"
+}

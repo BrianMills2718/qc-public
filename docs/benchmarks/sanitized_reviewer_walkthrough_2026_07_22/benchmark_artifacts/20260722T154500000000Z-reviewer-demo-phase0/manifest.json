@@ -1,0 +1,61 @@
+{
+  "artifact_type": "qualitative_coding.phase0_scorecard",
+  "claim_discipline": "capability only \u2014 not a SOTA/parity claim (needs gold + baselines; see EVALUATION_HARNESS.md \u00a77)",
+  "command": {
+    "entrypoint": "scripts/build_sanitized_reviewer_walkthrough.py",
+    "gold_inputs": [],
+    "mode": "synthetic_public_walkthrough",
+    "observability": "not_supplied",
+    "project_id": "reviewer-demo"
+  },
+  "generated_at": "2026-07-22T15:45:00Z",
+  "input_hashes": {
+    "bias_counterfactual_file_sha256": null,
+    "bias_stratified_file_sha256": null,
+    "codebook_quality_file_sha256": null,
+    "confidence_calibration_file_sha256": null,
+    "confidence_calibration_protocol_file_sha256": null,
+    "corpus_sha256": "c753296789c1df4b745aa10fb54795447cbd799432e8fb0e16fb25c77a6a61bf",
+    "d3_baselines_file_sha256": null,
+    "d3_comparison_protocol_file_sha256": null,
+    "d3_gold_file_sha256": null,
+    "d4_codebook_quality_protocol_file_sha256": null,
+    "d6_bias_protocol_file_sha256": null,
+    "d7_baselines_file_sha256": null,
+    "d8_gt_fidelity_protocol_file_sha256": null,
+    "d9_interpretive_preference_protocol_file_sha256": null,
+    "gold_file_sha256": null,
+    "gt_fidelity_file_sha256": null,
+    "hash_algorithm": "sha256",
+    "interpretive_preference_file_sha256": null,
+    "inv7_live_protocol_file_sha256": null,
+    "observability_db_sha256": null,
+    "project_id": "reviewer-demo",
+    "project_state_sha256": "98d25d35ad2a79ecd2d1208583829cbdb7c884a57e223a84225fa02a5a821c81",
+    "prompt_injection_file_sha256": null
+  },
+  "phase": 0,
+  "project_id": "reviewer-demo",
+  "project_name": "Reviewer Demo: Shift Coordination",
+  "prompt_eval": {
+    "note": "Phase 0 artifact packaging only; bootstrap intervals, statistical comparisons, held-out datasets, and full experiment tracking belong to the future prompt_eval-backed suite.",
+    "owner": "prompt_eval",
+    "status": "not_run"
+  },
+  "run_configuration_hashes": {
+    "hash_algorithm": "sha256",
+    "methodology": "thematic_analysis",
+    "model_name": "deterministic-fixture-no-llm",
+    "project_config_sha256": "8dcb0c03596fd3a794fc6bc2d1a94a573af4fc5700c4c349d361e66865d3d71f",
+    "project_id": "reviewer-demo",
+    "prompt_hashes": {
+      "reason": "Phase 0 does not execute prompt templates or live model calls; full prompt/model hashes belong to the future prompt_eval-backed suite.",
+      "status": "not_run"
+    }
+  },
+  "schema_version": 1,
+  "scorecard_file": "scorecard.json",
+  "scorecard_sha256": "96fa3f65339adfcce48a3bce4278ec164db511f29cd94528fe6d994c1ee063f4",
+  "timing_file": "timing_d10.json",
+  "timing_sha256": "bbf074eede2f235ea60b5c554ede56cb8f1cb5b1f623da36874bd2283a9ba268"
+}

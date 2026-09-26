@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "decision": "invalid_run",
+  "protocol_trace_prefix": "qualitative_coding/neutral-theory-sensemaking-development-v3",
+  "reason": "One encoder attempted to preserve action and a later sensemaking episode, but the closed concept inventory omitted both meaning-bearing concepts; the parallel peer was canceled.",
+  "observed_issue": "The development case supplied an incomplete concept inventory.",
+  "reviewer_calls_started": 0,
+  "case_disposition": "development_case_revised_before_next_smoke",
+  "claim_boundary": "This is not a semantic evaluation result."
+}

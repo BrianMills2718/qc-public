@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.synthesis_evidence_publication_plan304",
+  "plan": 304,
+  "api_call_count": 0,
+  "cost_usd": 0,
+  "frozen_negative": {
+    "application_count": 835,
+    "source_interval_count": 963,
+    "original_source_tokens": 122050,
+    "bound_source_map_tokens": 154737,
+    "prior_rendered_synthesis_prompt_tokens": 141837,
+    "complete_rendered_prompt_tokens": 174732,
+    "rendered_prompt_token_increase": 32895,
+    "source_map_sha256": "87f694820f8548866e6bb7d065fa43a472d0ef486135e49b7dd839238b44f0f4",
+    "rejected_before_promotion": true
+  },
+  "positive_control": {
+    "claim_count": 1,
+    "selected_anchor_count": 1,
+    "compact_reference_resolved_to_exact_application_id": true
+  },
+  "focused_tests_passed": 129,
+  "broad_gate": {
+    "passed": 1815,
+    "skipped": 1,
+    "deselected": 8,
+    "inherited_failures": 7,
+    "candidate_caused_failures": 0
+  },
+  "decision": "publication_contract_verified",
+  "claim_boundary": {
+    "fail_closed_publication_binding": true,
+    "historical_state_compatibility": true,
+    "semantic_accuracy": false,
+    "heldout": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "default_change": false,
+    "sota": false
+  }
+}

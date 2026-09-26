@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "plan": 328,
+  "date": "2026-07-24",
+  "provider_call_count": 0,
+  "focused_tests": {
+    "command": ".venv/bin/python -m pytest -q tests/test_synthesis_entailment.py tests/test_pipeline_stages.py",
+    "passed": 70,
+    "failed": 0
+  },
+  "adjacent_tests": {
+    "command": ".venv/bin/python -m pytest -q tests/test_project_commands.py tests/test_claim_ledger_pipeline.py tests/test_fail_loud.py tests/test_prompt_boundaries_inv7.py",
+    "passed": 140,
+    "inherited_failed": 1,
+    "inherited_failure": "test_run_project_records_wall_clock_timing expects stale gpt-5-mini default"
+  },
+  "docs_check": "passed",
+  "ruff": "passed",
+  "code_review": "pass_after_pre_spend_budget_fix",
+  "non_claims": [
+    "integrated live canary",
+    "runtime default change",
+    "CLI or API exposure",
+    "broad semantic accuracy"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "all_exact_byte_matches": true,
+  "caveat": "This binds synthetic sanitized bytes to deterministic analysis inputs; it is not real-data privacy evidence.",
+  "documents": [
+    {
+      "analysis_content_sha256": "5fb180b9c571de2dd21c773547b72737e14128ee96ccd80b17e9464d4c443c90",
+      "analysis_name": "avery_operations_manager.txt",
+      "doc_id": "doc-avery",
+      "exact_byte_match": true,
+      "sanitized_artifact": "sanitized_package/documents/doc-avery.txt",
+      "sanitized_sha256": "5fb180b9c571de2dd21c773547b72737e14128ee96ccd80b17e9464d4c443c90"
+    },
+    {
+      "analysis_content_sha256": "2dfe1496673323e865cd77e783ad791058ed6e29d1510fe418533c8d4130c666",
+      "analysis_name": "jordan_clinical_lead.txt",
+      "doc_id": "doc-jordan",
+      "exact_byte_match": true,
+      "sanitized_artifact": "sanitized_package/documents/doc-jordan.txt",
+      "sanitized_sha256": "2dfe1496673323e865cd77e783ad791058ed6e29d1510fe418533c8d4130c666"
+    }
+  ],
+  "package_type": "sanitized_analysis_input_lineage",
+  "project_id": "reviewer-demo",
+  "schema_version": 1
+}

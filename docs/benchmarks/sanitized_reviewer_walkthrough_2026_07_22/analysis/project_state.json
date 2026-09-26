@@ -1,0 +1,1033 @@
+{
+  "abductive_explanations": [
+    {
+      "confidence": 0.42,
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "evidence_gaps": [
+        "No direct process trace yet shows how supervisors used board data.",
+        "The fixture has only two synthetic transcripts and no follow-up observations."
+      ],
+      "explanation_text": "The board may help coordination when visibility is framed as unblocking work, but create resistance when the same visibility is interpreted as monitoring.",
+      "id": "abductive:reviewer_demo:coordination_control_tension",
+      "mechanism_summary": "Shared visibility changes adoption through a framing mechanism: coordination support versus performance surveillance.",
+      "observable_implications": [
+        "Future interviews should show stronger acceptance where supervisors use the board to unblock work.",
+        "Cases with scoring language should show more monitoring concern."
+      ],
+      "rival_explanations": [
+        "The monitoring concern may be a generic workplace concern rather than board-specific.",
+        "Differences between roles may explain the tension without a single mechanism."
+      ],
+      "source_pattern_ids": [
+        "pattern:reviewer_demo:consensus_code:C_VISIBILITY",
+        "pattern:reviewer_demo:code_co_occurrence:C_VISIBILITY:C_MONITORING"
+      ],
+      "source_stage": "abductive_synthesis",
+      "status": "candidate"
+    },
+    {
+      "confidence": 0.35,
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "evidence_gaps": [
+        "No outage timeline or operational metric is included in the fixture."
+      ],
+      "explanation_text": "Fallback practices may be part of adoption rather than a sign that the digital board failed.",
+      "id": "abductive:reviewer_demo:fallback_resilience",
+      "mechanism_summary": "Operational resilience depends on switching between digital coordination and paper backup during outages.",
+      "observable_implications": [
+        "Teams with explicit fallback routines should recover faster from outages."
+      ],
+      "rival_explanations": [
+        "Fallback talk could indicate low trust in the digital tool."
+      ],
+      "source_pattern_ids": [
+        "pattern:reviewer_demo:consensus_code:C_FALLBACK"
+      ],
+      "source_stage": "abductive_synthesis",
+      "status": "candidate"
+    }
+  ],
+  "claim_relationships": [],
+  "claims": [
+    {
+      "adjudication_status": "retained",
+      "claim_kind": "synthesis_finding",
+      "claim_text": "In this synthetic fixture, the board is framed as useful for making blocked work and handoffs visible.",
+      "contrary_anchors": [],
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "id": "claim_visibility_coordination",
+      "origin_object_id": "fixture_finding_visibility",
+      "origin_object_type": "synthesis",
+      "revision_history": [
+        {
+          "action": "approve",
+          "actor": "human",
+          "created_at": "2026-07-22T15:30:00Z",
+          "id": "fixture-f56ae054296430a52c0c",
+          "new_claim_text": null,
+          "previous_claim_text": null,
+          "rationale": "Exact anchors support this claim within the two synthetic documents."
+        }
+      ],
+      "scope": {
+        "application_ids": [
+          "A_VISIBILITY_AVERY",
+          "A_VISIBILITY_JORDAN"
+        ],
+        "claim_ids": [],
+        "code_ids": [
+          "C_VISIBILITY"
+        ],
+        "corpus_level": true,
+        "doc_ids": [
+          "doc-avery",
+          "doc-jordan"
+        ],
+        "entity_ids": [],
+        "participant_names": [
+          "Avery",
+          "Jordan"
+        ],
+        "relationship_ids": [],
+        "segment_ids": []
+      },
+      "source_stage": "synthesis",
+      "support_status": "supported",
+      "supporting_anchors": [
+        {
+          "code_application_id": "A_VISIBILITY_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 57,
+          "quote_hash": "f48ce88b84bd2b206e64a191fb29ab01b3eabd7cf078615a7dc220035118152c",
+          "quote_text": "The triage board helps us see blocked intake work.",
+          "segment_id": null,
+          "start_char": 7
+        },
+        {
+          "code_application_id": "A_VISIBILITY_JORDAN",
+          "doc_id": "doc-jordan",
+          "end_char": 66,
+          "quote_hash": "19bb77a08c8669c91cf81ef4360121f85fda67c45aadb78dd945142dd98fa0cd",
+          "quote_text": "The board helped nurses coordinate handoffs during rushes.",
+          "segment_id": null,
+          "start_char": 8
+        }
+      ]
+    },
+    {
+      "adjudication_status": "revised",
+      "claim_kind": "cross_case",
+      "claim_text": "In these two synthetic interviews, a simple positive-efficiency interpretation is incomplete because one participant describes visibility as feeling watched.",
+      "contrary_anchors": [
+        {
+          "code_application_id": "A_MONITORING_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 130,
+          "quote_hash": "b0c28a5822a27db4521ea9e05e998128265255c66ce4e228e769e5a365208328",
+          "quote_text": "some staff feel watched when every pause is visible",
+          "segment_id": null,
+          "start_char": 79
+        }
+      ],
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "id": "claim_visibility_only_positive",
+      "origin_object_id": "M_CROSS_CASE",
+      "origin_object_type": "memo",
+      "revision_history": [
+        {
+          "action": "modify",
+          "actor": "human",
+          "created_at": "2026-07-22T15:30:00Z",
+          "id": "fixture-d1a28019ad66380d0cf8",
+          "new_claim_text": "In these two synthetic interviews, a simple positive-efficiency interpretation is incomplete because one participant describes visibility as feeling watched.",
+          "previous_claim_text": "A simple positive-efficiency interpretation is incomplete because one participant describes visibility as feeling watched.",
+          "rationale": "Make the two-document synthetic scope explicit in the claim text."
+        }
+      ],
+      "scope": {
+        "application_ids": [
+          "A_VISIBILITY_AVERY",
+          "A_MONITORING_AVERY"
+        ],
+        "claim_ids": [
+          "claim_visibility_coordination"
+        ],
+        "code_ids": [
+          "C_VISIBILITY",
+          "C_MONITORING"
+        ],
+        "corpus_level": true,
+        "doc_ids": [
+          "doc-avery",
+          "doc-jordan"
+        ],
+        "entity_ids": [],
+        "participant_names": [],
+        "relationship_ids": [],
+        "segment_ids": []
+      },
+      "source_stage": "cross_interview",
+      "support_status": "mixed",
+      "supporting_anchors": [
+        {
+          "code_application_id": "A_VISIBILITY_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 57,
+          "quote_hash": "f48ce88b84bd2b206e64a191fb29ab01b3eabd7cf078615a7dc220035118152c",
+          "quote_text": "The triage board helps us see blocked intake work.",
+          "segment_id": null,
+          "start_char": 7
+        }
+      ]
+    },
+    {
+      "adjudication_status": "pending",
+      "claim_kind": "synthesis_finding",
+      "claim_text": "Both synthetic participants describe paper fallback practices as part of keeping work moving during outages.",
+      "contrary_anchors": [],
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "id": "claim_fallback_resilience",
+      "origin_object_id": "fixture_finding_fallback",
+      "origin_object_type": "synthesis",
+      "revision_history": [],
+      "scope": {
+        "application_ids": [
+          "A_FALLBACK_AVERY",
+          "A_FALLBACK_JORDAN"
+        ],
+        "claim_ids": [],
+        "code_ids": [
+          "C_FALLBACK"
+        ],
+        "corpus_level": true,
+        "doc_ids": [
+          "doc-avery",
+          "doc-jordan"
+        ],
+        "entity_ids": [],
+        "participant_names": [],
+        "relationship_ids": [],
+        "segment_ids": []
+      },
+      "source_stage": "synthesis",
+      "support_status": "supported",
+      "supporting_anchors": [
+        {
+          "code_application_id": "A_FALLBACK_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 201,
+          "quote_hash": "e3c85e317a30793abbae6d27e01142b13701fa124ccc9621d90ab2fd926be5ea",
+          "quote_text": "the paper board keeps the shift moving",
+          "segment_id": null,
+          "start_char": 163
+        },
+        {
+          "code_application_id": "A_FALLBACK_JORDAN",
+          "doc_id": "doc-jordan",
+          "end_char": 144,
+          "quote_hash": "34bdb680f550928582acc09f3749d6fcabc7357058ab20f979d02756d20f61ea",
+          "quote_text": "paper fallback because network outages stop the board",
+          "segment_id": null,
+          "start_char": 91
+        }
+      ]
+    },
+    {
+      "adjudication_status": "retained",
+      "claim_kind": "negative_case",
+      "claim_text": "Monitoring concern is a negative case against treating workflow visibility as purely coordination support.",
+      "contrary_anchors": [
+        {
+          "code_application_id": "A_MONITORING_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 130,
+          "quote_hash": "b0c28a5822a27db4521ea9e05e998128265255c66ce4e228e769e5a365208328",
+          "quote_text": "some staff feel watched when every pause is visible",
+          "segment_id": null,
+          "start_char": 79
+        }
+      ],
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "id": "claim_negative_case_monitoring",
+      "origin_object_id": "fixture_negative_case_monitoring",
+      "origin_object_type": "negative_case",
+      "revision_history": [
+        {
+          "action": "approve",
+          "actor": "human",
+          "created_at": "2026-07-22T15:30:00Z",
+          "id": "fixture-dfd316b496e7d919739f",
+          "new_claim_text": null,
+          "previous_claim_text": null,
+          "rationale": "Retain the exact contrary anchor as a synthetic negative-case example."
+        }
+      ],
+      "scope": {
+        "application_ids": [
+          "A_MONITORING_AVERY"
+        ],
+        "claim_ids": [
+          "claim_visibility_coordination"
+        ],
+        "code_ids": [
+          "C_MONITORING"
+        ],
+        "corpus_level": true,
+        "doc_ids": [
+          "doc-avery"
+        ],
+        "entity_ids": [],
+        "participant_names": [],
+        "relationship_ids": [],
+        "segment_ids": []
+      },
+      "source_stage": "negative_case",
+      "support_status": "mixed",
+      "supporting_anchors": []
+    }
+  ],
+  "code_applications": [
+    {
+      "applied_by": "system",
+      "code_id": "C_VISIBILITY",
+      "codebook_version": 1,
+      "confidence": 0.92,
+      "doc_id": "doc-avery",
+      "end_char": 57,
+      "id": "A_VISIBILITY_AVERY",
+      "quote_hash": "f48ce88b84bd2b206e64a191fb29ab01b3eabd7cf078615a7dc220035118152c",
+      "quote_text": "The triage board helps us see blocked intake work.",
+      "speaker": "Avery",
+      "start_char": 7
+    },
+    {
+      "applied_by": "system",
+      "code_id": "C_VISIBILITY",
+      "codebook_version": 1,
+      "confidence": 0.89,
+      "doc_id": "doc-jordan",
+      "end_char": 66,
+      "id": "A_VISIBILITY_JORDAN",
+      "quote_hash": "19bb77a08c8669c91cf81ef4360121f85fda67c45aadb78dd945142dd98fa0cd",
+      "quote_text": "The board helped nurses coordinate handoffs during rushes.",
+      "speaker": "Jordan",
+      "start_char": 8
+    },
+    {
+      "applied_by": "system",
+      "code_id": "C_MONITORING",
+      "codebook_version": 1,
+      "confidence": 0.86,
+      "doc_id": "doc-avery",
+      "end_char": 130,
+      "id": "A_MONITORING_AVERY",
+      "quote_hash": "b0c28a5822a27db4521ea9e05e998128265255c66ce4e228e769e5a365208328",
+      "quote_text": "some staff feel watched when every pause is visible",
+      "speaker": "Avery",
+      "start_char": 79
+    },
+    {
+      "applied_by": "system",
+      "code_id": "C_MONITORING",
+      "codebook_version": 1,
+      "confidence": 0.8,
+      "doc_id": "doc-jordan",
+      "end_char": 236,
+      "id": "A_MONITORING_JORDAN",
+      "quote_hash": "df9f08410e5fa5d41fe63dc13a45edc69b553b14a106fb1ea9a6130cb948a2fa",
+      "quote_text": "not to score people",
+      "speaker": "Jordan",
+      "start_char": 217
+    },
+    {
+      "applied_by": "system",
+      "code_id": "C_FALLBACK",
+      "codebook_version": 1,
+      "confidence": 0.87,
+      "doc_id": "doc-avery",
+      "end_char": 201,
+      "id": "A_FALLBACK_AVERY",
+      "quote_hash": "e3c85e317a30793abbae6d27e01142b13701fa124ccc9621d90ab2fd926be5ea",
+      "quote_text": "the paper board keeps the shift moving",
+      "speaker": "Avery",
+      "start_char": 163
+    },
+    {
+      "applied_by": "system",
+      "code_id": "C_FALLBACK",
+      "codebook_version": 1,
+      "confidence": 0.9,
+      "doc_id": "doc-jordan",
+      "end_char": 144,
+      "id": "A_FALLBACK_JORDAN",
+      "quote_hash": "34bdb680f550928582acc09f3749d6fcabc7357058ab20f979d02756d20f61ea",
+      "quote_text": "paper fallback because network outages stop the board",
+      "speaker": "Jordan",
+      "start_char": 91
+    }
+  ],
+  "code_relationships": [
+    {
+      "conditions": [
+        "Visibility is used for performance scoring"
+      ],
+      "consequences": [
+        "Coordination benefits may be interpreted as surveillance"
+      ],
+      "evidence": [
+        "some staff feel watched when every pause is visible"
+      ],
+      "id": "REL_VISIBILITY_MONITORING",
+      "relationship_type": "tension_with",
+      "source_code_id": "C_VISIBILITY",
+      "strength": 0.72,
+      "target_code_id": "C_MONITORING"
+    },
+    {
+      "conditions": [
+        "Network outage"
+      ],
+      "consequences": [
+        "Digital coordination requires backup process"
+      ],
+      "evidence": [
+        "paper fallback because network outages stop the board"
+      ],
+      "id": "REL_FALLBACK_VISIBILITY",
+      "relationship_type": "qualifies",
+      "source_code_id": "C_FALLBACK",
+      "strength": 0.66,
+      "target_code_id": "C_VISIBILITY"
+    }
+  ],
+  "codebook": {
+    "codes": [
+      {
+        "confidence": 0.91,
+        "definition": "References to seeing, coordinating, or unblocking work.",
+        "description": "Shared board visibility helps staff locate blocked work.",
+        "dimensions": [],
+        "example_quotes": [
+          "The triage board helps us see blocked intake work.",
+          "The board helped nurses coordinate handoffs during rushes."
+        ],
+        "id": "C_VISIBILITY",
+        "level": 0,
+        "mention_count": 2,
+        "name": "Workflow Visibility",
+        "parent_id": null,
+        "properties": [],
+        "provenance": "human",
+        "reasoning": "Synthetic fixture code used to exercise anchored applications.",
+        "version": 1
+      },
+      {
+        "confidence": 0.84,
+        "definition": "References to feeling watched, scored, or monitored.",
+        "description": "Visibility can feel like surveillance or performance scoring.",
+        "dimensions": [],
+        "example_quotes": [
+          "some staff feel watched when every pause is visible",
+          "not to score people"
+        ],
+        "id": "C_MONITORING",
+        "level": 0,
+        "mention_count": 2,
+        "name": "Monitoring Concern",
+        "parent_id": null,
+        "properties": [],
+        "provenance": "system",
+        "reasoning": "Synthetic fixture code used to exercise contrary evidence.",
+        "version": 1
+      },
+      {
+        "confidence": 0.88,
+        "definition": "References to fallback processes during outages.",
+        "description": "Paper backups remain necessary when the digital board fails.",
+        "dimensions": [],
+        "example_quotes": [
+          "the paper board keeps the shift moving",
+          "paper fallback because network outages stop the board"
+        ],
+        "id": "C_FALLBACK",
+        "level": 0,
+        "mention_count": 2,
+        "name": "Fallback Workarounds",
+        "parent_id": null,
+        "properties": [],
+        "provenance": "system",
+        "reasoning": "Synthetic fixture code used to exercise scope-bound claims.",
+        "version": 1
+      }
+    ],
+    "created_at": "2026-07-22T15:30:00Z",
+    "created_by": "system",
+    "methodology": "thematic_analysis",
+    "version": 1
+  },
+  "codebook_history": [],
+  "config": {
+    "auto_refresh_higher_order_on_recode": false,
+    "created_at": "2026-07-22T15:30:00Z",
+    "extra": {},
+    "methodology": "thematic_analysis",
+    "model_name": "deterministic-fixture-no-llm"
+  },
+  "core_categories": [],
+  "corpus": {
+    "documents": [
+      {
+        "content": "Avery: The triage board helps us see blocked intake work.\nAvery: It also makes some staff feel watched when every pause is visible.\nAvery: When the network drops, the paper board keeps the shift moving.\n",
+        "detected_speakers": [
+          "Avery"
+        ],
+        "id": "doc-avery",
+        "is_truncated": false,
+        "metadata": {
+          "fixture": "reviewer_demo",
+          "role": "operations_manager"
+        },
+        "name": "avery_operations_manager.txt"
+      },
+      {
+        "content": "Jordan: The board helped nurses coordinate handoffs during rushes.\nJordan: We still keep a paper fallback because network outages stop the board.\nJordan: Staff accept the tool when supervisors use it to unblock work, not to score people.\n",
+        "detected_speakers": [
+          "Jordan"
+        ],
+        "id": "doc-jordan",
+        "is_truncated": false,
+        "metadata": {
+          "fixture": "reviewer_demo",
+          "role": "clinical_lead"
+        },
+        "name": "jordan_clinical_lead.txt"
+      }
+    ]
+  },
+  "corpus_scope": {
+    "exclusion_criteria": [
+      "Real patient, staff, or private operational data"
+    ],
+    "inclusion_criteria": [
+      "Synthetic transcript created for demo review"
+    ],
+    "notes": "This scope exists to exercise report-boundary surfaces; it does not support population generalization.",
+    "phenomenon": "Use of a shared triage board in clinic shift coordination",
+    "population": "Synthetic clinic operations stakeholders",
+    "sampling_frame": "Two hand-authored fixture transcripts for software review only"
+  },
+  "created_at": "2026-07-22T15:30:00Z",
+  "current_phase": "Negative Case",
+  "data_warnings": [
+    "Deterministic reviewer demo built from synthetic, hand-authored fixture state; not methodological validity evidence and not SOTA evidence."
+  ],
+  "entities": [
+    {
+      "description": "Synthetic shared board used in the fixture.",
+      "doc_ids": [
+        "doc-avery",
+        "doc-jordan"
+      ],
+      "entity_type": "tool",
+      "id": "E_TRIAGE_BOARD",
+      "name": "Triage board"
+    },
+    {
+      "description": "Synthetic backup process during outages.",
+      "doc_ids": [
+        "doc-avery",
+        "doc-jordan"
+      ],
+      "entity_type": "process",
+      "id": "E_PAPER_BOARD",
+      "name": "Paper fallback"
+    }
+  ],
+  "entity_relationships": [
+    {
+      "entity_1_id": "E_TRIAGE_BOARD",
+      "entity_2_id": "E_PAPER_BOARD",
+      "id": "ER_BOARD_FALLBACK",
+      "relationship_type": "requires_backup",
+      "strength": 0.76,
+      "supporting_evidence": [
+        "paper fallback because network outages stop the board"
+      ]
+    }
+  ],
+  "grounding_issues": [],
+  "id": "reviewer-demo",
+  "irr_result": null,
+  "iteration": 1,
+  "memos": [
+    {
+      "code_refs": [
+        "C_VISIBILITY",
+        "C_MONITORING"
+      ],
+      "content": "Both participants describe the board as useful, but the fixture deliberately includes a contrary monitoring concern.",
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "doc_refs": [
+        "doc-avery",
+        "doc-jordan"
+      ],
+      "id": "M_CROSS_CASE",
+      "memo_type": "cross_case",
+      "title": "Synthetic Cross-Case Memo"
+    },
+    {
+      "code_refs": [
+        "C_MONITORING"
+      ],
+      "content": "The 'feel watched' passage is a bounded contrary anchor against an efficiency-only interpretation.",
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "doc_refs": [
+        "doc-avery"
+      ],
+      "id": "M_NEGATIVE_CASE",
+      "memo_type": "negative_case",
+      "title": "Synthetic Negative Case Memo"
+    },
+    {
+      "code_refs": [
+        "C_VISIBILITY",
+        "C_MONITORING",
+        "C_FALLBACK"
+      ],
+      "content": "The abductive candidates in this packet are hand-authored software fixtures. They demonstrate candidate-explanation storage and read surfaces only, not causal proof.",
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "doc_refs": [
+        "doc-avery",
+        "doc-jordan"
+      ],
+      "id": "M_ABDUCTIVE_CANDIDATES",
+      "memo_type": "methodological",
+      "title": "Synthetic Abductive Candidate Memo"
+    }
+  ],
+  "name": "Reviewer Demo: Shift Coordination",
+  "observed_patterns": [
+    {
+      "application_ids": [
+        "A_VISIBILITY_AVERY",
+        "A_VISIBILITY_JORDAN"
+      ],
+      "causal_interpretation_status": "candidate_explanation_generated",
+      "code_ids": [
+        "C_VISIBILITY"
+      ],
+      "count": 2,
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "doc_ids": [
+        "doc-avery",
+        "doc-jordan"
+      ],
+      "id": "pattern:reviewer_demo:consensus_code:C_VISIBILITY",
+      "metadata": {
+        "denominator": "documents_with_code_applications"
+      },
+      "pattern_kind": "consensus_code",
+      "source_stage": "cross_interview",
+      "strength": 1.0,
+      "summary": "Workflow visibility appears in both synthetic transcripts as a coordination aid.",
+      "support_anchors": [
+        {
+          "code_application_id": "A_VISIBILITY_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 57,
+          "quote_hash": "f48ce88b84bd2b206e64a191fb29ab01b3eabd7cf078615a7dc220035118152c",
+          "quote_text": "The triage board helps us see blocked intake work.",
+          "segment_id": null,
+          "start_char": 7
+        },
+        {
+          "code_application_id": "A_VISIBILITY_JORDAN",
+          "doc_id": "doc-jordan",
+          "end_char": 66,
+          "quote_hash": "19bb77a08c8669c91cf81ef4360121f85fda67c45aadb78dd945142dd98fa0cd",
+          "quote_text": "The board helped nurses coordinate handoffs during rushes.",
+          "segment_id": null,
+          "start_char": 8
+        }
+      ],
+      "total": 2
+    },
+    {
+      "application_ids": [
+        "A_FALLBACK_AVERY",
+        "A_FALLBACK_JORDAN"
+      ],
+      "causal_interpretation_status": "candidate_explanation_generated",
+      "code_ids": [
+        "C_FALLBACK"
+      ],
+      "count": 2,
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "doc_ids": [
+        "doc-avery",
+        "doc-jordan"
+      ],
+      "id": "pattern:reviewer_demo:consensus_code:C_FALLBACK",
+      "metadata": {
+        "denominator": "documents_with_code_applications"
+      },
+      "pattern_kind": "consensus_code",
+      "source_stage": "cross_interview",
+      "strength": 1.0,
+      "summary": "Fallback workaround talk appears in both synthetic transcripts.",
+      "support_anchors": [
+        {
+          "code_application_id": "A_FALLBACK_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 201,
+          "quote_hash": "e3c85e317a30793abbae6d27e01142b13701fa124ccc9621d90ab2fd926be5ea",
+          "quote_text": "the paper board keeps the shift moving",
+          "segment_id": null,
+          "start_char": 163
+        },
+        {
+          "code_application_id": "A_FALLBACK_JORDAN",
+          "doc_id": "doc-jordan",
+          "end_char": 144,
+          "quote_hash": "34bdb680f550928582acc09f3749d6fcabc7357058ab20f979d02756d20f61ea",
+          "quote_text": "paper fallback because network outages stop the board",
+          "segment_id": null,
+          "start_char": 91
+        }
+      ],
+      "total": 2
+    },
+    {
+      "application_ids": [
+        "A_VISIBILITY_AVERY",
+        "A_VISIBILITY_JORDAN",
+        "A_MONITORING_AVERY",
+        "A_MONITORING_JORDAN"
+      ],
+      "causal_interpretation_status": "candidate_explanation_generated",
+      "code_ids": [
+        "C_VISIBILITY",
+        "C_MONITORING"
+      ],
+      "count": 2,
+      "created_at": "2026-07-22T15:30:00Z",
+      "created_by": "system",
+      "doc_ids": [
+        "doc-avery",
+        "doc-jordan"
+      ],
+      "id": "pattern:reviewer_demo:code_co_occurrence:C_VISIBILITY:C_MONITORING",
+      "metadata": {
+        "denominator": "documents_with_both_codes"
+      },
+      "pattern_kind": "code_co_occurrence",
+      "source_stage": "cross_interview",
+      "strength": null,
+      "summary": "Visibility and monitoring concern co-occur in the fixture, creating a tension for interpretation.",
+      "support_anchors": [
+        {
+          "code_application_id": "A_VISIBILITY_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 57,
+          "quote_hash": "f48ce88b84bd2b206e64a191fb29ab01b3eabd7cf078615a7dc220035118152c",
+          "quote_text": "The triage board helps us see blocked intake work.",
+          "segment_id": null,
+          "start_char": 7
+        },
+        {
+          "code_application_id": "A_MONITORING_AVERY",
+          "doc_id": "doc-avery",
+          "end_char": 130,
+          "quote_hash": "b0c28a5822a27db4521ea9e05e998128265255c66ce4e228e769e5a365208328",
+          "quote_text": "some staff feel watched when every pause is visible",
+          "segment_id": null,
+          "start_char": 79
+        },
+        {
+          "code_application_id": "A_MONITORING_JORDAN",
+          "doc_id": "doc-jordan",
+          "end_char": 236,
+          "quote_hash": "df9f08410e5fa5d41fe63dc13a45edc69b553b14a106fb1ea9a6130cb948a2fa",
+          "quote_text": "not to score people",
+          "segment_id": null,
+          "start_char": 217
+        }
+      ],
+      "total": 2
+    }
+  ],
+  "perspective_analysis": null,
+  "phase_results": [
+    {
+      "completed_at": null,
+      "error_message": null,
+      "input_summary": {
+        "fixture": true
+      },
+      "metadata": {
+        "live_llm_call": false
+      },
+      "output_summary": {
+        "demo": "deterministic"
+      },
+      "phase_name": "Ingest",
+      "started_at": null,
+      "status": "completed"
+    },
+    {
+      "completed_at": null,
+      "error_message": null,
+      "input_summary": {
+        "fixture": true
+      },
+      "metadata": {
+        "live_llm_call": false
+      },
+      "output_summary": {
+        "demo": "deterministic"
+      },
+      "phase_name": "Thematic Coding",
+      "started_at": null,
+      "status": "completed"
+    },
+    {
+      "completed_at": null,
+      "error_message": null,
+      "input_summary": {
+        "fixture": true
+      },
+      "metadata": {
+        "live_llm_call": false
+      },
+      "output_summary": {
+        "demo": "deterministic"
+      },
+      "phase_name": "Perspective Analysis",
+      "started_at": null,
+      "status": "completed"
+    },
+    {
+      "completed_at": null,
+      "error_message": null,
+      "input_summary": {
+        "fixture": true
+      },
+      "metadata": {
+        "live_llm_call": false
+      },
+      "output_summary": {
+        "demo": "deterministic"
+      },
+      "phase_name": "Relationship Mapping",
+      "started_at": null,
+      "status": "completed"
+    },
+    {
+      "completed_at": null,
+      "error_message": null,
+      "input_summary": {
+        "fixture": true
+      },
+      "metadata": {
+        "live_llm_call": false
+      },
+      "output_summary": {
+        "demo": "deterministic"
+      },
+      "phase_name": "Synthesis",
+      "started_at": null,
+      "status": "completed"
+    },
+    {
+      "completed_at": null,
+      "error_message": null,
+      "input_summary": {
+        "fixture": true
+      },
+      "metadata": {
+        "live_llm_call": false
+      },
+      "output_summary": {
+        "demo": "deterministic"
+      },
+      "phase_name": "Cross-Interview",
+      "started_at": null,
+      "status": "completed"
+    },
+    {
+      "completed_at": null,
+      "error_message": null,
+      "input_summary": {
+        "fixture": true
+      },
+      "metadata": {
+        "live_llm_call": false
+      },
+      "output_summary": {
+        "demo": "deterministic"
+      },
+      "phase_name": "Negative Case",
+      "started_at": null,
+      "status": "completed"
+    }
+  ],
+  "pipeline_status": "completed",
+  "review_decisions": [
+    {
+      "action": "approve",
+      "created_at": "2026-07-22T15:30:00Z",
+      "id": "review-code-visibility",
+      "inactive_at": null,
+      "inactive_reason": "",
+      "is_active": true,
+      "new_value": null,
+      "rationale": "Retain the bounded synthetic coordination code for walkthrough review.",
+      "target_id": "C_VISIBILITY",
+      "target_type": "code"
+    },
+    {
+      "action": "approve",
+      "created_at": "2026-07-22T15:30:00Z",
+      "id": "review-claim-visibility",
+      "inactive_at": null,
+      "inactive_reason": "",
+      "is_active": true,
+      "new_value": null,
+      "rationale": "Exact anchors support this claim within the two synthetic documents.",
+      "target_id": "claim_visibility_coordination",
+      "target_type": "claim"
+    },
+    {
+      "action": "modify",
+      "created_at": "2026-07-22T15:30:00Z",
+      "id": "review-claim-positive",
+      "inactive_at": null,
+      "inactive_reason": "",
+      "is_active": true,
+      "new_value": {
+        "claim_text": "In these two synthetic interviews, a simple positive-efficiency interpretation is incomplete because one participant describes visibility as feeling watched."
+      },
+      "rationale": "Make the two-document synthetic scope explicit in the claim text.",
+      "target_id": "claim_visibility_only_positive",
+      "target_type": "claim"
+    },
+    {
+      "action": "approve",
+      "created_at": "2026-07-22T15:30:00Z",
+      "id": "review-claim-negative-case",
+      "inactive_at": null,
+      "inactive_reason": "",
+      "is_active": true,
+      "new_value": null,
+      "rationale": "Retain the exact contrary anchor as a synthetic negative-case example.",
+      "target_id": "claim_negative_case_monitoring",
+      "target_type": "claim"
+    }
+  ],
+  "segments": [
+    {
+      "decision": "coded",
+      "doc_id": "doc-avery",
+      "end_char": 57,
+      "id": "SEG_doc-avery_0",
+      "index": 0,
+      "speaker": "Avery",
+      "start_char": 0,
+      "text": "Avery: The triage board helps us see blocked intake work."
+    },
+    {
+      "decision": "coded",
+      "doc_id": "doc-avery",
+      "end_char": 131,
+      "id": "SEG_doc-avery_1",
+      "index": 1,
+      "speaker": "Avery",
+      "start_char": 58,
+      "text": "Avery: It also makes some staff feel watched when every pause is visible."
+    },
+    {
+      "decision": "coded",
+      "doc_id": "doc-avery",
+      "end_char": 202,
+      "id": "SEG_doc-avery_2",
+      "index": 2,
+      "speaker": "Avery",
+      "start_char": 132,
+      "text": "Avery: When the network drops, the paper board keeps the shift moving."
+    },
+    {
+      "decision": "coded",
+      "doc_id": "doc-jordan",
+      "end_char": 66,
+      "id": "SEG_doc-jordan_0",
+      "index": 0,
+      "speaker": "Jordan",
+      "start_char": 0,
+      "text": "Jordan: The board helped nurses coordinate handoffs during rushes."
+    },
+    {
+      "decision": "coded",
+      "doc_id": "doc-jordan",
+      "end_char": 145,
+      "id": "SEG_doc-jordan_1",
+      "index": 1,
+      "speaker": "Jordan",
+      "start_char": 67,
+      "text": "Jordan: We still keep a paper fallback because network outages stop the board."
+    },
+    {
+      "decision": "coded",
+      "doc_id": "doc-jordan",
+      "end_char": 237,
+      "id": "SEG_doc-jordan_2",
+      "index": 2,
+      "speaker": "Jordan",
+      "start_char": 146,
+      "text": "Jordan: Staff accept the tool when supervisors use it to unblock work, not to score people."
+    }
+  ],
+  "stability_result": null,
+  "synthesis": {
+    "confidence_assessment": {
+      "fixture_confidence": "deterministic",
+      "live_llm_run": false,
+      "validity_claim": "none"
+    },
+    "cross_cutting_pattern_support": {},
+    "cross_cutting_patterns": [
+      "Visibility is both a coordination aid and a potential monitoring concern.",
+      "Digital workflows remain dependent on non-digital fallback processes."
+    ],
+    "executive_summary": "This deterministic fixture shows how the software represents codes, anchored applications, claim scope, contrary evidence, and review surfaces. It is not a live analysis result.",
+    "key_finding_support": {},
+    "key_findings": [
+      "Workflow visibility is represented with two anchored applications.",
+      "Monitoring concern challenges a simple efficiency-only reading.",
+      "Fallback workarounds show scope-limited operational resilience."
+    ],
+    "recommendations": [
+      {
+        "description": "The mixed-support claim should be inspected by a human reviewer before any report language is reused.",
+        "priority": "high",
+        "supporting_themes": [
+          "Monitoring Concern",
+          "Workflow Visibility"
+        ],
+        "title": "Review monitoring claims before external use"
+      }
+    ]
+  },
+  "theoretical_model": null,
+  "updated_at": "2026-07-22T15:30:00Z"
+}

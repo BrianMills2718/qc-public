@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "status": "posthoc_corrected_score",
+  "original_result_sha256": "640255e40b42626cef15f31fa07558d573eff132d07b770158976b34da0c8f9e",
+  "compiled_theory_canonical_sha256": "c77960f891e592345b2c709ea2a57f312209991c37c54c70321dda5de42bd42d",
+  "corrected_oracle_sha256": "b2b0904543f3bad98d363e472e42b32543de23358e9c5b85b97f8615896c21d8",
+  "original_decision": "revise_before_heldout",
+  "original_semantic_failures": [
+    "proposition denotation/version pin is not exact"
+  ],
+  "corrected_semantic_failures": [],
+  "corrected_equivalence_failures": [],
+  "corrected_corruption_failures": [
+    "scoped positive state/non-occurrence pair is not exact"
+  ],
+  "corrected_passed": true,
+  "new_model_call": false,
+  "interpretation": "The saved v11 model output preserves the declared meaning. The frozen scorer failed only because it required a hand-authored proposition identifier instead of checking a consistent reference to the actual scoped proposition.",
+  "non_claims": [
+    "preregistered v11 pass",
+    "independent sign-off",
+    "held-out validity",
+    "representative theory coverage",
+    "compiler generality"
+  ]
+}

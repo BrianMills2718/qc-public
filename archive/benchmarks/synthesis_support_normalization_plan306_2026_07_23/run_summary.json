@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "plan": 306,
+  "date": "2026-07-23",
+  "decision": "continue-synthesis",
+  "independent_signoff": "SIGNED-OFF",
+  "provider_call_count": 0,
+  "additional_cost_usd": 0,
+  "application_count": 835,
+  "key_finding_count": 6,
+  "cross_cutting_pattern_count": 3,
+  "support_row_count": 9,
+  "selected_application_reference_count": 28,
+  "synthesis_statement_claim_count": 9,
+  "all_codes_application_derived": true,
+  "all_claim_anchors_selected": true,
+  "normalization_variant_count": 4,
+  "normalization_variants_identical": true,
+  "failure_control_count": 5,
+  "failure_controls_left_state_unchanged": true,
+  "focused_test_pass_count": 110,
+  "broad_test_pass_count": 1819,
+  "broad_test_skip_count": 1,
+  "inherited_failure_count": 7,
+  "article_finding_count": 8,
+  "article_finding_exclusion_count": 0,
+  "disposition_counts": {
+    "recovered_supported": 2,
+    "partial_supported": 5,
+    "missed_despite_available_evidence": 1
+  },
+  "earliest_boundary_counts": {
+    "synthesis": 4,
+    "coding": 2
+  },
+  "direct_quotation_presentation_count": 0
+}

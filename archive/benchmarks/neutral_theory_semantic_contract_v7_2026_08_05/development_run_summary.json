@@ -1,0 +1,20 @@
+{
+  "decision": "revise_before_heldout",
+  "error": "1 validation error for CoreTheoryExtractionIR\n  Value error, Core predicate 'contributes_to' does not permit relation family 'causal' [type=value_error, input_value={'theory_id': 'semantic_c...lary_namespace': 'core'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+  "error_type": "ValidationError",
+  "executed_revision": "913727bc1736c01b92dadbb0bb2630a6efeafe57",
+  "passed": false,
+  "preflight": {
+    "corruption_failures": [
+      "scoped positive/negative state pair is not exact"
+    ],
+    "passed": true,
+    "proposition_reference_fields_exposed": true,
+    "semantic_failures": []
+  },
+  "protocol_sha256": "36357c66750f3fe527f57ea2f7095697ce09de8be9635554fda76000f194f53a",
+  "response_schema_sha256": "4adb2e9d8ca8d82846803ec6c27251b7bb585ce3cb98c8734475718ce415e0c1",
+  "schema_version": 1,
+  "status": "invalid_before_scoring",
+  "trace_id": "qualitative_coding/theory-semantic-contract-v7-development/encoder"
+}

@@ -1,0 +1,120 @@
+{
+  "caution": "Aggregate error localization over a supplied D7 public-comparator baseline. It is not held-out, interview-domain, expert-parity, methodological-validity, superiority, or SOTA evidence.",
+  "checks": {
+    "aggregate_only_no_unit_rows": true,
+    "all_strata_sum_to_denominators": true,
+    "candidate_count_matches_metadata": true,
+    "gold_prediction_corpus_hash_match": true,
+    "gold_prediction_project_state_hash_match": true,
+    "known_prediction_target_claims": true,
+    "unique_prediction_exact_keys": true
+  },
+  "claim_strata": {
+    "exact_anchor_hit": {
+      "count": 24,
+      "rate": 0.375
+    },
+    "gold_document_only": {
+      "count": 17,
+      "rate": 0.265625
+    },
+    "no_gold_document": {
+      "count": 23,
+      "rate": 0.359375
+    }
+  },
+  "denominators": {
+    "gold_anchor_count": 131,
+    "gold_claim_document_pair_count": 71,
+    "prediction_count": 320,
+    "target_claim_count": 64
+  },
+  "gold_anchor_strata": {
+    "exact_anchor_hit": {
+      "count": 29,
+      "rate": 0.22137404580152673
+    },
+    "gold_document_only": {
+      "count": 53,
+      "rate": 0.40458015267175573
+    },
+    "no_gold_document": {
+      "count": 49,
+      "rate": 0.37404580152671757
+    }
+  },
+  "gold_claim_document_pair_strata": {
+    "exact_anchor_hit": {
+      "count": 24,
+      "rate": 0.3380281690140845
+    },
+    "gold_document_only": {
+      "count": 17,
+      "rate": 0.23943661971830985
+    },
+    "no_gold_document": {
+      "count": 30,
+      "rate": 0.4225352112676056
+    }
+  },
+  "input_sha256": {
+    "corpus": "d166c06ad8fa1e9f01c5a1ae2e6123f775e362ee5191b7e27786bf8a313362d2",
+    "gold_file": "73730d9607d89ec07fd1c62416d92feab6d80b89963c700f0d1eb8674f8985cd",
+    "prediction_file": "13a64c37d3cb4325ae263b4a496f795109c1d8061f4d22550ae282517a4136f0",
+    "project_state": "fefe8b87e8ac55c00d7933e1ef4f676a973b0a3091fe7ce048a4c74fd30652ce"
+  },
+  "package_type": "qualitative_coding.d7_retrieval_error_localization",
+  "prediction_strata": {
+    "exact_anchor_hit": {
+      "count": 29,
+      "rate": 0.090625
+    },
+    "gold_document_only": {
+      "count": 49,
+      "rate": 0.153125
+    },
+    "no_gold_document": {
+      "count": 242,
+      "rate": 0.75625
+    }
+  },
+  "rank_diagnostics": {
+    "exact_anchor_predictions_by_rank": {
+      "1": 14,
+      "2": 10,
+      "3": 1,
+      "4": 3,
+      "5": 1
+    },
+    "first_exact_anchor_hit_claims_by_rank": {
+      "1": 14,
+      "2": 7,
+      "4": 2,
+      "5": 1
+    },
+    "first_gold_document_hit_claims_by_rank": {
+      "1": 27,
+      "2": 7,
+      "3": 5,
+      "4": 1,
+      "5": 1
+    }
+  },
+  "run": {
+    "baseline_name": "retrieval_lexical_bm25_top5",
+    "bm25_b": 0.75,
+    "bm25_k1": 1.2,
+    "candidate_count": 320,
+    "candidates_per_claim": 5,
+    "contrary_cue_weight": 1.25,
+    "embedding_dimensions": null,
+    "embedding_model": null,
+    "expanded_term_weight": 0.5,
+    "max_budget": 0.0,
+    "max_targets": 64,
+    "retrieval_mode": "lexical_bm25",
+    "target_claim_count": 64
+  },
+  "schema_version": 1,
+  "status": "localized"
+}

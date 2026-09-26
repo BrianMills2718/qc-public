@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.annomi_d3_label_consensus_aggregate_summary",
+  "replay_date": "2026-07-22",
+  "model_name": "deepseek/deepseek-chat",
+  "trace_id": "qualitative_coding/d3-fixed-codebook/annomi-deepseek-2026-07-22-v1",
+  "new_model_calls": 0,
+  "inputs": {
+    "corpus_sha256": "45923c11cb8cd4b87f8f0b5330da70c737db764a1cdf1ef6fd2c4bc02316b4cf",
+    "gold_file_sha256": "a327caf09fe90702823734c5c7db30174053a735136213f16f926d0c5ae0e682",
+    "predictions_file_sha256": "3f71134b93d043e07ebc10e6d32e42bbba0609b58d90b0d3998c03ee3ec731e9",
+    "comparison_protocol_file_sha256": "f810d8369d73ce2a43a47a0dd6fd8bc15ec53ca894af32df1800126917a9020d"
+  },
+  "outputs": {
+    "scorecard_file_sha256": "a81a3d7beee3e92156b8ff4d593a743a246f8cc19762bc14490dd4daf5c1b466",
+    "comparison_preflight_status": "pass",
+    "human_consensus_status": "scored"
+  },
+  "error_accounting": {
+    "gold_unit_count": 428,
+    "correct_unit_count": 346,
+    "incorrect_unit_count": 82,
+    "unanimous_incorrect_unit_count": 15,
+    "non_unanimous_incorrect_unit_count": 67
+  },
+  "code_family_by_unanimity": {
+    "annomi.client_talk_type": {
+      "unanimous": {"unit_count": 58, "correct_count": 57, "accuracy": 0.9827586206896551},
+      "non_unanimous": {"unit_count": 154, "correct_count": 108, "accuracy": 0.7012987012987013}
+    },
+    "annomi.main_therapist_behaviour": {
+      "unanimous": {"unit_count": 112, "correct_count": 98, "accuracy": 0.875},
+      "non_unanimous": {"unit_count": 104, "correct_count": 83, "accuracy": 0.7980769230769231}
+    }
+  },
+  "unanimous_incorrect_confusion_counts": {
+    "annomi.client_talk_type.change": {
+      "annomi.client_talk_type.neutral": 1
+    },
+    "annomi.main_therapist_behaviour.other": {
+      "annomi.main_therapist_behaviour.reflection": 12
+    },
+    "annomi.main_therapist_behaviour.question": {
+      "annomi.main_therapist_behaviour.therapist_input": 1
+    },
+    "annomi.main_therapist_behaviour.reflection": {
+      "annomi.main_therapist_behaviour.therapist_input": 1
+    }
+  },
+  "gold_label_metrics": {
+    "annomi.client_talk_type.change": {"unit_count": 40, "correct_count": 34, "accuracy": 0.85, "unanimous_incorrect_count": 1},
+    "annomi.client_talk_type.neutral": {"unit_count": 139, "correct_count": 112, "accuracy": 0.8057553956834532, "unanimous_incorrect_count": 0},
+    "annomi.client_talk_type.sustain": {"unit_count": 33, "correct_count": 19, "accuracy": 0.5757575757575758, "unanimous_incorrect_count": 0},
+    "annomi.main_therapist_behaviour.other": {"unit_count": 62, "correct_count": 40, "accuracy": 0.6451612903225806, "unanimous_incorrect_count": 12},
+    "annomi.main_therapist_behaviour.question": {"unit_count": 66, "correct_count": 62, "accuracy": 0.9393939393939394, "unanimous_incorrect_count": 1},
+    "annomi.main_therapist_behaviour.reflection": {"unit_count": 44, "correct_count": 39, "accuracy": 0.8863636363636364, "unanimous_incorrect_count": 1},
+    "annomi.main_therapist_behaviour.therapist_input": {"unit_count": 44, "correct_count": 40, "accuracy": 0.9090909090909091, "unanimous_incorrect_count": 0}
+  },
+  "next_experiment_target": {
+    "boundary": "annomi.main_therapist_behaviour.other versus annomi.main_therapist_behaviour.reflection",
+    "rationale": "12 of 15 unanimous-unit errors are gold other predicted as reflection.",
+    "status": "exploratory_target_only"
+  },
+  "publication_boundary": {
+    "committed": ["aggregate label metrics", "aggregate confusion counts", "artifact hashes", "claim caveats"],
+    "local_only": ["dialogue corpus", "per-unit gold and vote metadata", "per-unit predictions and labels", "model rationales", "temporary project state", "full scorecard"]
+  },
+  "caveats": [
+    "Public comparator; not held out and contamination is not ruled out.",
+    "Error strata are observational and do not show that disagreement causes errors.",
+    "The localized boundary does not demonstrate that a prompt change will improve performance.",
+    "No expert-parity, methodological-validity, superiority, or SOTA claim."
+  ]
+}

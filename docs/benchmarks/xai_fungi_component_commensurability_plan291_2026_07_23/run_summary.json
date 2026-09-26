@@ -1,0 +1,72 @@
+{
+  "bundle_hashes": {
+    "bundle_manifest": "dce6d89c39e5b759f92b7587985bb6f1d8efaa1702b3610c141841c15f604499",
+    "component_commensurability": "9634bd41777edf14c7deafaea29468cd867f6ba1f7d7cadec6d4d3da11cc7396"
+  },
+  "component_counts": {
+    "component_count": 9,
+    "component_participant_opportunity_count": 351,
+    "evaluated_component_participant_count": 299,
+    "excluded_missing_component_count": 52,
+    "participant_count": 39
+  },
+  "component_shapes": [
+    {
+      "component_count": 5,
+      "human_code_count": 1,
+      "system_code_count": 1,
+      "topology": "one_to_one"
+    },
+    {
+      "component_count": 4,
+      "human_code_count": 2,
+      "system_code_count": 1,
+      "topology": "system_one_to_many"
+    }
+  ],
+  "input_failure_localization_manifest_sha256": "1dab31a007b67db23a5a6a1821454c6d7784759e3c2671b03c90c12e1fd13c89",
+  "model_calls_made": 0,
+  "pairwise_false_positive_accounting": {
+    "granularity_recovered_false_positive_count": 29,
+    "pairwise_false_positive_count": 94,
+    "residual_pairwise_false_positive_transition_count": 65
+  },
+  "pooled_component_metrics": {
+    "f1": 0.8392484342379959,
+    "false_negative": 29,
+    "false_positive": 48,
+    "precision": 0.8072289156626506,
+    "recall": 0.8739130434782608,
+    "specificity": 0.30434782608695654,
+    "true_negative": 21,
+    "true_positive": 201
+  },
+  "status": "ok",
+  "topology_metrics": [
+    {
+      "component_count": 5,
+      "false_negative": 9,
+      "false_positive": 31,
+      "missing": 52,
+      "specificity": 0.3404255319148936,
+      "topology": "one_to_one",
+      "true_negative": 16,
+      "true_positive": 87
+    },
+    {
+      "component_count": 4,
+      "false_negative": 20,
+      "false_positive": 17,
+      "missing": 0,
+      "specificity": 0.22727272727272727,
+      "topology": "system_one_to_many",
+      "true_negative": 5,
+      "true_positive": 114
+    }
+  ],
+  "trace_unchanged": {
+    "cost_usd": 2.4602542,
+    "logical_call_count": 98,
+    "trace_id": "qualitative_coding/xai-fungi-transfer-plan289-v2"
+  }
+}

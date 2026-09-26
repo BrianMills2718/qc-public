@@ -1,0 +1,9 @@
+{
+  "action": "replace",
+  "cursor_id": "plan254-qualitative-coding-p254-r03-v1",
+  "cursor_path": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki/.company-planning/active-execution.json",
+  "cursor_revision": 3,
+  "cursor_sha256": "fab7c99f1d397e0364df9921ce493bb12fb65e196ac725d25454c3ca4575a9a5",
+  "record_type": "plan_execution_cursor_mutation_receipt",
+  "schema_version": 1
+}

@@ -1,0 +1,25 @@
+{
+  "bridges": {
+    "created": [],
+    "preserved": [],
+    "skipped": [
+      "external-foundation"
+    ],
+    "updated": []
+  },
+  "created": [
+    ".wiki/config.json",
+    ".wiki/policy.md",
+    "wiki/_schema.md",
+    ".wiki/templates/page.md",
+    ".wiki/templates/query-output.md",
+    ".wiki/version",
+    "wiki/_index.md"
+  ],
+  "event": ".wiki/events/20260901T090825942150Z-965dcebb.json",
+  "preserved": [],
+  "updated": [],
+  "vault": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki",
+  "workspace": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki"
+}
+

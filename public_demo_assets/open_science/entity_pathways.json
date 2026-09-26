@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "source_state_sha256": "c2d2f7caad36e97609b021eb23c16dfedf420489728427189b04e3a9f81e01a9",
+  "analytic_goal_sha256": "cea8652e22b7b2d6a214dfb8b44dfd487d2009d3079cb25a67c10c96460f1f24",
+  "source_case_profiles_sha256": "a2352b912cedc9a92d57bcbf26b84bd713b77a12b13f20d64d81a3e704de9dde",
+  "model_name": "openrouter/openai/gpt-5.6-terra",
+  "reasoning_effort": "medium",
+  "trace_id": "qualitative_coding/demo/entity-pathways-v1-terra",
+  "logical_call_id": "llmcall_20fb6f07d6034d7bb3deb6e5eb083dd6",
+  "prompt_revision": "public-entity-pathways-v1",
+  "proposal": {
+    "nodes": [
+      {
+        "entity_id": "open_science_practice",
+        "name": "Open Science",
+        "entity_type": "practice",
+        "description": "Research practice emphasizing accessible, transparent, and reviewable research outputs and processes."
+      },
+      {
+        "entity_id": "open_access_publishing",
+        "name": "Open-access publishing",
+        "entity_type": "practice",
+        "description": "Making research publications freely accessible to readers."
+      },
+      {
+        "entity_id": "data_sharing",
+        "name": "Data sharing",
+        "entity_type": "practice",
+        "description": "Making research datasets available for inspection, reuse, or reanalysis."
+      },
+      {
+        "entity_id": "code_sharing",
+        "name": "Code sharing",
+        "entity_type": "practice",
+        "description": "Making analysis scripts, software, and computational code available."
+      },
+      {
+        "entity_id": "research_materials",
+        "name": "Research materials",
+        "entity_type": "research_object",
+        "description": "Study instruments, methods, supplementary files, annotation schemes, and related materials."
+      },
+      {
+        "entity_id": "research_repositories",
+        "name": "Research repositories",
+        "entity_type": "infrastructure",
+        "description": "Platforms used to deposit and access research data, code, and supplementary materials."
+      },
+      {
+        "entity_id": "osf",
+        "name": "Open Science Framework",
+        "entity_type": "infrastructure",
+        "description": "A repository platform used to share data, code, preregistrations, and study materials."
+      },
+      {
+        "entity_id": "preregistration",
+        "name": "Preregistration",
+        "entity_type": "practice",
+        "description": "Recording hypotheses and analytic plans before conducting or completing analyses."
+      },
+      {
+        "entity_id": "reproducibility",
+        "name": "Reproducibility",
+        "entity_type": "practice",
+        "description": "Ability for others to inspect, rerun, replicate, or evaluate research procedures and findings."
+      },
+      {
+        "entity_id": "documentation_and_curation",
+        "name": "Documentation and curation",
+        "entity_type": "practice",
+        "description": "Preparing interpretable, reusable, and well-described files, workflows, and metadata for sharing."
+      },
+      {
+        "entity_id": "human_participant_data",
+        "name": "Human-participant data",
+        "entity_type": "research_object",
+        "description": "Data involving participants, including recordings, transcripts, questionnaires, and clinical data."
+      },
+      {
+        "entity_id": "corpus_data",
+        "name": "Corpus data",
+        "entity_type": "research_object",
+        "description": "Compiled linguistic corpora and their annotated or derived elements."
+      },
+      {
+        "entity_id": "privacy_and_consent",
+        "name": "Privacy and consent requirements",
+        "entity_type": "constraint",
+        "description": "Ethical and legal obligations to protect participant identity and honor consent conditions."
+      },
+      {
+        "entity_id": "copyright_and_permissions",
+        "name": "Copyright and permissions",
+        "entity_type": "constraint",
+        "description": "Legal rights and permissions governing release, reuse, and distribution of research materials."
+      },
+      {
+        "entity_id": "training_and_mentorship",
+        "name": "Training and mentorship",
+        "entity_type": "practice",
+        "description": "Courses, workshops, supervisors, peers, and local advocates that build open-practice capability."
+      },
+      {
+        "entity_id": "journals_and_publishers",
+        "name": "Journals and publishers",
+        "entity_type": "institution",
+        "description": "Publication institutions that can set sharing expectations and open-access arrangements."
+      },
+      {
+        "entity_id": "institutional_funding",
+        "name": "Institutional funding",
+        "entity_type": "institution",
+        "description": "University, funder, or other financial support for publishing and open-practice implementation."
+      },
+      {
+        "entity_id": "career_incentives",
+        "name": "Career incentives and evaluation",
+        "entity_type": "constraint",
+        "description": "Promotion, prestige, and publication incentives that shape researchers' willingness to share."
+      }
+    ],
+    "pathways": [
+      {
+        "pathway_id": "p01",
+        "source_id": "open_science_practice",
+        "target_id": "open_access_publishing",
+        "relationship_type": "includes",
+        "proposition": "Open Science is described as including freely accessible research publications.",
+        "evidence_application_ids": [
+          "6e3ab384-fbec-4469-8f1e-a1dd33dda154",
+          "a0f3d39b-06dd-416f-ae7a-56f426813743"
+        ]
+      },
+      {
+        "pathway_id": "p02",
+        "source_id": "open_science_practice",
+        "target_id": "data_sharing",
+        "relationship_type": "includes",
+        "proposition": "Open Science commonly includes making research data available for inspection and reuse.",
+        "evidence_application_ids": [
+          "3f7f6725-6598-4b54-bf44-8771b55f5a59",
+          "cae65afc-cbf4-430f-a748-62c17266a99b"
+        ]
+      },
+      {
+        "pathway_id": "p03",
+        "source_id": "open_science_practice",
+        "target_id": "code_sharing",
+        "relationship_type": "includes",
+        "proposition": "Open Science includes sharing scripts, software, or code used in research.",
+        "evidence_application_ids": [
+          "6006382e-3f58-4536-b604-a8ec8927fd8d",
+          "a0f3d39b-06dd-416f-ae7a-56f426813743"
+        ]
+      },
+      {
+        "pathway_id": "p04",
+        "source_id": "data_sharing",
+        "target_id": "reproducibility",
+        "relationship_type": "enables",
+        "proposition": "Shared data enables others to inspect, reanalyze, and assess research results.",
+        "evidence_application_ids": [
+          "abb283a9-e15b-49f6-9562-a9d811e6dfa6",
+          "c7d056cd-9e44-42f1-a789-b0843ae16b42"
+        ]
+      },
+      {
+        "pathway_id": "p05",
+        "source_id": "code_sharing",
+        "target_id": "reproducibility",
+        "relationship_type": "enables",
+        "proposition": "Sharing code and computational context supports inspection and reproduction of analyses.",
+        "evidence_application_ids": [
+          "3f7f6725-6598-4b54-bf44-8771b55f5a59",
+          "6006382e-3f58-4536-b604-a8ec8927fd8d"
+        ]
+      },
+      {
+        "pathway_id": "p06",
+        "source_id": "research_materials",
+        "target_id": "reproducibility",
+        "relationship_type": "enables",
+        "proposition": "Accessible procedures and research materials allow research to be traced, reproduced, and critically evaluated.",
+        "evidence_application_ids": [
+          "f1c2268e-31e5-4897-a84d-e7357b2a954a",
+          "1b89f1a2-24c9-44ba-868b-63ff4fc2fef8"
+        ]
+      },
+      {
+        "pathway_id": "p07",
+        "source_id": "preregistration",
+        "target_id": "reproducibility",
+        "relationship_type": "supports",
+        "proposition": "Preregistration and transparent reporting of departures from plans support reviewable and reproducible research.",
+        "evidence_application_ids": [
+          "3f214336-65e5-4208-b7dc-1a5485b651a5",
+          "66b43e35-3e68-435f-925e-3f8004fd69ee"
+        ]
+      },
+      {
+        "pathway_id": "p08",
+        "source_id": "osf",
+        "target_id": "data_sharing",
+        "relationship_type": "hosts",
+        "proposition": "Researchers use OSF to share research data.",
+        "evidence_application_ids": [
+          "17c2e672-80ce-44ba-a4d1-4b2cd15db6bf",
+          "41ec72d7-657a-4178-bf5b-35471f5161cc"
+        ]
+      },
+      {
+        "pathway_id": "p09",
+        "source_id": "osf",
+        "target_id": "code_sharing",
+        "relationship_type": "hosts",
+        "proposition": "Researchers use OSF to share analysis scripts and code.",
+        "evidence_application_ids": [
+          "41ec72d7-657a-4178-bf5b-35471f5161cc",
+          "f4f37eb4-4fcf-4800-80df-c6b7d69108e1"
+        ]
+      },
+      {
+        "pathway_id": "p10",
+        "source_id": "osf",
+        "target_id": "preregistration",
+        "relationship_type": "hosts",
+        "proposition": "Researchers use OSF to share preregistration materials.",
+        "evidence_application_ids": [
+          "41ec72d7-657a-4178-bf5b-35471f5161cc"
+        ]
+      },
+      {
+        "pathway_id": "p11",
+        "source_id": "research_repositories",
+        "target_id": "data_sharing",
+        "relationship_type": "supports",
+        "proposition": "Repositories provide infrastructure for depositing and accessing research data.",
+        "evidence_application_ids": [
+          "2811696c-d84a-440f-b98b-c508bec29c6b",
+          "6006382e-3f58-4536-b604-a8ec8927fd8d"
+        ]
+      },
+      {
+        "pathway_id": "p12",
+        "source_id": "documentation_and_curation",
+        "target_id": "data_sharing",
+        "relationship_type": "enables",
+        "proposition": "Preparing sharable data requires documentation, cleaning, anonymization, and curation work.",
+        "evidence_application_ids": [
+          "c3f20507-d78d-4655-9f51-44ccb6a727fc",
+          "54d68cea-e5d2-4708-8641-3145b200f733",
+          "6e66b799-417a-4855-accf-f68ae7ef9537"
+        ]
+      },
+      {
+        "pathway_id": "p13",
+        "source_id": "documentation_and_curation",
+        "target_id": "reproducibility",
+        "relationship_type": "supports",
+        "proposition": "Rigorous documentation of planning, research, and publication supports transparency and later reuse.",
+        "evidence_application_ids": [
+          "20f73a2c-329f-46e0-842c-9f15b7407221",
+          "e9fcbadd-5ea0-4a5b-9e94-cb898a336589"
+        ]
+      },
+      {
+        "pathway_id": "p14",
+        "source_id": "privacy_and_consent",
+        "target_id": "human_participant_data",
+        "relationship_type": "governs_sharing_of",
+        "proposition": "Privacy and consent conditions govern whether human-participant data can be openly released.",
+        "evidence_application_ids": [
+          "0aa6a9f4-2c1f-494a-a545-76b38798fa50",
+          "97622f85-4dba-40c0-9ecd-23f96cf90eec",
+          "96978c3e-046d-47a8-ac11-153c5ca60833"
+        ]
+      },
+      {
+        "pathway_id": "p15",
+        "source_id": "privacy_and_consent",
+        "target_id": "data_sharing",
+        "relationship_type": "constrains",
+        "proposition": "Privacy, anonymization, and consent needs require selective or partial data sharing rather than universal release.",
+        "evidence_application_ids": [
+          "ca7b152c-2423-4ff6-a22b-90f2d3117717",
+          "966de1df-0fd2-4381-b2b8-77136ad7c8a3",
+          "daed68f4-4097-4506-ae24-fc2c1acb4ead"
+        ]
+      },
+      {
+        "pathway_id": "p16",
+        "source_id": "copyright_and_permissions",
+        "target_id": "corpus_data",
+        "relationship_type": "restricts_release_of",
+        "proposition": "Copyright can prevent release of compiled corpus data and limit later access and reanalysis.",
+        "evidence_application_ids": [
+          "6715bbdf-e8ea-461d-bf62-3de35b8790b2",
+          "d8b26b3e-6a7d-48a8-a537-2d53f983e5a4",
+          "f111b9b8-ed82-4633-ae02-34705ad5f87c"
+        ]
+      },
+      {
+        "pathway_id": "p17",
+        "source_id": "copyright_and_permissions",
+        "target_id": "data_sharing",
+        "relationship_type": "constrains",
+        "proposition": "Copyright and permissions can require controlled access, partial sharing, or non-release of datasets.",
+        "evidence_application_ids": [
+          "e1198be0-8565-4563-9f85-f53da031b7eb",
+          "ff4b2808-13ba-434d-9075-b97fd216c22d",
+          "28808c7b-de1b-47cc-841d-ec182be3cd71"
+        ]
+      },
+      {
+        "pathway_id": "p18",
+        "source_id": "corpus_data",
+        "target_id": "data_sharing",
+        "relationship_type": "is_often_suited_to",
+        "proposition": "Corpus linguistics is described as comparatively conducive to sharing because corpora are intended for community use.",
+        "evidence_application_ids": [
+          "2b58f368-43dc-45a8-ad7e-7ee891d97198",
+          "e2ea1da2-1717-42c6-bb22-de7dc1b5676b"
+        ]
+      },
+      {
+        "pathway_id": "p19",
+        "source_id": "training_and_mentorship",
+        "target_id": "open_science_practice",
+        "relationship_type": "builds_capacity_for",
+        "proposition": "Practical training, workshops, supervisors, peers, and mentors support adoption of open practices.",
+        "evidence_application_ids": [
+          "8266f3a2-aa76-4b7d-953a-50c40401d178",
+          "b37317a2-33fc-4838-9951-80590e5c07d9",
+          "2c9e8bcb-6251-4432-a399-6678a7b5f908"
+        ]
+      },
+      {
+        "pathway_id": "p20",
+        "source_id": "training_and_mentorship",
+        "target_id": "documentation_and_curation",
+        "relationship_type": "develops",
+        "proposition": "Technical education is needed to improve code commenting, interpretability, and other sharing skills.",
+        "evidence_application_ids": [
+          "eac1f58c-a477-4713-8cb9-1f3e1c0b557f",
+          "085ba07e-b9cd-40dc-8186-32ce2856f4ea",
+          "4ed2c8ab-71d1-40fa-a4a2-0ab7f36c4674"
+        ]
+      },
+      {
+        "pathway_id": "p21",
+        "source_id": "journals_and_publishers",
+        "target_id": "data_sharing",
+        "relationship_type": "can_require",
+        "proposition": "Publication standards and journal-level expectations can make sharing materials an expected publication practice.",
+        "evidence_application_ids": [
+          "70c372ad-cebf-4260-b4bd-1884c1ebfa80",
+          "9fdc3b73-bc7a-45a5-a9fd-2aa1b0606164",
+          "67c24769-3762-4bb2-96cf-0049f3885911"
+        ]
+      },
+      {
+        "pathway_id": "p22",
+        "source_id": "institutional_funding",
+        "target_id": "open_access_publishing",
+        "relationship_type": "enables",
+        "proposition": "Institutional or other funding enables open-access publication that researchers may otherwise be unable to afford.",
+        "evidence_application_ids": [
+          "3b8a4668-ba62-4917-8979-15a4705b126b",
+          "6d20b20d-1c4e-4c4a-a44a-89a184562825",
+          "f330dccd-12ac-4999-815b-34413d5d89cb"
+        ]
+      },
+      {
+        "pathway_id": "p23",
+        "source_id": "open_access_publishing",
+        "target_id": "institutional_funding",
+        "relationship_type": "requires_support_from",
+        "proposition": "Open-access books and other publication forms can require multiple sources of financial support.",
+        "evidence_application_ids": [
+          "35fa679d-9548-4207-978e-a2729b46ee72",
+          "16919ccc-06c0-48b2-93f0-73204534e1bd",
+          "52b92a76-f16e-48fa-8427-b11f97bde56e"
+        ]
+      },
+      {
+        "pathway_id": "p24",
+        "source_id": "career_incentives",
+        "target_id": "data_sharing",
+        "relationship_type": "discourages",
+        "proposition": "Limited individual career rewards and fears that others will benefit first from labor-intensive data can discourage data release.",
+        "evidence_application_ids": [
+          "cd2d4993-9020-4d19-8609-2cae21303a63",
+          "265f7897-abb9-488c-acbf-053b55e2b937",
+          "54ad4b1f-3947-4476-99ea-5fbad31de198",
+          "0e683a11-54d5-45de-8722-3c09e7fbba91"
+        ]
+      },
+      {
+        "pathway_id": "p25",
+        "source_id": "career_incentives",
+        "target_id": "open_science_practice",
+        "relationship_type": "shapes_uptake_of",
+        "proposition": "Inadequate incentives are identified as a reason for low uptake of Open Science practices.",
+        "evidence_application_ids": [
+          "f0f6df2c-22bb-455a-9d38-29d310102f90",
+          "80128947-c2be-4e27-be6c-14cefc6bface"
+        ]
+      },
+      {
+        "pathway_id": "p26",
+        "source_id": "institutional_funding",
+        "target_id": "open_science_practice",
+        "relationship_type": "supports",
+        "proposition": "Funding and incentives are proposed alongside mandates to expand Open Science uptake.",
+        "evidence_application_ids": [
+          "cb872dc8-119b-4282-814e-1fd310136eb8",
+          "2ce97324-237e-44c2-846c-f89b351429e7",
+          "5ed9ca07-478c-4b4c-a76d-0e51ab6e6c9b"
+        ]
+      }
+    ]
+  }
+}

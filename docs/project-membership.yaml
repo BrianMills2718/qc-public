@@ -1,0 +1,36 @@
+schema_version: 1.1.0
+project_id: project-qualitative-coding
+display_name: Qualitative Coding Analysis
+context_epoch: 1
+revision_policy:
+  development: moving_checkout
+  evidence: exact_revision
+repositories:
+  - repository_id: qualitative_coding
+    role: primary
+    workspace: default
+    authority_entrypoints:
+      - AGENTS.md
+      - docs/VISION_AND_ARCHITECTURE.md
+      - docs/CURRENT_STATE_AND_ROADMAP.md
+      - docs/METHODS_AND_THEORY.md
+    contract_seams: []
+  - repository_id: llm_client
+    role: supporting
+    workspace: on_claim
+    authority_entrypoints:
+      - AGENTS.md
+      - README.md
+    contract_seams:
+      - python-package:llm_client
+  - repository_id: theory-forge
+    role: supporting
+    workspace: on_claim
+    authority_entrypoints:
+      - AGENTS.md
+      - README.md
+    contract_seams:
+      - theory-entman-adapter
+wiki:
+  repository_id: qualitative_coding
+  path: wiki/projects/qualitative-coding.md

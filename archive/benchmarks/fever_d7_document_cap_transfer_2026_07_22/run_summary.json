@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.fever_d7_document_cap_transfer_summary",
+  "protocol_id": "fever-d7-document-cap-transfer-top5-v1",
+  "inputs": {
+    "project_id": "fever-d7-transfer-public-comparator-v1",
+    "project_state_sha256": "deaf958712c075243c603b55869f74fa05cfa6b53d925587d8bd01d0a32cdbdb",
+    "corpus_sha256": "6ec79261519f7a6d916dbc8b7daadcd93f78f2a40e946e25f38b36d6695e4fd1",
+    "gold_anchor_count": 163,
+    "target_claim_count": 116,
+    "candidates_per_claim": 5,
+    "max_budget": 0.0
+  },
+  "prediction_sha256": {
+    "lexical_bm25": "7ff71abfe8b10cf1420528c15e335c2e127dc777d28a81873fea28cb9885c1a8",
+    "lexical_bm25_document_cap_2": "7ad625ae811dd1f63317bc3e34bf10c6b554a8ac064dc46faa9854838509ff62",
+    "lexical_bm25_document_cap_3": "b769a3ad512bd1620f220f560c3864d7a62393845dc66ba26b046dd0a9fb4f72"
+  },
+  "results": {
+    "lexical_bm25": {
+      "true_positives": 73,
+      "false_positives": 507,
+      "false_negatives": 90,
+      "recall": 0.44785276073619634,
+      "precision": 0.12586206896551724,
+      "f1": 0.19650067294751009,
+      "exact_hit_claims": 71,
+      "gold_document_only_claims": 18,
+      "no_gold_document_claims": 27
+    },
+    "lexical_bm25_document_cap_2": {
+      "true_positives": 70,
+      "false_positives": 510,
+      "false_negatives": 93,
+      "recall": 0.4294478527607362,
+      "precision": 0.1206896551724138,
+      "f1": 0.18842530282637956,
+      "exact_hit_claims": 69,
+      "gold_document_only_claims": 20,
+      "no_gold_document_claims": 27
+    },
+    "lexical_bm25_document_cap_3": {
+      "true_positives": 71,
+      "false_positives": 509,
+      "false_negatives": 92,
+      "recall": 0.43558282208588955,
+      "precision": 0.12241379310344827,
+      "f1": 0.19111709286675638,
+      "exact_hit_claims": 70,
+      "gold_document_only_claims": 19,
+      "no_gold_document_claims": 27
+    }
+  },
+  "decision": {
+    "status": "neither_cap_nominated",
+    "reason": "Neither cap strictly exceeded the unchanged baseline's 73 exact true positives.",
+    "default_changed": false,
+    "scifact_confirmation_authorized": false
+  },
+  "verification": {
+    "prediction_packages_valid": true,
+    "protocol_preflight_passed": true,
+    "artifact_verified": true,
+    "all_claims_filled_to_five": true,
+    "declared_document_caps_respected": true,
+    "prediction_reruns_byte_identical": true,
+    "localization_reruns_byte_identical": true,
+    "comparison_report_sha256": "c7c198d99745095a1178f6b07db230e34b91b47ef1a1055a0df3b38b866c2158",
+    "artifact_manifest_sha256": "1716399e3ba6f93b74fa7e033a9fdd5ae87ced8130ef866c012ca2f99d85f1ba",
+    "localization_sha256": {
+      "lexical_bm25": "74dece3f6bbdaa09085324d15f34f23a162a4d65218ea487d02532c279c39c9b",
+      "lexical_bm25_document_cap_2": "da0e96aa3c05e34d399c026b5b631f713567a60b0a814054c894b40d842edaf5",
+      "lexical_bm25_document_cap_3": "c6c41d90f140ec29f41ba37e8b18778135d5b822c84a038d9ee63e099afa29de"
+    }
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_or_claim_text_committed": false,
+    "gold_or_predictions_committed": false,
+    "comparison_or_localization_rows_committed": false
+  },
+  "claims": {
+    "held_out": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

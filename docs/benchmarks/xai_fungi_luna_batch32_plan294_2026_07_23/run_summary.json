@@ -1,0 +1,69 @@
+{
+  "baseline": {
+    "completion_tokens": 17776,
+    "cost_usd": 0.251425,
+    "latency_seconds": 140.828,
+    "logical_call_count": 8,
+    "prompt_tokens": 115820,
+    "total_tokens": 133596
+  },
+  "batch32": {
+    "completion_tokens": 14445,
+    "cost_usd": 0.22560550000000001,
+    "latency_seconds": 102.326,
+    "logical_call_count": 6,
+    "prompt_tokens": 111152,
+    "total_tokens": 125597
+  },
+  "claim_boundary": {
+    "coding_validity": false,
+    "default_change": false,
+    "expert_parity": false,
+    "full_corpus_authorized": false,
+    "human_outcomes_opened": false,
+    "sota": false,
+    "superiority": false
+  },
+  "decision": "cost_promising_not_promoted",
+  "deltas": {
+    "completion_tokens": -3331,
+    "cost_ratio": 0.8973073481157403,
+    "cost_usd": -0.025819499999999995,
+    "prompt_tokens": -4668,
+    "total_tokens": -7999
+  },
+  "fidelity": {
+    "application_count_ratio": 0.8877551020408163,
+    "coded_no_code_agreement": 0.9567567567567568,
+    "exact_code_set_agreement": 0.4540540540540541,
+    "micro_f1": 0.7513513513513513,
+    "minimum_supported_code_recall": 0.23529411764705882
+  },
+  "gates": {
+    "all_passed": false,
+    "application_count_ratio": true,
+    "coded_no_code_agreement": true,
+    "complete_coverage": true,
+    "exact_code_set_agreement": false,
+    "execution_route": true,
+    "micro_f1": false,
+    "supported_code_recall": false,
+    "usage_detail_schema": true
+  },
+  "hashes": {
+    "checkpoint": "05c7ec8eccec7a9bbbe33a04867a2c25daf9330988df767506072552a1079383",
+    "control": "124c096c483cd4ee0043acc34338067fd92467db2e26205143b21bf80124f0a4"
+  },
+  "reasoning_accounting": {
+    "completion_minus_visible_tokens": 9463,
+    "detail_complete": true,
+    "non_reasoning_completion_tokens": 5060,
+    "non_reasoning_minus_visible_residual_tokens": 78,
+    "reasoning_share_of_completion": 0.6497057805469021,
+    "reasoning_share_of_completion_minus_visible": 0.9917573708126387,
+    "reasoning_tokens": 9385,
+    "visible_response_tokenizer": "o200k_base",
+    "visible_response_tokens": 4982
+  },
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "adapter": "repository",
+  "authority": "approved-architecture",
+  "capture_variant_of": null,
+  "captured_at": "2026-09-01T09:10:07Z",
+  "classification": "internal",
+  "external_key": null,
+  "id": "src-repository-85d379f657ba",
+  "mime": "text/markdown",
+  "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/VISION_AND_ARCHITECTURE.md",
+  "original_path": "raw/sources/2026/src-repository-85d379f657ba/original/VISION_AND_ARCHITECTURE.md",
+  "pointer_only": false,
+  "published_at": null,
+  "schema_version": 1,
+  "sha256": "85d379f657baab5457c72bf133039ba7b15145df68877e67d20d4c6f203f0000",
+  "source_type": "architecture",
+  "supersedes": [],
+  "title": "Qualitative Coding Vision and Architecture"
+}

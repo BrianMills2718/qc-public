@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "run_decision": "invalid_run",
+  "diagnosis": "Encoder A was schema-valid and preserved feedback through a directional relation whose temporal form was feedback, but the oracle required one exact feeds_back_to serialization. Encoder B retained one disconnected subject reference and failed the structural contract.",
+  "oracle_change": "Move materially equivalent feedback interpretation to blind reconstruction rather than require one exact predicate tree.",
+  "prompt_change": "Add a final weak-connectivity self-check after the untrusted source block.",
+  "reviewer_calls_started": 0,
+  "claim_boundary": "This post-hoc diagnosis is developmental and is not held-out evaluation evidence."
+}

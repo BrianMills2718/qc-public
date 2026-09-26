@@ -1,0 +1,19 @@
+{
+  "adapter": "repository",
+  "authority": "current-roadmap",
+  "capture_variant_of": null,
+  "captured_at": "2026-09-01T09:10:07Z",
+  "classification": "internal",
+  "external_key": null,
+  "id": "src-repository-34fd0dfbad94",
+  "mime": "text/markdown",
+  "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/CURRENT_STATE_AND_ROADMAP.md",
+  "original_path": "raw/sources/2026/src-repository-34fd0dfbad94/original/CURRENT_STATE_AND_ROADMAP.md",
+  "pointer_only": false,
+  "published_at": null,
+  "schema_version": 1,
+  "sha256": "34fd0dfbad9442b569bb8437606eee57c25bedf1216d8002dc951bbc7330a952",
+  "source_type": "roadmap",
+  "supersedes": [],
+  "title": "Qualitative Coding Current State and Roadmap"
+}

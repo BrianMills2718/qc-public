@@ -1,0 +1,70 @@
+{
+  "agent_integration": {
+    "mode": "external-foundation"
+  },
+  "capture_exclude": [
+    ".obsidian/**",
+    ".agents/**",
+    ".claude/**",
+    ".codex/**",
+    ".opencode/**",
+    ".wiki/**",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "raw/**",
+    "wiki/**",
+    "outputs/**",
+    "log/**"
+  ],
+  "defaults": {
+    "authority": "unknown",
+    "classification": "internal",
+    "freshness_sla_days": null
+  },
+  "exports": {
+    "site": {
+      "addons": {
+        "search": {
+          "enabled": true
+        }
+      },
+      "theme": "default",
+      "theme_options": {}
+    }
+  },
+  "files": {
+    "backlinks": "wiki/_backlinks.json",
+    "base": "wiki/Wiki.base",
+    "catalog": "wiki/_catalog.md",
+    "index": "wiki/_index.md",
+    "policy": ".wiki/policy.md",
+    "schema": "wiki/_schema.md",
+    "sources": "wiki/_sources.md"
+  },
+  "governance": {
+    "legacy_source_references": "preserve",
+    "page_exclude": [],
+    "require_derived_page_authority": false
+  },
+  "language": "auto",
+  "paths": {
+    "events": ".wiki/events",
+    "human_owned": [
+      "data",
+      "inbox",
+      "notes"
+    ],
+    "legacy_raw_entries": "raw/entries",
+    "outputs": "outputs",
+    "raw_derived": "raw/derived",
+    "raw_sources": "raw/sources",
+    "state": ".wiki/state",
+    "transactions": ".wiki/transactions",
+    "wiki": "wiki"
+  },
+  "query": {
+    "max_bytes": 4096,
+    "token_estimator": "utf8-bytes-ceil-div-4"
+  },
+  "schema_version": 1
+}

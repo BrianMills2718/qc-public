@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "qc-public",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "routes": [
+    {"pattern": "qual.brianmills.dev/*", "zone_name": "brianmills.dev"}
+  ],
+  "observability": {"enabled": true},
+  "vars": {
+    // The full workbench on Brian's personal netcup VPS, reached through the
+    // Cloudflare tunnel `personal-vps` (personal-vps `apps/qual`).
+    "QC_BACKEND_ORIGIN": "https://qual-api.brianmills.dev"
+  },
+  // The Cloudflare Container this Worker used to run is gone: its disk was
+  // ephemeral, so every restart destroyed the projects visitors had created.
+  // Migration v2 deletes the Durable Object class that addressed it.
+  "migrations": [
+    {"tag": "v1", "new_sqlite_classes": ["QCPublicContainer"]},
+    {"tag": "v2", "deleted_classes": ["QCPublicContainer"]}
+  ],
+  "upload_source_maps": true
+}

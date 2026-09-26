@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "project": "qualitative_coding",
+  "canonical_revision": "9800a831f253df1f6ac4e6ee6f5c5ac5f12e0727",
+  "foundation_revision": "59fac1d8b3ff8d885f4fbba2d34e18b1a1004c09",
+  "root_entrypoint_verified": true,
+  "within_four_hops": true,
+  "strict_lint_clean": true,
+  "query_budget_bytes": 4096,
+  "query_file_backs_valid": true,
+  "duplicate_authority_candidates": 0,
+  "passed": true
+}

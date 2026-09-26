@@ -1,0 +1,12 @@
+{
+  "abductive_candidates_count": 2,
+  "active_decisions": 4,
+  "applications_count": 6,
+  "claims_count": 4,
+  "codes_count": 3,
+  "current_phase": "Negative Case",
+  "existing_decisions": 4,
+  "inactive_decisions": 0,
+  "pipeline_status": "completed",
+  "relationships_count": 3
+}

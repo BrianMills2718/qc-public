@@ -1,0 +1,615 @@
+{
+  "decision": "revise_representation",
+  "encoder_runs": [
+    {
+      "failures": [
+        "P1:constitutive/noncausal distinction changed",
+        "P3:possible ordered movement changed",
+        "P5:nested deliberative mechanism changed",
+        "P6:descriptive bundle/insufficiency changed"
+      ],
+      "label": "A",
+      "model": "codex/gpt-5.6-terra",
+      "output": {
+        "encodings": [
+          {
+            "causal_projection_allowed": false,
+            "configurational_form": "descriptive_bundle",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "files",
+                  "identifiable versions",
+                  "connections",
+                  "decision documentation needed to find and assess what was done"
+                ],
+                "minimum_satisfied": null,
+                "operator": "descriptive_bundle",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "condition",
+                "transition_origin": null
+              }
+            ],
+            "modality": "necessary",
+            "nested_relations": [],
+            "proposition_id": "P1",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "bounds_scope",
+                "kind": "boundary",
+                "label": "Organization as free publication or an isolated deposit is not the specified form of openness.",
+                "target": "root"
+              }
+            ],
+            "relation_type": "constitutive",
+            "roles": [
+              {
+                "label": "research record organized as linked, discoverable, and interpretable",
+                "ref_kind": "configuration",
+                "role": "constituting_arrangement"
+              },
+              {
+                "label": "research record with assessable participation",
+                "ref_kind": "configuration",
+                "role": "constituted_phenomenon"
+              }
+            ],
+            "root_predicate": "constitutes",
+            "temporal_form": "atemporal"
+          },
+          {
+            "causal_projection_allowed": false,
+            "configurational_form": "conjunction",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "practical models",
+                  "direct exchange",
+                  "accessible support"
+                ],
+                "minimum_satisfied": null,
+                "operator": "all_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "strategy",
+                "transition_origin": null
+              }
+            ],
+            "modality": "possible",
+            "nested_relations": [],
+            "proposition_id": "P3",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "blocks_sufficiency_reading",
+                "kind": "exception",
+                "label": "Attendance, endorsement, or consumption alone does not establish routine contribution.",
+                "target": "pathway"
+              }
+            ],
+            "relation_type": "functional_enablement",
+            "roles": [
+              {
+                "label": "situated exposure",
+                "ref_kind": "state",
+                "role": "condition"
+              },
+              {
+                "label": "movement from awareness toward contribution",
+                "ref_kind": "process",
+                "role": "pathway"
+              },
+              {
+                "label": "routine contribution",
+                "ref_kind": "state",
+                "role": "outcome"
+              }
+            ],
+            "root_predicate": "supports_movement",
+            "temporal_form": "ordered_sequence"
+          },
+          {
+            "causal_projection_allowed": true,
+            "configurational_form": "descriptive_bundle",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "cleaning",
+                  "anonymization",
+                  "repository curation",
+                  "permissions",
+                  "priority concerns",
+                  "criticism",
+                  "publication pressure"
+                ],
+                "minimum_satisfied": null,
+                "operator": "descriptive_bundle",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "condition",
+                "transition_origin": null
+              },
+              {
+                "group_force": "inclusive_alternative",
+                "inference_policy": "memberwise_permitted",
+                "members": [
+                  "delayed disclosure",
+                  "restricted disclosure",
+                  "minimum-compliance disclosure"
+                ],
+                "minimum_satisfied": 1,
+                "operator": "any_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "strategy",
+                "transition_origin": null
+              }
+            ],
+            "modality": "possible",
+            "nested_relations": [
+              {
+                "predicate": "weighs_in_disclosure_decision",
+                "relation_type": "causal",
+                "role": "mechanism",
+                "roles": [
+                  {
+                    "label": "researchers",
+                    "ref_kind": "entity",
+                    "role": "actor"
+                  },
+                  {
+                    "label": "individualized disclosure-related work and pressures",
+                    "ref_kind": "configuration",
+                    "role": "considerations"
+                  },
+                  {
+                    "label": "disclosure decision",
+                    "ref_kind": "state",
+                    "role": "outcome"
+                  }
+                ],
+                "temporal_form": "atemporal"
+              }
+            ],
+            "proposition_id": "P5",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "preserves_valuing_openness",
+                "kind": "moderator",
+                "label": "Researchers may value openness while favoring these disclosure forms.",
+                "target": "mechanism"
+              }
+            ],
+            "relation_type": "causal",
+            "roles": [
+              {
+                "label": "individualized handling of disclosure-related work and pressures",
+                "ref_kind": "configuration",
+                "role": "context"
+              },
+              {
+                "label": "researchers",
+                "ref_kind": "entity",
+                "role": "actor"
+              },
+              {
+                "label": "disclosure deliberation",
+                "ref_kind": "process",
+                "role": "process"
+              },
+              {
+                "label": "disclosure favoring delay, restriction, or minimum compliance",
+                "ref_kind": "state",
+                "role": "outcome"
+              }
+            ],
+            "root_predicate": "shapes_deliberation_toward",
+            "temporal_form": "atemporal"
+          },
+          {
+            "causal_projection_allowed": false,
+            "configurational_form": "conjunction",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "outputs are attributable",
+                  "outputs are findable",
+                  "outputs are intelligible",
+                  "outputs are usable by intended audiences"
+                ],
+                "minimum_satisfied": null,
+                "operator": "all_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "condition",
+                "transition_origin": null
+              },
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "descriptive_only",
+                "members": [
+                  "reciprocal research learning",
+                  "reciprocal educational learning",
+                  "reciprocal public learning"
+                ],
+                "minimum_satisfied": null,
+                "operator": "descriptive_bundle",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "outcome",
+                "transition_origin": null
+              }
+            ],
+            "modality": "possible",
+            "nested_relations": [],
+            "proposition_id": "P6",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "blocks_sufficiency_reading",
+                "kind": "exception",
+                "label": "Access alone does not ensure equitable reach or collaborative extension.",
+                "target": "outcome"
+              }
+            ],
+            "relation_type": "functional_enablement",
+            "roles": [
+              {
+                "label": "open access",
+                "ref_kind": "state",
+                "role": "condition"
+              },
+              {
+                "label": "broadened reciprocal learning",
+                "ref_kind": "process",
+                "role": "outcome"
+              }
+            ],
+            "root_predicate": "may_enable",
+            "temporal_form": "atemporal"
+          }
+        ]
+      },
+      "prompt_sha256": "ae552af54c48c1cfc1eae9b2b00d801bec02e04450601313fc88d29ca48c2d3d",
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "content_persistence": "full",
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_b7777c3a177241ef95947932dc3fb120",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-terra",
+        "usage": {
+          "completion_tokens": null,
+          "prompt_tokens": null,
+          "total_tokens": 18399
+        }
+      },
+      "trace_id": "qualitative_coding/plan347/theory-roundtrip-v2/encoder-a"
+    },
+    {
+      "failures": [
+        "P1:constitutive/noncausal distinction changed",
+        "P3:possible ordered movement changed",
+        "P5:nested deliberative mechanism changed",
+        "P6:descriptive bundle/insufficiency changed"
+      ],
+      "label": "B",
+      "model": "codex/gpt-5.6-luna",
+      "output": {
+        "encodings": [
+          {
+            "causal_projection_allowed": false,
+            "configurational_form": "descriptive_bundle",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "files",
+                  "identifiable versions",
+                  "connections",
+                  "decision documentation"
+                ],
+                "minimum_satisfied": null,
+                "operator": "all_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "condition",
+                "transition_origin": null
+              }
+            ],
+            "modality": "unspecified",
+            "nested_relations": [],
+            "proposition_id": "P1",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "bounds_scope",
+                "kind": "boundary",
+                "label": "This concerns an organized research record rather than free publication or an isolated deposit.",
+                "target": "root"
+              }
+            ],
+            "relation_type": "constitutive",
+            "roles": [
+              {
+                "label": "openness organized as a linked, discoverable, and interpretable research record",
+                "ref_kind": "configuration",
+                "role": "constituting_arrangement"
+              },
+              {
+                "label": "what participants include to find and assess what was done",
+                "ref_kind": "configuration",
+                "role": "constituted_phenomenon"
+              }
+            ],
+            "root_predicate": "constitutes",
+            "temporal_form": "atemporal"
+          },
+          {
+            "causal_projection_allowed": false,
+            "configurational_form": "conjunction",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "practical models",
+                  "direct exchange",
+                  "accessible support"
+                ],
+                "minimum_satisfied": null,
+                "operator": "all_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "condition",
+                "transition_origin": null
+              },
+              {
+                "group_force": "inclusive_alternative",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "attendance",
+                  "endorsement",
+                  "consumption"
+                ],
+                "minimum_satisfied": 1,
+                "operator": "any_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "strategy",
+                "transition_origin": null
+              }
+            ],
+            "modality": "possible",
+            "nested_relations": [],
+            "proposition_id": "P3",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "blocks_sufficiency_reading",
+                "kind": "boundary",
+                "label": "Attendance, endorsement, or consumption alone does not establish routine contribution.",
+                "target": "pathway"
+              }
+            ],
+            "relation_type": "functional_enablement",
+            "roles": [
+              {
+                "label": "situated exposure",
+                "ref_kind": "event",
+                "role": "condition"
+              },
+              {
+                "label": "practical models, direct exchange, and accessible support",
+                "ref_kind": "configuration",
+                "role": "enabling_context"
+              },
+              {
+                "label": "movement from awareness toward contribution",
+                "ref_kind": "process",
+                "role": "pathway"
+              },
+              {
+                "label": "routine contribution",
+                "ref_kind": "process",
+                "role": "outcome"
+              }
+            ],
+            "root_predicate": "supports_movement",
+            "temporal_form": "transition"
+          },
+          {
+            "causal_projection_allowed": false,
+            "configurational_form": "conjunction",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "cleaning",
+                  "anonymization",
+                  "repository curation",
+                  "permissions",
+                  "priority concerns",
+                  "criticism",
+                  "publication pressure"
+                ],
+                "minimum_satisfied": null,
+                "operator": "all_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "condition",
+                "transition_origin": null
+              },
+              {
+                "group_force": "inclusive_alternative",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "delayed disclosure",
+                  "restricted disclosure",
+                  "minimum-compliance disclosure"
+                ],
+                "minimum_satisfied": 1,
+                "operator": "any_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "strategy",
+                "transition_origin": null
+              }
+            ],
+            "modality": "possible",
+            "nested_relations": [],
+            "proposition_id": "P5",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "preserves_valuing_openness",
+                "kind": "moderator",
+                "label": "Researchers may favor these disclosure practices even while valuing openness.",
+                "target": "root"
+              }
+            ],
+            "relation_type": "functional_enablement",
+            "roles": [
+              {
+                "label": "cleaning, anonymization, repository curation, permissions, priority concerns, criticism, and publication pressure remain individualized",
+                "ref_kind": "configuration",
+                "role": "condition"
+              },
+              {
+                "label": "researchers value openness",
+                "ref_kind": "state",
+                "role": "considerations"
+              },
+              {
+                "label": "disclosure practices",
+                "ref_kind": "configuration",
+                "role": "strategy"
+              }
+            ],
+            "root_predicate": "may_enable",
+            "temporal_form": "atemporal"
+          },
+          {
+            "causal_projection_allowed": false,
+            "configurational_form": "conjunction",
+            "groups": [
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "attributable",
+                  "findable",
+                  "intelligible",
+                  "usable by intended audiences"
+                ],
+                "minimum_satisfied": null,
+                "operator": "all_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "condition",
+                "transition_origin": null
+              },
+              {
+                "group_force": "scope_bundle",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "reciprocal research learning",
+                  "educational learning",
+                  "public learning"
+                ],
+                "minimum_satisfied": null,
+                "operator": "all_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "outcome",
+                "transition_origin": null
+              },
+              {
+                "group_force": "inclusive_alternative",
+                "inference_policy": "set_level_only",
+                "members": [
+                  "equitable reach",
+                  "collaborative extension"
+                ],
+                "minimum_satisfied": 1,
+                "operator": "any_of",
+                "ordered": false,
+                "permitted_destinations": [],
+                "role": "outcome",
+                "transition_origin": null
+              }
+            ],
+            "modality": "possible",
+            "nested_relations": [],
+            "proposition_id": "P6",
+            "prose_only_material_meaning": [],
+            "qualifiers": [
+              {
+                "effect": "blocks_sufficiency_reading",
+                "kind": "boundary",
+                "label": "Access alone does not ensure equitable reach or collaborative extension.",
+                "target": "outcome"
+              }
+            ],
+            "relation_type": "functional_enablement",
+            "roles": [
+              {
+                "label": "outputs are attributable, findable, intelligible, and usable by intended audiences",
+                "ref_kind": "configuration",
+                "role": "condition"
+              },
+              {
+                "label": "broadened reciprocal learning across research, educational, and public domains",
+                "ref_kind": "configuration",
+                "role": "outcome"
+              }
+            ],
+            "root_predicate": "may_enable",
+            "temporal_form": "atemporal"
+          }
+        ]
+      },
+      "prompt_sha256": "ed9598f89a3f5b1fd249e1944512d8a10860e082a843b9d0e493d80ba43f45bb",
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "content_persistence": "full",
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_0cb01e84b9444240b26c0c5a9b2d762a",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-luna",
+        "usage": {
+          "completion_tokens": null,
+          "prompt_tokens": null,
+          "total_tokens": 16835
+        }
+      },
+      "trace_id": "qualitative_coding/plan347/theory-roundtrip-v2/encoder-b"
+    }
+  ],
+  "executed_revision": "217cb5caeb3c540924ead84482735256464e46db",
+  "passed": false,
+  "protocol_sha256": "ae0f6b0ec79a8a8f1582ef66de08de74c626f05a0364c5d99af209f6b159af88",
+  "recovered_from_observability": true,
+  "reviewer_runs": [],
+  "schema_version": 1,
+  "stopped_before_reviewers": "At least one independent encoder failed the frozen semantic gate."
+}

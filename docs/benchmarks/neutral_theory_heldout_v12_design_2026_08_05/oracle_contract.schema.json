@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sqa.local/schemas/theory-heldout-oracle-contract-v1.json",
+  "title": "Theory held-out semantic oracle contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "case_id",
+    "source_sha256",
+    "theory_id",
+    "theory_version_id",
+    "canonical_concept_keys",
+    "proposition_keys",
+    "relation_obligations",
+    "collection_obligations",
+    "cross_reference_obligations",
+    "allowed_invariances",
+    "required_corruptions",
+    "forbidden_assertions",
+    "annotation"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "case_id": {"$ref": "#/$defs/key"},
+    "source_sha256": {"$ref": "#/$defs/sha256"},
+    "theory_id": {"$ref": "#/$defs/key"},
+    "theory_version_id": {"$ref": "#/$defs/key"},
+    "canonical_concept_keys": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/key"}
+    },
+    "proposition_keys": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/key"}
+    },
+    "relation_obligations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/relationObligation"}
+    },
+    "collection_obligations": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/collectionObligation"}
+    },
+    "cross_reference_obligations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/crossReferenceObligation"}
+    },
+    "allowed_invariances": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "rename_identifiers_consistently",
+          "reorder_propositions_with_references_rebound",
+          "reorder_unordered_members"
+        ]
+      }
+    },
+    "required_corruptions": {
+      "type": "array",
+      "minItems": 8,
+      "items": {"$ref": "#/$defs/corruption"}
+    },
+    "forbidden_assertions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/forbiddenAssertion"}
+    },
+    "annotation": {"$ref": "#/$defs/annotation"}
+  },
+  "$defs": {
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "sourceSpan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "start", "end", "quote_sha256"],
+      "properties": {
+        "source_id": {"$ref": "#/$defs/key"},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 1},
+        "quote_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "participant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "referent_key"],
+      "properties": {
+        "role": {"$ref": "#/$defs/key"},
+        "referent_key": {"$ref": "#/$defs/key"}
+      }
+    },
+    "relationObligation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "obligation_id",
+        "proposition_key",
+        "predicate",
+        "relation_family",
+        "polarity",
+        "temporal_form",
+        "modality",
+        "participants",
+        "source_spans"
+      ],
+      "properties": {
+        "obligation_id": {"$ref": "#/$defs/key"},
+        "proposition_key": {"$ref": "#/$defs/key"},
+        "predicate": {"$ref": "#/$defs/key"},
+        "relation_family": {"$ref": "#/$defs/key"},
+        "polarity": {"type": ["string", "null"]},
+        "temporal_form": {"type": ["string", "null"]},
+        "modality": {"type": ["string", "null"]},
+        "participants": {
+          "type": "array",
+          "minItems": 2,
+          "items": {"$ref": "#/$defs/participant"}
+        },
+        "source_spans": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sourceSpan"}
+        }
+      }
+    },
+    "collectionObligation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "obligation_id",
+        "proposition_key",
+        "collection_kind",
+        "semantic_force",
+        "ordered",
+        "member_obligation_ids",
+        "source_spans"
+      ],
+      "properties": {
+        "obligation_id": {"$ref": "#/$defs/key"},
+        "proposition_key": {"$ref": "#/$defs/key"},
+        "collection_kind": {"$ref": "#/$defs/key"},
+        "semantic_force": {"$ref": "#/$defs/key"},
+        "ordered": {"type": "boolean"},
+        "member_obligation_ids": {
+          "type": "array",
+          "minItems": 2,
+          "items": {"$ref": "#/$defs/key"}
+        },
+        "source_spans": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sourceSpan"}
+        }
+      }
+    },
+    "crossReferenceObligation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "obligation_id",
+        "source_proposition_key",
+        "target_proposition_key",
+        "reference_role",
+        "denotation",
+        "version_scope",
+        "source_spans"
+      ],
+      "properties": {
+        "obligation_id": {"$ref": "#/$defs/key"},
+        "source_proposition_key": {"$ref": "#/$defs/key"},
+        "target_proposition_key": {"$ref": "#/$defs/key"},
+        "reference_role": {"$ref": "#/$defs/key"},
+        "denotation": {"enum": ["claim", "asserted_process", "asserted_configuration"]},
+        "version_scope": {"const": "same_theory_version"},
+        "source_spans": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sourceSpan"}
+        }
+      }
+    },
+    "corruption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["corruption_id", "operation", "target_obligation_id", "expected_failure"],
+      "properties": {
+        "corruption_id": {"$ref": "#/$defs/key"},
+        "operation": {
+          "enum": [
+            "swap_participant_roles",
+            "swap_participant_referents",
+            "change_polarity",
+            "change_relation_family",
+            "change_predicate",
+            "break_cross_reference_target",
+            "change_denotation",
+            "change_version_scope",
+            "drop_obligation",
+            "add_unsupported_assertion",
+            "change_collection_force",
+            "change_scope_or_temporal_form"
+          ]
+        },
+        "target_obligation_id": {"$ref": "#/$defs/key"},
+        "expected_failure": {"type": "string", "minLength": 1}
+      }
+    },
+    "forbiddenAssertion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["assertion_id", "description", "source_spans"],
+      "properties": {
+        "assertion_id": {"$ref": "#/$defs/key"},
+        "description": {"type": "string", "minLength": 1},
+        "source_spans": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sourceSpan"}
+        }
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "annotator_a",
+        "annotator_b",
+        "adjudicator",
+        "independent_drafts_sha256",
+        "unresolved_material_disagreements",
+        "obms_status"
+      ],
+      "properties": {
+        "annotator_a": {"type": "string", "minLength": 1},
+        "annotator_b": {"type": "string", "minLength": 1},
+        "adjudicator": {"type": "string", "minLength": 1},
+        "independent_drafts_sha256": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {"$ref": "#/$defs/sha256"}
+        },
+        "unresolved_material_disagreements": {"const": 0},
+        "obms_status": {"enum": ["agrees", "adds_interpretation", "conflicts_resolved"]}
+      }
+    }
+  }
+}

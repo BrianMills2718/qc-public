@@ -1,0 +1,33 @@
+{
+  "compatibility": {
+    "legacy_source_reference_mode": "preserve",
+    "preserved_legacy_source_pages": 0,
+    "preserved_legacy_source_references": 0
+  },
+  "counts": {
+    "high": 1,
+    "medium": 1
+  },
+  "findings": [
+    {
+      "action": "Run wiki rebuild after reviewing the changed page/source lineage.",
+      "code": "stale-reverse-manifest",
+      "message": "Derived reverse provenance does not match current pages and source envelopes.",
+      "owner": "wiki-maintainer",
+      "path": ".wiki/state/reverse-manifest.json",
+      "severity": "high"
+    },
+    {
+      "action": "Unresolved internal wiki link: missing-plan254-control Then rerun wiki lint.",
+      "code": "broken-wikilink",
+      "message": "Unresolved internal wiki link: missing-plan254-control",
+      "owner": "wiki-curator",
+      "path": "wiki/README.md",
+      "severity": "medium"
+    }
+  ],
+  "flywheel_proposals": [],
+  "vault": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki/docs/evidence/wiki-rollout/plan254/negative-control-workspace",
+  "workspace": "/home/brian/code/qualitative_coding/worktrees/plan254-governed-wiki/docs/evidence/wiki-rollout/plan254/negative-control-workspace"
+}
+

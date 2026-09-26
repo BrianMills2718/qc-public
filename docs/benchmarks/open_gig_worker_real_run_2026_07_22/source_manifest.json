@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.open_corpus_source_manifest",
+  "collection": {
+    "title": "Delivery Gig Worker Interviews on Automation at Work",
+    "creator": "Enriquez, Diana",
+    "publisher": "Princeton University",
+    "version": 1,
+    "publication_year": 2021,
+    "doi": "10.34770/4324-yn77",
+    "doi_url": "https://doi.org/10.34770/4324-yn77",
+    "catalog_url": "https://datacommons.princeton.edu/discovery/catalog/doi-10-34770-4324-yn77",
+    "catalog_json_url": "https://datacommons.princeton.edu/discovery/catalog/doi-10-34770-4324-yn77.json",
+    "catalog_json_sha256": "23d2b52fa36841860d07a30a039e9fefe8891ad3c97e8b05ef1f43f205cd152e",
+    "published_transcript_count": 39,
+    "catalog_total_file_size_bytes": 3069784,
+    "license": {
+      "identifier": "CC BY 4.0",
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "recommended_citation": "Enriquez, Diana. \"Delivery Gig Worker Interviews on Automation at Work.\" September 2019. https://doi.org/10.34770/4324-yn77.",
+    "readme": {
+      "size_bytes": 8392,
+      "sha256": "db5f46803c31c700b73f91e9a7d733d2a98c9e64def43df03c45031b89f7b8df"
+    }
+  },
+  "selection": {
+    "method": "Purposive lower-risk operational subset after a bounded sensitive-topic/location term screen of all 39 published transcripts",
+    "screen_caveat": "Risk reduction only; not proof of anonymity, de-identification, detector completeness, or absence of sensitive information",
+    "files": [
+      {
+        "name": "A6.pdf",
+        "download_url": "https://g-ef94ef.f0ad1.36fe.data.globus.org/10.34770/4324-yn77/338/A6.pdf",
+        "size_bytes": 73588,
+        "pdf_sha256": "dfd817df26689e89950aa887a402943c983113f36ca67bb5716276f74a828b19",
+        "extracted_text_size_bytes": 14487,
+        "extracted_text_sha256": "dc50f33f4f93d73de2ae75bc57005b5e687ae405655a82e6c0f56ed35bacbc81"
+      },
+      {
+        "name": "A21.pdf",
+        "download_url": "https://g-ef94ef.f0ad1.36fe.data.globus.org/10.34770/4324-yn77/338/A21.pdf",
+        "size_bytes": 111929,
+        "pdf_sha256": "713b7fab66ad4bfa79997ca195b7291e8aede6693f6cc4b1988def0d9494518b",
+        "extracted_text_size_bytes": 18090,
+        "extracted_text_sha256": "0173417c2591c9b51af1ddab48c374f558d0f4a3bd3b146a159422c00b69c7bb"
+      },
+      {
+        "name": "UE3.pdf",
+        "download_url": "https://g-ef94ef.f0ad1.36fe.data.globus.org/10.34770/4324-yn77/338/UE3.pdf",
+        "size_bytes": 69497,
+        "pdf_sha256": "3061837aaf094003cbb063e9bfaaaa0ee6a3086771546eb6db0f266a8a9736ff",
+        "extracted_text_size_bytes": 12676,
+        "extracted_text_sha256": "118e6f4510b90655b796b68c46b63c3a6348f89fb02c3d9529e7f5716d3753bc"
+      }
+    ]
+  },
+  "release": {
+    "classification": "local_only",
+    "raw_sources_committed": false,
+    "extracted_text_committed": false,
+    "source_quotes_committed": false
+  }
+}

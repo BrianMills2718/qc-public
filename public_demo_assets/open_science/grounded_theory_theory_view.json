@@ -1,0 +1,877 @@
+{
+  "schema_version": 1,
+  "source_grounded_theory_sha256": "538a26465bb91cfe79bb62a2f16b6e0ea8b0017412f8fe1874fef4045ea66e3b",
+  "run": {
+    "model_name": "codex/gpt-5.6-luna",
+    "reasoning_effort": "medium",
+    "trace_id": "qualitative_coding/plan346/open-science-theory-view-v2",
+    "prompt_revision": "proposition-centered-theory-view-v2",
+    "structural_repairs": [],
+    "semantic_repairs": []
+  },
+  "theory_summary": "Openness becomes meaningful through interpretable records, claim-adequate and governed disclosure, situated learning, and support aligned with researchers’ practical and career circumstances. Individualized labour, legal and privacy constraints, priority concerns, and publication pressures can narrow or delay disclosure, while attributable and audience-appropriate access can extend research, education, and public learning.",
+  "effective_propositions": [
+    {
+      "effective_id": "P1",
+      "source_proposition_index": 1,
+      "revised_statement_index": 1,
+      "authoritative_statement": "When openness is organized as a linked, discoverable, and interpretable research record rather than as free publication or an isolated deposit, participants include files, identifiable versions, connections, and decision documentation needed to find and assess what was done.",
+      "inferential_intent": "constitutive",
+      "stated_condition": "Openness is organized as a linked, discoverable, and interpretable research record rather than free publication or an isolated deposit.",
+      "stated_process_or_response": "Participants include files, identifiable versions, connections, and decision documentation.",
+      "stated_consequence": "Others can find and assess what was done.",
+      "boundary_conditions": [
+        "Legal, privacy, and access conditions shape which materials can be included.",
+        "A deposited record must be findable and interpretable, not merely present."
+      ],
+      "assessment_summary": "Retained as a constitutive account of what makes an open record reviewable; it does not claim causal identification."
+    },
+    {
+      "effective_id": "P2",
+      "source_proposition_index": 2,
+      "revised_statement_index": 1,
+      "authoritative_statement": "Disclosure is more likely to support evaluation and replication when it is claim-adequate and situated: researchers provide the most useful permissible primary, partial, derived, or mediated materials and document restrictions and relevant decisions.",
+      "inferential_intent": "processual",
+      "stated_condition": "Disclosure is claim-adequate and situated.",
+      "stated_process_or_response": "Researchers provide the most useful permissible primary, partial, derived, or mediated materials and document restrictions and relevant decisions.",
+      "stated_consequence": "Disclosure supports evaluation and replication.",
+      "boundary_conditions": [
+        "Consent, identifiability, copyright, and data type constrain disclosure.",
+        "Exploratory departures and transformations require documentation."
+      ],
+      "assessment_summary": "Retained as an accepted process account linking situated, permissible disclosure with evaluation and replication."
+    },
+    {
+      "effective_id": "P3",
+      "source_proposition_index": 3,
+      "revised_statement_index": 1,
+      "authoritative_statement": "Situated exposure can support movement from awareness toward contribution when it supplies practical models, direct exchange, and accessible support, but attendance, endorsement, or consumption alone does not establish routine contribution.",
+      "inferential_intent": "processual",
+      "stated_condition": "Situated exposure supplies practical models, direct exchange, and accessible support.",
+      "stated_process_or_response": "Awareness can move toward trying, using, contributing, teaching, or advocating open practices.",
+      "stated_consequence": "Routine contribution becomes more plausible, whereas attendance, endorsement, or consumption alone does not establish it.",
+      "boundary_conditions": [
+        "Access must include practical opportunity and support.",
+        "Pathways differ by career stage, local norms, and technical experience."
+      ],
+      "assessment_summary": "Retained as a bounded participation pathway; exposure may support movement toward contribution, but participation is not established by attendance or approval alone."
+    },
+    {
+      "effective_id": "P4a",
+      "source_proposition_index": 4,
+      "revised_statement_index": 1,
+      "authoritative_statement": "When disclosure requirements are accompanied by financial, technical, legal, discoverability, and career support, researchers describe them as more practicable.",
+      "inferential_intent": "interpretive",
+      "stated_condition": "Institutional disclosure requirements are accompanied by financial, technical, legal, discoverability, and career support.",
+      "stated_process_or_response": "Researchers describe the requirements and routes as more practicable.",
+      "stated_consequence": "Supported arrangements can enable openness.",
+      "boundary_conditions": [
+        "Support must match output type, legal situation, and career position.",
+        "The statement concerns supported requirements and practicability, not unsupported-requirement effects."
+      ],
+      "assessment_summary": "Retained as the supported pathway from aligned institutional assistance to perceived practicability; the appraisal is interpretive and does not establish a causal effect."
+    },
+    {
+      "effective_id": "P4b",
+      "source_proposition_index": 4,
+      "revised_statement_index": 2,
+      "authoritative_statement": "When requirements are imposed without accessible routes, support, or recognition, researchers describe additional labour, demotivation, and unequal participation risks.",
+      "inferential_intent": "interpretive",
+      "stated_condition": "Requirements are imposed without accessible routes, support, or recognition.",
+      "stated_process_or_response": "Researchers encounter additional labour and uncertainty in meeting the requirements.",
+      "stated_consequence": "Researchers describe demotivation and risks of unequal participation.",
+      "boundary_conditions": [
+        "The risks depend on output type, legal situation, career position, and whether credible support or benefits are available.",
+        "The statement concerns unsupported or inaccessible requirements and does not repeat the supported pathway."
+      ],
+      "assessment_summary": "Retained as the unsupported pathway in the accepted appraisal, separating labour, demotivation, and inequality risks from the supported account without claiming causal identification."
+    },
+    {
+      "effective_id": "P5",
+      "source_proposition_index": 5,
+      "revised_statement_index": 1,
+      "authoritative_statement": "Where cleaning, anonymization, repository curation, permissions, priority concerns, criticism, and publication pressure remain individualized, researchers may favor delayed, restricted, or minimum-compliance disclosure even while valuing openness.",
+      "inferential_intent": "processual",
+      "stated_condition": "Cleaning, anonymization, repository curation, permissions, priority concerns, criticism, and publication pressure remain individualized.",
+      "stated_process_or_response": "Researchers calculate labour, risk, timing, and exposure in disclosure decisions.",
+      "stated_consequence": "They may favor delayed, restricted, or minimum-compliance disclosure while valuing openness.",
+      "boundary_conditions": [
+        "Support, mandates, and established workflows can reduce the individualized burden.",
+        "The form of risk differs for sensitive, copyrighted, and long-labour datasets."
+      ],
+      "assessment_summary": "Retained as a conditional decision process explaining how individualized burdens and risks may narrow or delay disclosure without implying that this occurs uniformly."
+    },
+    {
+      "effective_id": "P6",
+      "source_proposition_index": 6,
+      "revised_statement_index": 1,
+      "authoritative_statement": "Open access can broaden reciprocal research, educational, and public learning when outputs are attributable, findable, intelligible, and usable by intended audiences; access alone does not ensure equitable reach or collaborative extension.",
+      "inferential_intent": "processual",
+      "stated_condition": "Outputs are attributable, findable, intelligible, and usable by intended audiences.",
+      "stated_process_or_response": "Open research and educational materials circulate for use, adaptation, and collaborative extension.",
+      "stated_consequence": "They can broaden reciprocal research, educational, and public learning; access alone does not ensure equitable reach or collaborative extension.",
+      "boundary_conditions": [
+        "Audience-appropriate explanation and stable attribution matter.",
+        "Institutional access is not equivalent to public or equitable access."
+      ],
+      "assessment_summary": "Retained as a bounded circulation account: usable and attributable access can support extension and learning, but access by itself does not guarantee equitable participation."
+    }
+  ],
+  "split_evidence_assessments": [
+    {
+      "effective_id": "P4a",
+      "candidate_set_sha256": "a7a566d2a994e66a9bfd6786ca492e5fd30b2324870561b827fc441339519371",
+      "evidence_items": [
+        {
+          "source_unit_id": "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage discusses editorial and reviewer access requirements and calls for policy consistency, but does not address whether financial, technical, legal, discoverability, or career support makes requirements practicable."
+        },
+        {
+          "source_unit_id": "segment-cb2ac96f65c2e7eb41646d7e731da488",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting",
+            "qualifying"
+          ],
+          "rationale": "It describes funder requirements paired in some cases with university or earmarked funding for open access, supporting practicability while qualifying the claim because book publishing and coverage across funders may lack support."
+        },
+        {
+          "source_unit_id": "segment-ad4ea3c91572c9cde5c9757cb9a303e4",
+          "addressing_status": "addressing",
+          "stances": [
+            "qualifying"
+          ],
+          "rationale": "The passage discusses publisher and conference requirements but emphasizes that researchers are not incentivized, qualifying the sufficiency of requirements without accompanying recognition or support."
+        },
+        {
+          "source_unit_id": "segment-209e315870f62e61251438a5af7276b0",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage focuses on the absence of clearly communicated benefits and the risk of demotivation, not on supported requirements being described as practicable."
+        },
+        {
+          "source_unit_id": "segment-df50d4d5a6310aaaee31c7adf8022286",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "Requirements, incentives, and funds covering open-access costs are explicitly described as useful support that increases what researchers can do."
+        },
+        {
+          "source_unit_id": "segment-126be7a19f10e03b705c2b6dd0d0c696",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "It connects requirements with teaching, incentives, rewards, and evaluation recognition, all of which are support arrangements that can make practice more feasible."
+        },
+        {
+          "source_unit_id": "segment-8ab17a503b5c846db53c2d78f3dfb2c3",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "The passage identifies hosting capability, containerization, and financial encouragement or subsidies as practical technical and financial support."
+        },
+        {
+          "source_unit_id": "segment-30c044ff1af4d490b68ed28ad35d95b3",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage concerns unequal access to published literature and personal strategies for public availability, not support accompanying disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-e605be8c18b825c23d0801dda0810711",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage discusses journal choice, publishing delays, and open-access venue limitations, but does not connect support arrangements with requirement practicability."
+        },
+        {
+          "source_unit_id": "segment-20d5c8f921b1216813bcad0729b10ee5",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting",
+            "qualifying"
+          ],
+          "rationale": "University policy is paired with funding, supporting practicability, while the passage qualifies the arrangement by noting that mandates alone may not motivate and that benefits need discussion."
+        },
+        {
+          "source_unit_id": "segment-ef8c6068b179a8a8b226502887287590",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "A flexible system and highly effective library are described as accessible institutional support that makes open practice workable."
+        },
+        {
+          "source_unit_id": "segment-8fa6ac2c5022f1026063143f48ecd6c9",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It discusses individual publication incentives and collaboration norms without addressing practical support for disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes learning through a course and network inequality, primarily bearing on situated exposure and access pathways rather than support accompanying institutional requirements."
+        },
+        {
+          "source_unit_id": "segment-a1669d8df2e783b8e560d7edd5f665b7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Attribution for creators and adapters is discussed, not financial, technical, legal, discoverability, or career support for disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-9364cfc949821e9b866dc9b2e547afd7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage states a general aspiration for public accessibility without addressing support for requirements or practicability."
+        },
+        {
+          "source_unit_id": "segment-2946941f25145548e9efb31d0ef97ea0",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage advocates free access for language teachers but does not discuss support accompanying disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-10a49ba7b7692fc4ff9c01630a9d6c24",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It values making labour-intensive data usable and reciprocal, but does not discuss institutional support accompanying requirements."
+        },
+        {
+          "source_unit_id": "segment-a100e2e7eed254267ad4c0574056e5b7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes broad benefits and access, not the practicability of supported disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-e7a60bd78b2ed1e8b62eb95116f0428d",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage concerns legal barriers to public access and educational benefits, without discussing support paired with requirements."
+        },
+        {
+          "source_unit_id": "segment-1b4d21f26fb769249d05d40e2dc93950",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Use of a research resource in seminars does not address support or requirements for disclosure."
+        },
+        {
+          "source_unit_id": "segment-6e04e8fd084fa6a88099a3a69417064b",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage concerns intended public access and collaborative extension of a resource, not support for disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-d097c77e6dcdd478166d0cbbe47d7f13",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It expresses support for promoting open research but gives no account of support accompanying requirements or their practicability."
+        },
+        {
+          "source_unit_id": "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage emphasizes non-obligation, time scarcity, legal uncertainty, and criticism risk rather than supported requirements."
+        },
+        {
+          "source_unit_id": "segment-dbb6d456f6ba82c539314a36f7a39d81",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It describes time, consent, and priority concerns but does not discuss support accompanying requirements."
+        },
+        {
+          "source_unit_id": "segment-35c756841adb454d8a161c42822bc8c4",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Mentorship and testimonials are proposed as useful help, but the passage does not connect them to imposed disclosure requirements or describe practicability."
+        },
+        {
+          "source_unit_id": "segment-c3184943e914d3a9506076b3caf8c2dd",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage explicitly focuses on extra time and the burden of required versus optional work, not on supported arrangements."
+        },
+        {
+          "source_unit_id": "segment-9043d15f0b8ede30e3fc993ce4a2ac89",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes work and review demands but does not identify accompanying support that makes requirements practicable."
+        },
+        {
+          "source_unit_id": "segment-1a04c0a8390558804598dd1684655796",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes intention and difficulty but no support accompanying the disclosure expectation."
+        },
+        {
+          "source_unit_id": "segment-a12a2c7d2983759367b1b91c8e94481e",
+          "addressing_status": "addressing",
+          "stances": [
+            "qualifying"
+          ],
+          "rationale": "The passage identifies open-access cost and policy complexity as practical obstacles, qualifying the claim that support must be available for requirements to be practicable."
+        },
+        {
+          "source_unit_id": "segment-47f175d8ac8c16e68859864d1ca59cce",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage concerns social openness and willingness to collaborate, not support accompanying disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-806b3bb41f802eb729ba5f8b2eeff22a",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage focuses on burdensome permission requirements and proposes standardized routes, but does not describe an actually supported arrangement as practicable."
+        },
+        {
+          "source_unit_id": "segment-5d8da1fae62c7af12bbc5d5e3ff55f26",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Administrative burden is reported, but no accompanying support or practicability judgment is provided."
+        },
+        {
+          "source_unit_id": "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting",
+            "qualifying"
+          ],
+          "rationale": "Supervisor-supported preregistration, OSF folders, and project practices make sharing practicable, while copyright restrictions qualify what can be shared publicly."
+        },
+        {
+          "source_unit_id": "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It discusses privacy trade-offs and derived sharing options, not support accompanying institutional disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-687824c9e815d3eedf46e54bac690eda",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes mediated access and copyright limits, but not support accompanying requirements or perceived practicability."
+        },
+        {
+          "source_unit_id": "segment-cab5c8e8d558e346178726447e834fde",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes useful preregistration and privacy-based restrictions, without addressing support for disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-fc0432dd68fc552f389aaa269bd8d5ca",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It discusses accessibility, legal limits, and lapsed project funding but does not describe support paired with requirements as practicable."
+        },
+        {
+          "source_unit_id": "segment-e712218d6e6439e164c975c0346c9fa6",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It explains identifiability concerns in human-subject data, not support accompanying disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-eb151d739a37f3771b9515ad556222a7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Copyright constraints and alternative forms of access are discussed, without a support-and-practicability account."
+        },
+        {
+          "source_unit_id": "segment-3b66482a7aad9aa75aebe5e654350f84",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "University-limited sharing is described as acceptable, but no requirement or support arrangement is discussed."
+        },
+        {
+          "source_unit_id": "segment-05ebeac2c76e0540d0a312bc6790873f",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Legal uncertainty is described as a personal barrier, without an accompanying-support account."
+        },
+        {
+          "source_unit_id": "segment-07edc73436fdc9c4c40116d9ee05455e",
+          "addressing_status": "addressing",
+          "stances": [
+            "qualifying"
+          ],
+          "rationale": "The passage identifies qualified legal guidance and publicly available guidelines as needed support, thereby qualifying practicability where such support is absent."
+        },
+        {
+          "source_unit_id": "segment-8e029af4ebe2f2f81ea41f74bd0cbb00",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Reluctance and fear of judgment concern participant acceptability and exposure, not institutional support for disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-a7295b7edc742dc92d85a9cd0d186fa0",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage discusses equitable dissemination and structural disadvantage, not support making disclosure requirements practicable."
+        },
+        {
+          "source_unit_id": "segment-01c63e1d090a9b8d156e88acae0bfdb0",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage distinguishes open-education and research terminology and does not address requirements, support, or practicability."
+        },
+        {
+          "source_unit_id": "segment-82257d2e62880cc5b07ac2c11e4e7ec6",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It discusses terminology and disciplinary scope rather than support accompanying disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-c477e30b33064078f093ece511833687",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage concerns terminology and presentation for education, not support for disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-7d54e8ec27545fc0c1d378e94b4ae329",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage concerns the scope of open-science terminology, not institutional support or requirement practicability."
+        },
+        {
+          "source_unit_id": "segment-8f733607e52944a1eed9e62739d5bb2e",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage compares disciplinary accessibility and educational resources, without discussing support accompanying requirements."
+        },
+        {
+          "source_unit_id": "segment-8ac64e64ab54242328c6e15124110e7e",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage distinguishes open science from open education and values reproducibility, but does not address support for requirements."
+        },
+        {
+          "source_unit_id": "segment-bfeff5ade4ecadd80545d87fb23c0d6f",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It discusses terminology and disciplinary breadth, not support or practicability of disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-15ce4cdb8c4ba07d9f916e002aa6af80",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage is a terminological preference and does not address requirements or support."
+        },
+        {
+          "source_unit_id": "segment-d7be872e3641ad40b5ebc54969a76511",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage concerns whether open science applies to linguistics, not support accompanying disclosure requirements."
+        },
+        {
+          "source_unit_id": "segment-378fafb971b0e79f5609d23f7366ae02",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage discusses informal sharing, intentions, and lack of systematization, but does not describe supported requirements as practicable."
+        },
+        {
+          "source_unit_id": "segment-2c77c0b876ba1d23ce325393e54a9221",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting",
+            "qualifying"
+          ],
+          "rationale": "Institutional funding is identified as practical support for open-science activity, while uncertainty about who pays and how work is sustained qualifies its general practicability."
+        }
+      ]
+    },
+    {
+      "effective_id": "P4b",
+      "candidate_set_sha256": "eaa141815dd72a2b96eba46a93f5ba1d62dc0d88c0097c2cce4823baf6a3a82c",
+      "evidence_items": [
+        {
+          "source_unit_id": "segment-a5bdafc77e6bb72ca72a1036f8f9232c",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe additional labour, demotivation, or unequal participation arising from requirements without routes, support, or recognition."
+        },
+        {
+          "source_unit_id": "segment-cb2ac96f65c2e7eb41646d7e731da488",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "The passage identifies cases where requirements lack clear financial routes, especially for books, which bears on unsupported requirements and participation risks."
+        },
+        {
+          "source_unit_id": "segment-ad4ea3c91572c9cde5c9757cb9a303e4",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "The lack of incentives alongside imposed sharing requirements directly bears on recognition gaps in the unsupported pathway."
+        },
+        {
+          "source_unit_id": "segment-209e315870f62e61251438a5af7276b0",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "It directly states that requirements without convincing benefits can demotivate researchers and notes weak recognition in evaluation."
+        },
+        {
+          "source_unit_id": "segment-df50d4d5a6310aaaee31c7adf8022286",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes positive support and does not discuss unsupported requirements or their labour, demotivation, or inequality risks."
+        },
+        {
+          "source_unit_id": "segment-126be7a19f10e03b705c2b6dd0d0c696",
+          "addressing_status": "addressing",
+          "stances": [
+            "qualifying"
+          ],
+          "rationale": "It notes that without reward through accreditation or evaluation, additional work may be displaced by other projects, qualifying the supported pathway by identifying a recognition gap."
+        },
+        {
+          "source_unit_id": "segment-8ab17a503b5c846db53c2d78f3dfb2c3",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It proposes support and does not describe imposed unsupported requirements or resulting labour, demotivation, or inequality."
+        },
+        {
+          "source_unit_id": "segment-30c044ff1af4d490b68ed28ad35d95b3",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed requirements or their labour, demotivation, or unequal participation effects."
+        },
+        {
+          "source_unit_id": "segment-e605be8c18b825c23d0801dda0810711",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe requirements imposed without routes, support, or recognition producing the specified risks."
+        },
+        {
+          "source_unit_id": "segment-20d5c8f921b1216813bcad0729b10ee5",
+          "addressing_status": "addressing",
+          "stances": [
+            "qualifying"
+          ],
+          "rationale": "It identifies a possible demotivating effect of being told what to do, although funding and discussion may mitigate it."
+        },
+        {
+          "source_unit_id": "segment-ef8c6068b179a8a8b226502887287590",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage reports adequate support and does not discuss unsupported requirements or associated risks."
+        },
+        {
+          "source_unit_id": "segment-8fa6ac2c5022f1026063143f48ecd6c9",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe unsupported requirements or their labour, demotivation, or inequality consequences."
+        },
+        {
+          "source_unit_id": "segment-0f7ad7fdbdf9fb87f2c1b9b1f00f4aa5",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed requirements or resulting labour, demotivation, or unequal participation risks."
+        },
+        {
+          "source_unit_id": "segment-a1669d8df2e783b8e560d7edd5f665b7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe unsupported requirements or their specified risks."
+        },
+        {
+          "source_unit_id": "segment-9364cfc949821e9b866dc9b2e547afd7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It contains no account of unsupported requirements, labour, demotivation, or unequal participation."
+        },
+        {
+          "source_unit_id": "segment-2946941f25145548e9efb31d0ef97ea0",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed unsupported requirements or their risks."
+        },
+        {
+          "source_unit_id": "segment-10a49ba7b7692fc4ff9c01630a9d6c24",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Labour is mentioned as inherent to data work, not as a risk arising from requirements imposed without routes, support, or recognition."
+        },
+        {
+          "source_unit_id": "segment-a100e2e7eed254267ad4c0574056e5b7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not identify unsupported requirements or their specified risks."
+        },
+        {
+          "source_unit_id": "segment-e7a60bd78b2ed1e8b62eb95116f0428d",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed requirements producing labour, demotivation, or unequal participation."
+        },
+        {
+          "source_unit_id": "segment-1b4d21f26fb769249d05d40e2dc93950",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It contains no unsupported-requirement pathway."
+        },
+        {
+          "source_unit_id": "segment-6e04e8fd084fa6a88099a3a69417064b",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not discuss imposed requirements or their specified risks."
+        },
+        {
+          "source_unit_id": "segment-d097c77e6dcdd478166d0cbbe47d7f13",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe unsupported requirements or resulting risks."
+        },
+        {
+          "source_unit_id": "segment-1eeb912b5a21dc66c30e3642252f50b2",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "It directly describes the labour, legal uncertainty, and criticism risks associated with optional or unsupported disclosure expectations."
+        },
+        {
+          "source_unit_id": "segment-dbb6d456f6ba82c539314a36f7a39d81",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Although it mentions disclosure hesitations, it does not describe requirements imposed without routes, support, or recognition."
+        },
+        {
+          "source_unit_id": "segment-35c756841adb454d8a161c42822bc8c4",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Concerns about criticism and priority are mentioned, but no imposed unsupported requirement is described."
+        },
+        {
+          "source_unit_id": "segment-c3184943e914d3a9506076b3caf8c2dd",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "It directly describes required archiving, accumulated labour, and minimum-compliance choices when additional work lacks sufficient time."
+        },
+        {
+          "source_unit_id": "segment-9043d15f0b8ede30e3fc993ce4a2ac89",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "Documentation, review back-and-forth, file changes, and updating are described as substantial labour burdens connected with data-publication requirements."
+        },
+        {
+          "source_unit_id": "segment-1a04c0a8390558804598dd1684655796",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "Individualized cleaning and anonymization led to a year-long delay, directly illustrating additional labour and reduced practical participation."
+        },
+        {
+          "source_unit_id": "segment-a12a2c7d2983759367b1b91c8e94481e",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "It describes expensive or difficult routes to open publishing as obstacles when disclosure is expected."
+        },
+        {
+          "source_unit_id": "segment-47f175d8ac8c16e68859864d1ca59cce",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed requirements or their labour, demotivation, or inequality effects."
+        },
+        {
+          "source_unit_id": "segment-806b3bb41f802eb729ba5f8b2eeff22a",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "It directly describes extensive administrative labour and inaccessible, repeated permission processes under requirements."
+        },
+        {
+          "source_unit_id": "segment-5d8da1fae62c7af12bbc5d5e3ff55f26",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "The passage describes individualized administrative demands displacing research time, consistent with labour risks from unsupported requirements."
+        },
+        {
+          "source_unit_id": "segment-4544e34dd46a1b97aa7b7bfd857a5d5d",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage describes supported practice and legal limits, not demotivation or inequality from unsupported requirements."
+        },
+        {
+          "source_unit_id": "segment-b3e9a05cfb172e01406f68f2cc2f2fc7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe an imposed unsupported requirement or its specified risks."
+        },
+        {
+          "source_unit_id": "segment-687824c9e815d3eedf46e54bac690eda",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not report labour, demotivation, or unequal participation caused by unsupported requirements."
+        },
+        {
+          "source_unit_id": "segment-cab5c8e8d558e346178726447e834fde",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "Privacy-based non-disclosure is not described as an imposed unsupported requirement producing the specified risks."
+        },
+        {
+          "source_unit_id": "segment-fc0432dd68fc552f389aaa269bd8d5ca",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage does not clearly attribute labour, demotivation, or unequal participation to imposed unsupported requirements."
+        },
+        {
+          "source_unit_id": "segment-e712218d6e6439e164c975c0346c9fa6",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "No imposed requirement or resulting labour, demotivation, or inequality risk is described."
+        },
+        {
+          "source_unit_id": "segment-eb151d739a37f3771b9515ad556222a7",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe unsupported requirements or their specified risks."
+        },
+        {
+          "source_unit_id": "segment-3b66482a7aad9aa75aebe5e654350f84",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed unsupported requirements or adverse participation effects."
+        },
+        {
+          "source_unit_id": "segment-05ebeac2c76e0540d0a312bc6790873f",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "The passage does not clearly describe an imposed requirement; it reports uncertainty about whether sharing is legally permitted."
+        },
+        {
+          "source_unit_id": "segment-07edc73436fdc9c4c40116d9ee05455e",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "It directly describes lack of legal guidance and consent clarity as hindering contribution to publicly shared research."
+        },
+        {
+          "source_unit_id": "segment-8e029af4ebe2f2f81ea41f74bd0cbb00",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed requirements or researcher labour, demotivation, or unequal participation arising from unsupported routes."
+        },
+        {
+          "source_unit_id": "segment-a7295b7edc742dc92d85a9cd0d186fa0",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe unsupported requirements or their specified risks."
+        },
+        {
+          "source_unit_id": "segment-01c63e1d090a9b8d156e88acae0bfdb0",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "No unsupported-requirement pathway is described."
+        },
+        {
+          "source_unit_id": "segment-82257d2e62880cc5b07ac2c11e4e7ec6",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It contains no account of unsupported requirements or their risks."
+        },
+        {
+          "source_unit_id": "segment-c477e30b33064078f093ece511833687",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe imposed unsupported requirements or their consequences."
+        },
+        {
+          "source_unit_id": "segment-7d54e8ec27545fc0c1d378e94b4ae329",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "No unsupported-requirement risks are described."
+        },
+        {
+          "source_unit_id": "segment-8f733607e52944a1eed9e62739d5bb2e",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not address imposed unsupported requirements or their risks."
+        },
+        {
+          "source_unit_id": "segment-8ac64e64ab54242328c6e15124110e7e",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe labour, demotivation, or inequality from unsupported requirements."
+        },
+        {
+          "source_unit_id": "segment-bfeff5ade4ecadd80545d87fb23c0d6f",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "No unsupported-requirement pathway is present."
+        },
+        {
+          "source_unit_id": "segment-15ce4cdb8c4ba07d9f916e002aa6af80",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe unsupported requirements or their risks."
+        },
+        {
+          "source_unit_id": "segment-d7be872e3641ad40b5ebc54969a76511",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "No unsupported-requirement risks are described."
+        },
+        {
+          "source_unit_id": "segment-378fafb971b0e79f5609d23f7366ae02",
+          "addressing_status": "non_addressing",
+          "stances": [],
+          "rationale": "It does not describe requirements imposed without routes, support, or recognition."
+        },
+        {
+          "source_unit_id": "segment-2c77c0b876ba1d23ce325393e54a9221",
+          "addressing_status": "addressing",
+          "stances": [
+            "supporting"
+          ],
+          "rationale": "The passage identifies unresolved funding and labour arrangements as risks when open-access expectations are not backed by credible support."
+        }
+      ]
+    }
+  ],
+  "quantitative_follow_up": {
+    "verdict": "conceptual_follow_up_only",
+    "explanation": "A bounded quantitative follow-up could operationalize the theory after construct clarification and instrument development. The qualitative artifact supplies conceptual distinctions and plausible relationships, but it contains no validated measures, suitable quantitative observations, identified model, or fitted SEM.",
+    "candidate_constructs": [
+      "interpretable research-record completeness",
+      "claim-adequate and governed disclosure",
+      "situated exposure and practical capability",
+      "institutional support adequacy",
+      "route accessibility and discoverability",
+      "recognition and incentive alignment",
+      "individualized governance and curation labour",
+      "priority and criticism risk perceptions"
+    ],
+    "candidate_relationships": [
+      "situated exposure and practical capability may be associated with interpretable research-record completeness",
+      "institutional support adequacy may be associated with greater perceived practicability of disclosure requirements",
+      "route accessibility, recognition, and support may be associated with lower perceived labour and demotivation risks",
+      "individualized labour and priority risk may be associated with delayed, restricted, or minimum-compliance disclosure",
+      "attributable, findable, intelligible outputs may be associated with perceived research, educational, and collaborative reuse"
+    ],
+    "requirements_before_estimation": [
+      "Define constructs and distinguish perceived practicability, actual practices, access conditions, and outcomes.",
+      "Develop and validate measures with appropriate populations and attention to career stage, discipline, output type, and legal context.",
+      "Collect suitable observations with a sampling design capable of supporting the intended comparisons or associations.",
+      "Pre-specify an identified model, estimands, covariates, missing-data strategy, and assumptions before fitting.",
+      "Test measurement quality and assess whether the data support any proposed structural model."
+    ],
+    "prohibited_inference": "Do not infer causal effects, mediation, population prevalence, validated indicators, or SEM results from quotations, qualitative coding, passage counts, or this conceptual theory alone."
+  }
+}

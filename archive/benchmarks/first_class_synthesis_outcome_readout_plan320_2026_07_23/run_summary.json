@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "plan": 320,
+  "date": "2026-07-23",
+  "decision": "invalid",
+  "independent_signoff": "SIGNED-OFF",
+  "article_finding_count": 8,
+  "article_finding_exclusion_count": 0,
+  "disposition_counts": {
+    "missed_despite_available_evidence": 1,
+    "partial_supported": 3,
+    "recovered_supported": 2,
+    "system_overreach_or_contradiction": 2
+  },
+  "earliest_boundary_counts": {
+    "coding": 2,
+    "synthesis": 4
+  },
+  "unique_system_claim_count_reviewed": 8,
+  "unique_exact_application_count_reviewed": 12,
+  "additional_provider_call_count": 0,
+  "additional_cost_usd": 0,
+  "synthesis_state_sha256": "1d42472b206fb84ddd886c3bb1ba917861ab3c36d9caed4b15c4cbcb6fef24fe"
+}

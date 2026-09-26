@@ -1,0 +1,154 @@
+{
+  "pages": {
+    "wiki/README.md": {
+      "authority": "derived-router",
+      "file_back": {
+        "path": "wiki/README.md",
+        "sha256": "a3185321fb7ce7131cab809b15c99606c3316bdb51a9b937383c7032a1d3a2f8"
+      },
+      "source_authorities": [
+        {
+          "authority": "evidence-ledger",
+          "file_back": {
+            "path": "raw/sources/2026/src-repository-1a7ca9b14932/original/HISTORICAL_EVIDENCE_LEDGER.md",
+            "sha256": "1a7ca9b149325b03d8f38642ed5b7d2645bc9d76411a325cdb2490ff3bb4f14d"
+          },
+          "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/HISTORICAL_EVIDENCE_LEDGER.md",
+          "source_id": "src-repository-1a7ca9b14932"
+        },
+        {
+          "authority": "native-canonical",
+          "file_back": {
+            "path": "raw/sources/2026/src-repository-1e9d07839100/original/README.md",
+            "sha256": "1e9d078391008c57f06c59f14d5a4ed5ef46d48a5a606569d62219c6b6759d0c"
+          },
+          "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/README.md",
+          "source_id": "src-repository-1e9d07839100"
+        },
+        {
+          "authority": "native-router",
+          "file_back": {
+            "path": "raw/sources/2026/src-repository-22cf01ccf497/original/DOCUMENTATION_MAP.md",
+            "sha256": "22cf01ccf497d8042419dd7e8f3c531d38c70503be048d802a8a60bf20566a0a"
+          },
+          "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/DOCUMENTATION_MAP.md",
+          "source_id": "src-repository-22cf01ccf497"
+        },
+        {
+          "authority": "current-roadmap",
+          "file_back": {
+            "path": "raw/sources/2026/src-repository-34fd0dfbad94/original/CURRENT_STATE_AND_ROADMAP.md",
+            "sha256": "34fd0dfbad9442b569bb8437606eee57c25bedf1216d8002dc951bbc7330a952"
+          },
+          "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/CURRENT_STATE_AND_ROADMAP.md",
+          "source_id": "src-repository-34fd0dfbad94"
+        },
+        {
+          "authority": "approved-architecture",
+          "file_back": {
+            "path": "raw/sources/2026/src-repository-85d379f657ba/original/VISION_AND_ARCHITECTURE.md",
+            "sha256": "85d379f657baab5457c72bf133039ba7b15145df68877e67d20d4c6f203f0000"
+          },
+          "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/VISION_AND_ARCHITECTURE.md",
+          "source_id": "src-repository-85d379f657ba"
+        }
+      ],
+      "sources": [
+        "src-repository-1a7ca9b14932",
+        "src-repository-1e9d07839100",
+        "src-repository-22cf01ccf497",
+        "src-repository-34fd0dfbad94",
+        "src-repository-85d379f657ba"
+      ],
+      "status": "current"
+    }
+  },
+  "schema_version": 1,
+  "sources": {
+    "src-repository-1a7ca9b14932": {
+      "authority": "evidence-ledger",
+      "classification": "internal",
+      "dependent_pages": [
+        "wiki/README.md"
+      ],
+      "file_back": {
+        "path": "raw/sources/2026/src-repository-1a7ca9b14932/original/HISTORICAL_EVIDENCE_LEDGER.md",
+        "sha256": "1a7ca9b149325b03d8f38642ed5b7d2645bc9d76411a325cdb2490ff3bb4f14d"
+      },
+      "metadata_path": "raw/sources/2026/src-repository-1a7ca9b14932/source.json",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/HISTORICAL_EVIDENCE_LEDGER.md",
+      "pointer_only": false,
+      "sha256": "1a7ca9b149325b03d8f38642ed5b7d2645bc9d76411a325cdb2490ff3bb4f14d",
+      "superseded_by": [],
+      "supersedes": []
+    },
+    "src-repository-1e9d07839100": {
+      "authority": "native-canonical",
+      "classification": "internal",
+      "dependent_pages": [
+        "wiki/README.md"
+      ],
+      "file_back": {
+        "path": "raw/sources/2026/src-repository-1e9d07839100/original/README.md",
+        "sha256": "1e9d078391008c57f06c59f14d5a4ed5ef46d48a5a606569d62219c6b6759d0c"
+      },
+      "metadata_path": "raw/sources/2026/src-repository-1e9d07839100/source.json",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/README.md",
+      "pointer_only": false,
+      "sha256": "1e9d078391008c57f06c59f14d5a4ed5ef46d48a5a606569d62219c6b6759d0c",
+      "superseded_by": [],
+      "supersedes": []
+    },
+    "src-repository-22cf01ccf497": {
+      "authority": "native-router",
+      "classification": "internal",
+      "dependent_pages": [
+        "wiki/README.md"
+      ],
+      "file_back": {
+        "path": "raw/sources/2026/src-repository-22cf01ccf497/original/DOCUMENTATION_MAP.md",
+        "sha256": "22cf01ccf497d8042419dd7e8f3c531d38c70503be048d802a8a60bf20566a0a"
+      },
+      "metadata_path": "raw/sources/2026/src-repository-22cf01ccf497/source.json",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/DOCUMENTATION_MAP.md",
+      "pointer_only": false,
+      "sha256": "22cf01ccf497d8042419dd7e8f3c531d38c70503be048d802a8a60bf20566a0a",
+      "superseded_by": [],
+      "supersedes": []
+    },
+    "src-repository-34fd0dfbad94": {
+      "authority": "current-roadmap",
+      "classification": "internal",
+      "dependent_pages": [
+        "wiki/README.md"
+      ],
+      "file_back": {
+        "path": "raw/sources/2026/src-repository-34fd0dfbad94/original/CURRENT_STATE_AND_ROADMAP.md",
+        "sha256": "34fd0dfbad9442b569bb8437606eee57c25bedf1216d8002dc951bbc7330a952"
+      },
+      "metadata_path": "raw/sources/2026/src-repository-34fd0dfbad94/source.json",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/CURRENT_STATE_AND_ROADMAP.md",
+      "pointer_only": false,
+      "sha256": "34fd0dfbad9442b569bb8437606eee57c25bedf1216d8002dc951bbc7330a952",
+      "superseded_by": [],
+      "supersedes": []
+    },
+    "src-repository-85d379f657ba": {
+      "authority": "approved-architecture",
+      "classification": "internal",
+      "dependent_pages": [
+        "wiki/README.md"
+      ],
+      "file_back": {
+        "path": "raw/sources/2026/src-repository-85d379f657ba/original/VISION_AND_ARCHITECTURE.md",
+        "sha256": "85d379f657baab5457c72bf133039ba7b15145df68877e67d20d4c6f203f0000"
+      },
+      "metadata_path": "raw/sources/2026/src-repository-85d379f657ba/source.json",
+      "origin_uri": "https://github.com/BrianMills2718/qc/blob/d4a6dbf334238325af9dc65fad98cd8a830ae96e/docs/VISION_AND_ARCHITECTURE.md",
+      "pointer_only": false,
+      "sha256": "85d379f657baab5457c72bf133039ba7b15145df68877e67d20d4c6f203f0000",
+      "superseded_by": [],
+      "supersedes": []
+    }
+  }
+}

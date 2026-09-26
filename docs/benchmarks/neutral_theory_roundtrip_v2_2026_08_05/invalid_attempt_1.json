@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "invalid_before_scoring",
+  "initial_protocol_sha256": "0f2474c34672dda5cdca583eabf2df16e064369368de6d539dfcc45e9783f11d",
+  "attempted_trace_prefix": "qualitative_coding/neutral-theory-roundtrip-v2",
+  "observed_failure": {
+    "type": "pydantic_core.ValidationError",
+    "phase": "structured encoder output validation",
+    "issues": [
+      "policy_feedback used eval:member links without declaring eval:member in its vocabulary",
+      "prospect_theory referenced overall_prospect_value as an expression result without including that component in the proposition"
+    ]
+  },
+  "scored": false,
+  "reviewers_started": false,
+  "model_execution_count": "at least one; the concurrent peer outcome was not returned by asyncio.gather",
+  "observability_note": "The structured validation exception exposed the two issues, but no terminal row was queryable under the supplied trace IDs.",
+  "amendment_scope": "Clarify vocabulary completeness and expression referential closure; do not change heldout sources, gold rubric, carrier, normalizer, or semantic scoring."
+}

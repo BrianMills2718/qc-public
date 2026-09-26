@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.open_science_dialogue_selector_plan299",
+  "plan": 299,
+  "status": "complete",
+  "decision": "replace-policy-existing-contract",
+  "cost_usd": 0.0,
+  "llm_calls": 0,
+  "source_revisions": {
+    "round2_registration": "9c322f2",
+    "ambiguity_review_freeze": "c2e1230",
+    "onto_canon6_reviewed": "ed1fa8cf"
+  },
+  "artifact_hashes": {
+    "reference_annotations_v2": "0e2b4cc4d787c0dcafead0d6d250f112b062f2814b5e5f18121549b09ad82f29",
+    "judgment_review_v2": "58885dd6813aea05eab60f9298d15673eacc729ff2b34b0243f1b5caecf5538f",
+    "run_diagnosis_v2": "dd4dcacd24d4533aa4d6c6aad47147156329deac03448fbe0fb5fdcb18e92fa7",
+    "diagnosis_v2": "6eded32c245c7545e92f8d070d528b57517232cc12f796016447ad46945c10f5"
+  },
+  "population": {
+    "calibration_documents": ["A02"],
+    "calibration_targets": 20,
+    "holdout_documents": ["A03", "A19", "A20"],
+    "holdout_targets": 74,
+    "total_targets": 94,
+    "invalidated_development_documents": ["A22", "A10", "A13"],
+    "invalidated_development_targets": 54
+  },
+  "holdout": {
+    "relationship_claim_precision": 0.7027027027027027,
+    "selector_kind_claim_precision": 0.9864864864864865,
+    "governing_question_recall": 0.8333333333333334,
+    "governing_question_case_count": 60,
+    "continuation_dependency_recall": 0.0,
+    "continuation_case_count": 14,
+    "mismatch_counts": {
+      "false_preceding_question": 22,
+      "false_adjacent_source": 1,
+      "missed_governing_question": 10,
+      "missed_continuation_dependency": 14
+    },
+    "ambiguity_status_counts": {
+      "unambiguous": 69,
+      "resolved_non_material": 5,
+      "unresolved_material": 0
+    }
+  },
+  "controls": {
+    "source_and_denominator_replay": true,
+    "positive_control": true,
+    "negative_backchannel_control": true,
+    "negative_nonadjacent_holdout_control": true,
+    "structure_stratified_case": true,
+    "true_cross_document_corruption": true,
+    "complete_judgment_review": true,
+    "unresolved_material_decision_control": true,
+    "existing_contract_execution_probe": true,
+    "human_code_outcomes_opened": false
+  },
+  "signoff": {
+    "first_round2_verdict": "REJECTED",
+    "first_round2_reason": "ambiguity branch was hardcoded and unreachable",
+    "final_verdict": "SIGNED-OFF",
+    "licensed_scope": "planning decision and separate onto-canon6 policy registration only"
+  },
+  "claim_boundary": {
+    "selector_implemented": false,
+    "schema_extension": false,
+    "default_change": false,
+    "coding_improvement": false,
+    "annotation_reliability": false,
+    "corpus_prevalence": false,
+    "sota": false
+  }
+}

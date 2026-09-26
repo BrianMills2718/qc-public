@@ -1,0 +1,48 @@
+services:
+  - type: web
+    name: qc-public-demo
+    runtime: python
+    plan: starter
+    region: oregon
+    numInstances: 1
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 scripts/run_public_demo.py --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    maxShutdownDelaySeconds: 120
+    disk:
+      name: qc-public-guest-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.9
+      - key: QC_PUBLIC_EXAMPLE_DIR
+        value: /opt/render/project/src/public_demo_assets/open_science
+      - key: QC_PUBLIC_GUEST_DIR
+        value: /var/data/guests
+      - key: QC_PUBLIC_LIVE_ANALYSIS_ENABLED
+        value: "true"
+      - key: QC_PUBLIC_COOKIE_SECURE
+        value: "true"
+      - key: QC_PUBLIC_TRUST_FORWARDED_FOR
+        value: "true"
+      - key: QC_PUBLIC_MAX_DOCUMENTS
+        value: "3"
+      - key: QC_PUBLIC_MAX_CHARS
+        value: "30000"
+      - key: QC_PUBLIC_RUN_CAP_USD
+        value: "0.50"
+      - key: QC_PUBLIC_DAILY_CAP_USD
+        value: "20.00"
+      - key: QC_PUBLIC_MAX_RUNS
+        value: "2"
+      - key: QC_PUBLIC_SESSION_TTL_MINUTES
+        value: "120"
+      - key: QC_PUBLIC_MAX_IP_ATTEMPTS
+        value: "5"
+      - key: QC_PUBLIC_IP_WINDOW_MINUTES
+        value: "60"
+      - key: QC_PUBLIC_RATE_SECRET
+        generateValue: true
+      - key: OPENROUTER_API_KEY
+        sync: false

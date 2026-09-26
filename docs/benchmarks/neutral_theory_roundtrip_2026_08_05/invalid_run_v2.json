@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "decision": "invalid_run",
+  "protocol_trace_prefix": "qualitative_coding/neutral-theory-roundtrip-v2",
+  "reason": "One encoder response failed TheoryVersion validation before the semantic gate; the parallel peer was canceled.",
+  "observed_issue": "The carrier required one-way reachability from the proposition root, which incorrectly rejected inbound qualifiers even when they were semantically connected to the root relation.",
+  "encoder_events": [
+    {
+      "label": "A",
+      "model": "codex/gpt-5.6-terra",
+      "logical_call_id": "llmcall_e8e1a0b13aef43a9addea7bec777c317",
+      "terminal_state": "canceled_after_peer_failure"
+    },
+    {
+      "label": "B",
+      "model": "codex/gpt-5.6-luna",
+      "logical_call_id": "llmcall_b57e403ad14543348d0ea44622b748f3",
+      "terminal_state": "schema_validation_failure",
+      "error_type": "ValidationError"
+    }
+  ],
+  "model_calls_completed_for_scoring": 0,
+  "reviewer_calls_started": 0,
+  "case_disposition": "development_case_after_exposing_carrier_defect",
+  "claim_boundary": "This is not a semantic evaluation result and the Sensemaking case is no longer eligible as untouched held-out evidence."
+}

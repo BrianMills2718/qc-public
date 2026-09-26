@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.d7_title_signal_diagnostic_summary",
+  "inputs": {
+    "scifact": {
+      "project_id": "scifact-d7-public-comparator-v1",
+      "input_file_sha256": "e22f92c5d095c1082f43788f06200a678961f1797eba51f6d7ae48fe5e7bae8f",
+      "project_state_sha256": "fefe8b87e8ac55c00d7933e1ef4f676a973b0a3091fe7ce048a4c74fd30652ce",
+      "document_count": 5183,
+      "claim_count": 64
+    },
+    "fever": {
+      "project_id": "fever-d7-transfer-public-comparator-v1",
+      "input_file_sha256": "fa3d61b5af13fd6bb2d33d66eab720821b326502a8d4ac788f56a1e745bf498d",
+      "project_state_sha256": "deaf958712c075243c603b55869f74fa05cfa6b53d925587d8bd01d0a32cdbdb",
+      "document_count": 84018,
+      "claim_count": 116
+    }
+  },
+  "frozen_gates": {
+    "minimum_two_term_coverage_rate": 0.25,
+    "maximum_median_matching_documents": 20.0,
+    "both_corpora_must_pass": true
+  },
+  "results": {
+    "scifact": {
+      "claims_with_two_term_match": 58,
+      "two_term_coverage_rate": 0.90625,
+      "median_matching_documents": 20.5,
+      "coverage_passed": true,
+      "selectivity_passed": false,
+      "nomination_passed": false
+    },
+    "fever": {
+      "claims_with_two_term_match": 92,
+      "two_term_coverage_rate": 0.7931034482758621,
+      "median_matching_documents": 3.0,
+      "coverage_passed": true,
+      "selectivity_passed": true,
+      "nomination_passed": true
+    }
+  },
+  "decision": {
+    "nomination_status": "not_nominated",
+    "interpretation": "The simple normalized title-overlap branch failed the frozen two-corpus rule and is closed without a retrieval experiment."
+  },
+  "verification": {
+    "exact_state_hashes_and_dimensions": "pass",
+    "aggregate_only_checks": "pass",
+    "clean_rerun_byte_identical": true,
+    "aggregate_report_sha256": "c5ce332a7c8b52cd588c40ceed1f6acae32a8558c5237a352f8b872e00f5ff0f"
+  },
+  "cost": {
+    "network_calls": 0,
+    "embedding_calls": 0,
+    "llm_calls": 0,
+    "paid_api_cost_usd": 0.0
+  },
+  "claims": {
+    "correctness_scored": false,
+    "held_out": false,
+    "interview_domain": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

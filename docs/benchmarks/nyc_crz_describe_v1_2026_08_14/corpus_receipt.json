@@ -1,0 +1,87 @@
+{
+  "accepted_anchor": {
+    "artifact_id": "hearing_2022_08_25",
+    "context_text_sha256": "30fd25e04b5aea4999c09ad3d274ad54cc0636c5ae956e799c0753e7be1b2ff1",
+    "exact_anchor_recovered": true,
+    "pdf_page_index": 82,
+    "printed_line_end": 17,
+    "printed_line_start": 13,
+    "printed_page_label": "82",
+    "selected_text_sha256": "10b7d0ffadb1388a5b0bbc80372639eb9b5f2228dfb58fda87e12ee95de404c7",
+    "source_units_sha256": "974a95ec812e730c1cf74da03926eecd87674167e3f0137ae91ca1099fad881b"
+  },
+  "authority_sources": {
+    "accepted_anchor_ref": "examples/fixtures/nyc_crz_evidence_slice/source_units.json",
+    "accepted_anchor_sha256": "974a95ec812e730c1cf74da03926eecd87674167e3f0137ae91ca1099fad881b",
+    "human_disposition_ref": "docs/research/nyc_crz_human_disposition.json",
+    "human_disposition_sha256": "847e57e94eabbb0fc57a6416cabfd6e9b6712f424cd992862e7f45902651c067",
+    "source_manifest_ref": "docs/research/evidence/nyc_crz_mvp_v1/source_manifest.json",
+    "source_manifest_sha256": "63dd0ec70180800e4678572570f97514849633eaa16284b706ea66615b0e63dc"
+  },
+  "authority_sources_verified": true,
+  "corpus_id": "NYC-CRZ-MVP-v1-six-hearing-corpus",
+  "document_count": 6,
+  "documents": [
+    {
+      "artifact_id": "hearing_2022_08_25",
+      "bytes": 1470785,
+      "exact_byte_verified": true,
+      "official_url": "https://www.mta.info/document/95461",
+      "pages": 359,
+      "readable_pdf_verified": true,
+      "sha256": "e42cbffeec77b2392cc6e74b36ba8978c08a69f63cfa5a341ee512c6e7a67cf1"
+    },
+    {
+      "artifact_id": "hearing_2022_08_27",
+      "bytes": 1077718,
+      "exact_byte_verified": true,
+      "official_url": "https://www.mta.info/document/95466",
+      "pages": 261,
+      "readable_pdf_verified": true,
+      "sha256": "27fd05d49801c01cce35b55a5b2c259c4eb695af5f1523e46b58720aaba2b7d8"
+    },
+    {
+      "artifact_id": "hearing_2022_08_28",
+      "bytes": 1100573,
+      "exact_byte_verified": true,
+      "official_url": "https://www.mta.info/document/95471",
+      "pages": 267,
+      "readable_pdf_verified": true,
+      "sha256": "c37786af710b9cca815e6ab8aa52108f2abba17e76e189f4be1918c1d7ad81c0"
+    },
+    {
+      "artifact_id": "hearing_2022_08_29",
+      "bytes": 1304822,
+      "exact_byte_verified": true,
+      "official_url": "https://www.mta.info/document/95476",
+      "pages": 317,
+      "readable_pdf_verified": true,
+      "sha256": "f5f322b27c556f82eecfe153506ec89f32e6894305e0c9d54f7fde4073c0db5f"
+    },
+    {
+      "artifact_id": "hearing_2022_08_30",
+      "bytes": 1777546,
+      "exact_byte_verified": true,
+      "official_url": "https://www.mta.info/document/95481",
+      "pages": 433,
+      "readable_pdf_verified": true,
+      "sha256": "f50fe89e5013ea3bbb18b8c42c69bf79994583d7a44b9d64b3afc6ac3af92842"
+    },
+    {
+      "artifact_id": "hearing_2022_08_31",
+      "bytes": 2241708,
+      "exact_byte_verified": true,
+      "official_url": "https://www.mta.info/document/95486",
+      "pages": 542,
+      "readable_pdf_verified": true,
+      "sha256": "a52f3062fc7992a37bd8574a894df3685a3f333a239c5400416a5148895fc109"
+    }
+  ],
+  "extraction_engine": "pypdf",
+  "extraction_engine_version": "6.14.2",
+  "schema_version": "qc.nyc_crz_corpus_receipt.v1",
+  "source_material_persisted": false,
+  "total_bytes": 8973152,
+  "total_pages": 2179,
+  "workbench_revision": "6f73dbe1c34fc41973806d38895f028b35b484bc"
+}

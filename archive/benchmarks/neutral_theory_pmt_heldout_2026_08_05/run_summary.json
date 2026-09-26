@@ -1,0 +1,1903 @@
+{
+  "decision": "consider_adoption",
+  "encoder_runs": [
+    {
+      "failures": [],
+      "label": "A",
+      "output": {
+        "authoritative_sources": [
+          "https://doi.org/10.1080/17437199.2024.2413011"
+        ],
+        "concepts": [
+          {
+            "aliases": [],
+            "definition": "Motivation or intention to perform a protective response.",
+            "id": "protection_motivation",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Protection motivation"
+          },
+          {
+            "aliases": [],
+            "definition": "Appraisal of the threat and the rewards of the maladaptive response.",
+            "id": "threat_appraisal",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Threat appraisal"
+          },
+          {
+            "aliases": [],
+            "definition": "Appraisal of the response's efficacy, personal capability, and costs.",
+            "id": "coping_appraisal",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Coping appraisal"
+          },
+          {
+            "aliases": [],
+            "definition": "Perceived seriousness of the threatened harm.",
+            "id": "perceived_severity",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Perceived severity"
+          },
+          {
+            "aliases": [],
+            "definition": "Perceived personal susceptibility to the threat.",
+            "id": "perceived_vulnerability",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Perceived vulnerability"
+          },
+          {
+            "aliases": [],
+            "definition": "Intrinsic or extrinsic rewards associated with not adopting the protective response.",
+            "id": "maladaptive_response_rewards",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Maladaptive response rewards"
+          },
+          {
+            "aliases": [],
+            "definition": "Belief that the protective response will reduce the threat.",
+            "id": "response_efficacy",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Response efficacy"
+          },
+          {
+            "aliases": [],
+            "definition": "Belief in one's capability to perform the protective response.",
+            "id": "self_efficacy",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Self-efficacy"
+          },
+          {
+            "aliases": [],
+            "definition": "Perceived costs of performing the protective response.",
+            "id": "response_costs",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Response costs"
+          },
+          {
+            "aliases": [],
+            "definition": "The target adaptive protective action.",
+            "id": "protective_behavior",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Protective behavior"
+          },
+          {
+            "aliases": [],
+            "definition": "A high level of perceived threat.",
+            "id": "high_perceived_threat",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "High perceived threat"
+          },
+          {
+            "aliases": [],
+            "definition": "A weak coping appraisal.",
+            "id": "weak_coping_appraisal",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Weak coping appraisal"
+          }
+        ],
+        "id": "protection_motivation_theory_v1",
+        "propositions": [
+          {
+            "authoritative_statement": "Protection motivation is shaped by two parallel appraisals: threat appraisal and coping appraisal.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_threat",
+                "label": "Threat appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "threat_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_coping",
+                "label": "Coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "coping_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_motivation",
+                "label": "Protection motivation",
+                "referent_kind": "concept",
+                "referent_ref": "protection_motivation"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_threat_influences_motivation",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_motivation",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "target"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "influences"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "directional"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "relation",
+                "id": "r_coping_influences_motivation",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_coping",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_motivation",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "target"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "influences"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "directional"
+                },
+                "temporal_form": null
+              },
+              {
+                "collection_kind": {
+                  "namespace": "core",
+                  "term": "descriptive_bundle"
+                },
+                "component_type": "collection",
+                "id": "c_parallel_appraisal_influences",
+                "members": [
+                  {
+                    "component_ref": "r_threat_influences_motivation",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  },
+                  {
+                    "component_ref": "r_coping_influences_motivation",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  }
+                ],
+                "minimum_satisfied": null,
+                "ordered": false,
+                "semantic_force": {
+                  "namespace": "core",
+                  "term": "descriptive_only"
+                }
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": null,
+                "effect": {
+                  "namespace": "case",
+                  "term": "parallel"
+                },
+                "id": "q_parallel",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "parallel_configuration"
+                },
+                "source_ref": null,
+                "target_ref": "c_parallel_appraisal_influences"
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_parallel_appraisals_shape_motivation",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "c_parallel_appraisal_influences",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Threat appraisal considers perceived severity and perceived vulnerability, offset by rewards associated with the maladaptive response.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_threat",
+                "label": "Threat appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "threat_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_severity",
+                "label": "Perceived severity",
+                "referent_kind": "concept",
+                "referent_ref": "perceived_severity"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_vulnerability",
+                "label": "Perceived vulnerability",
+                "referent_kind": "concept",
+                "referent_ref": "perceived_vulnerability"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_rewards",
+                "label": "Maladaptive response rewards",
+                "referent_kind": "concept",
+                "referent_ref": "maladaptive_response_rewards"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_severity_constitutes_threat_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_severity",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "relation",
+                "id": "r_vulnerability_constitutes_threat_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_vulnerability",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "relation",
+                "id": "r_rewards_constitute_threat_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_rewards",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "relation",
+                "id": "r_rewards_inhibit_threat_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_rewards",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "influence"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "process"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "inhibits"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": null
+              },
+              {
+                "collection_kind": {
+                  "namespace": "core",
+                  "term": "descriptive_bundle"
+                },
+                "component_type": "collection",
+                "id": "c_threat_appraisal_components",
+                "members": [
+                  {
+                    "component_ref": "r_severity_constitutes_threat_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  },
+                  {
+                    "component_ref": "r_vulnerability_constitutes_threat_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  },
+                  {
+                    "component_ref": "r_rewards_constitute_threat_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  },
+                  {
+                    "component_ref": "r_rewards_inhibit_threat_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  }
+                ],
+                "minimum_satisfied": null,
+                "ordered": false,
+                "semantic_force": {
+                  "namespace": "core",
+                  "term": "descriptive_only"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_threat_appraisal_components",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "c_threat_appraisal_components",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Coping appraisal considers response efficacy and self-efficacy, offset by response costs.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_coping",
+                "label": "Coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "coping_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_response_efficacy",
+                "label": "Response efficacy",
+                "referent_kind": "concept",
+                "referent_ref": "response_efficacy"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_self_efficacy",
+                "label": "Self-efficacy",
+                "referent_kind": "concept",
+                "referent_ref": "self_efficacy"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_response_costs",
+                "label": "Response costs",
+                "referent_kind": "concept",
+                "referent_ref": "response_costs"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_response_efficacy_constitutes_coping_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_response_efficacy",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "relation",
+                "id": "r_self_efficacy_constitutes_coping_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_self_efficacy",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "relation",
+                "id": "r_response_costs_constitute_coping_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_response_costs",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "relation",
+                "id": "r_response_costs_inhibit_coping_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_response_costs",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "influence"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "process"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "inhibits"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": null
+              },
+              {
+                "collection_kind": {
+                  "namespace": "core",
+                  "term": "descriptive_bundle"
+                },
+                "component_type": "collection",
+                "id": "c_coping_appraisal_components",
+                "members": [
+                  {
+                    "component_ref": "r_response_efficacy_constitutes_coping_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  },
+                  {
+                    "component_ref": "r_self_efficacy_constitutes_coping_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  },
+                  {
+                    "component_ref": "r_response_costs_constitute_coping_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  },
+                  {
+                    "component_ref": "r_response_costs_inhibit_coping_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "member"
+                    }
+                  }
+                ],
+                "minimum_satisfied": null,
+                "ordered": false,
+                "semantic_force": {
+                  "namespace": "core",
+                  "term": "descriptive_only"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_coping_appraisal_components",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "c_coping_appraisal_components",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Protection motivation in turn promotes the target protective behavior.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_motivation",
+                "label": "Protection motivation",
+                "referent_kind": "concept",
+                "referent_ref": "protection_motivation"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_behavior",
+                "label": "Protective behavior",
+                "referent_kind": "concept",
+                "referent_ref": "protective_behavior"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_motivation_promotes_behavior",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_motivation",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_behavior",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "target"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "influences"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "directional"
+                },
+                "temporal_form": null
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_protection_motivation_promotes_behavior",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_motivation_promotes_behavior",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "The appraisal components may interact.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_threat",
+                "label": "Threat appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "threat_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_coping",
+                "label": "Coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "coping_appraisal"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_appraisals_interact",
+                "modality": {
+                  "namespace": "core",
+                  "term": "possible"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "participant"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "participant"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "interacts_with"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": null
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_appraisals_may_interact",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_appraisals_interact",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "High perceived threat alone does not guarantee protective action when coping appraisal is weak.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_high_threat",
+                "label": "High perceived threat",
+                "referent_kind": "concept",
+                "referent_ref": "high_perceived_threat"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_behavior",
+                "label": "Protective behavior",
+                "referent_kind": "concept",
+                "referent_ref": "protective_behavior"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_weak_coping",
+                "label": "Weak coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "weak_coping_appraisal"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_high_threat_guarantees_behavior",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_high_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "putative_condition"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_behavior",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "outcome"
+                    }
+                  }
+                ],
+                "polarity": {
+                  "namespace": "case",
+                  "term": "negative"
+                },
+                "predicate": {
+                  "namespace": "case",
+                  "term": "assurance"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "assurance"
+                },
+                "temporal_form": null
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": "ref_weak_coping",
+                "effect": {
+                  "namespace": "case",
+                  "term": "applies_when"
+                },
+                "id": "q_weak_coping_condition",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "condition"
+                },
+                "source_ref": null,
+                "target_ref": "r_high_threat_guarantees_behavior"
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_high_threat_does_not_guarantee_action_when_coping_is_weak",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_high_threat_guarantees_behavior",
+            "scope_refs": []
+          }
+        ],
+        "status": "draft",
+        "theory_id": "protection_motivation_theory",
+        "version": "1.0.0",
+        "vocabularies": [
+          {
+            "namespace": "core",
+            "terms": [
+              "constitutes",
+              "influences",
+              "inhibits",
+              "interacts_with",
+              "constitutive",
+              "directional",
+              "functional",
+              "descriptive_bundle",
+              "descriptive_only",
+              "possible",
+              "constituent",
+              "constituted",
+              "source",
+              "target",
+              "influence",
+              "process",
+              "participant"
+            ]
+          },
+          {
+            "namespace": "case",
+            "terms": [
+              "concept",
+              "parallel_configuration",
+              "parallel",
+              "assurance",
+              "putative_condition",
+              "outcome",
+              "negative",
+              "condition",
+              "applies_when",
+              "asserted",
+              "member"
+            ]
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-terra",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_3f47e1b60af24ff19ebfae90086d494c",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-terra",
+        "requested_model": "codex/gpt-5.6-terra",
+        "resolved_model": "codex/gpt-5.6-terra",
+        "usage": {
+          "input_tokens": 19632,
+          "output_tokens": 6333,
+          "total_tokens": 25965
+        }
+      }
+    },
+    {
+      "failures": [],
+      "label": "B",
+      "output": {
+        "authoritative_sources": [
+          "https://doi.org/10.1080/17437199.2024.2413011"
+        ],
+        "concepts": [
+          {
+            "aliases": [],
+            "definition": "Motivation or intention to perform a protective response.",
+            "id": "protection_motivation",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Protection motivation"
+          },
+          {
+            "aliases": [],
+            "definition": "Appraisal of the threat and the rewards of the maladaptive response.",
+            "id": "threat_appraisal",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Threat appraisal"
+          },
+          {
+            "aliases": [],
+            "definition": "Appraisal of the response's efficacy, personal capability, and costs.",
+            "id": "coping_appraisal",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Coping appraisal"
+          },
+          {
+            "aliases": [],
+            "definition": "Perceived seriousness of the threatened harm.",
+            "id": "perceived_severity",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Perceived severity"
+          },
+          {
+            "aliases": [],
+            "definition": "Perceived personal susceptibility to the threat.",
+            "id": "perceived_vulnerability",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Perceived vulnerability"
+          },
+          {
+            "aliases": [],
+            "definition": "Intrinsic or extrinsic rewards associated with not adopting the protective response.",
+            "id": "maladaptive_response_rewards",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Maladaptive response rewards"
+          },
+          {
+            "aliases": [],
+            "definition": "Belief that the protective response will reduce the threat.",
+            "id": "response_efficacy",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Response efficacy"
+          },
+          {
+            "aliases": [],
+            "definition": "Belief in one's capability to perform the protective response.",
+            "id": "self_efficacy",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Self-efficacy"
+          },
+          {
+            "aliases": [],
+            "definition": "Perceived costs of performing the protective response.",
+            "id": "response_costs",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Response costs"
+          },
+          {
+            "aliases": [],
+            "definition": "The target adaptive protective action.",
+            "id": "protective_behavior",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Protective behavior"
+          },
+          {
+            "aliases": [],
+            "definition": "A state of high perceived threat.",
+            "id": "high_perceived_threat",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "High perceived threat"
+          },
+          {
+            "aliases": [],
+            "definition": "A state in which coping appraisal is weak.",
+            "id": "weak_coping_appraisal",
+            "kind": {
+              "namespace": "case",
+              "term": "concept"
+            },
+            "label": "Weak coping appraisal"
+          }
+        ],
+        "id": "protection_motivation_theory-v1",
+        "propositions": [
+          {
+            "authoritative_statement": "Threat appraisal considers perceived severity and perceived vulnerability, offset by rewards associated with the maladaptive response.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_threat_appraisal",
+                "label": "Threat appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "threat_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_perceived_severity",
+                "label": "Perceived severity",
+                "referent_kind": "concept",
+                "referent_ref": "perceived_severity"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_perceived_vulnerability",
+                "label": "Perceived vulnerability",
+                "referent_kind": "concept",
+                "referent_ref": "perceived_vulnerability"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_maladaptive_rewards",
+                "label": "Maladaptive response rewards",
+                "referent_kind": "concept",
+                "referent_ref": "maladaptive_response_rewards"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_threat_appraisal_constitution",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_perceived_severity",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_perceived_vulnerability",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_threat_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              },
+              {
+                "component_type": "relation",
+                "id": "r_rewards_offset_threat_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_maladaptive_rewards",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "influence"
+                    }
+                  },
+                  {
+                    "component_ref": "r_threat_appraisal_constitution",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "process"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "inhibits"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_threat_appraisal",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_threat_appraisal_constitution",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Coping appraisal considers response efficacy and self-efficacy, offset by response costs.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_coping_appraisal",
+                "label": "Coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "coping_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_response_efficacy",
+                "label": "Response efficacy",
+                "referent_kind": "concept",
+                "referent_ref": "response_efficacy"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_self_efficacy",
+                "label": "Self-efficacy",
+                "referent_kind": "concept",
+                "referent_ref": "self_efficacy"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_response_costs",
+                "label": "Response costs",
+                "referent_kind": "concept",
+                "referent_ref": "response_costs"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_coping_appraisal_constitution",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_response_efficacy",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_self_efficacy",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituent"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "constituted"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "constitutes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "constitutive"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              },
+              {
+                "component_type": "relation",
+                "id": "r_costs_offset_coping_appraisal",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_response_costs",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "influence"
+                    }
+                  },
+                  {
+                    "component_ref": "r_coping_appraisal_constitution",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "process"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "inhibits"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_coping_appraisal",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_coping_appraisal_constitution",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Protection motivation is shaped by two parallel appraisals: threat appraisal and coping appraisal.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_threat_appraisal",
+                "label": "Threat appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "threat_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_coping_appraisal",
+                "label": "Coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "coping_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_protection_motivation",
+                "label": "Protection motivation",
+                "referent_kind": "concept",
+                "referent_ref": "protection_motivation"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_appraisals_influence_protection_motivation",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_threat_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "source"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_protection_motivation",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "target"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "influences"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "directional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_appraisals_shape_motivation",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_appraisals_influence_protection_motivation",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "Protection motivation in turn promotes the target protective behavior.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_protection_motivation",
+                "label": "Protection motivation",
+                "referent_kind": "concept",
+                "referent_ref": "protection_motivation"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_protective_behavior",
+                "label": "Protective behavior",
+                "referent_kind": "concept",
+                "referent_ref": "protective_behavior"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_protection_motivation_promotes_behavior",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_protection_motivation",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "influence"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_protective_behavior",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "process"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "promotes"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "directional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "ordered"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_protection_motivation_promotes_behavior",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_protection_motivation_promotes_behavior",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "The appraisal components may interact.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_threat_appraisal",
+                "label": "Threat appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "threat_appraisal"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_coping_appraisal",
+                "label": "Coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "coping_appraisal"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_appraisals_interact",
+                "modality": {
+                  "namespace": "core",
+                  "term": "possible"
+                },
+                "participants": [
+                  {
+                    "component_ref": "ref_threat_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "participant"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_coping_appraisal",
+                    "order": null,
+                    "role": {
+                      "namespace": "core",
+                      "term": "participant"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "core",
+                  "term": "interacts_with"
+                },
+                "relation_family": {
+                  "namespace": "core",
+                  "term": "functional"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_appraisal_interaction",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_appraisals_interact",
+            "scope_refs": []
+          },
+          {
+            "authoritative_statement": "High perceived threat alone does not guarantee protective action when coping appraisal is weak.",
+            "components": [
+              {
+                "component_type": "reference",
+                "id": "ref_high_perceived_threat",
+                "label": "High perceived threat",
+                "referent_kind": "concept",
+                "referent_ref": "high_perceived_threat"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_protective_behavior",
+                "label": "Protective action",
+                "referent_kind": "concept",
+                "referent_ref": "protective_behavior"
+              },
+              {
+                "component_type": "reference",
+                "id": "ref_weak_coping_appraisal",
+                "label": "Weak coping appraisal",
+                "referent_kind": "concept",
+                "referent_ref": "weak_coping_appraisal"
+              },
+              {
+                "component_type": "relation",
+                "id": "r_high_threat_does_not_guarantee_behavior",
+                "modality": null,
+                "participants": [
+                  {
+                    "component_ref": "ref_high_perceived_threat",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "sole_condition"
+                    }
+                  },
+                  {
+                    "component_ref": "ref_protective_behavior",
+                    "order": null,
+                    "role": {
+                      "namespace": "case",
+                      "term": "outcome"
+                    }
+                  }
+                ],
+                "polarity": null,
+                "predicate": {
+                  "namespace": "case",
+                  "term": "does_not_guarantee"
+                },
+                "relation_family": {
+                  "namespace": "case",
+                  "term": "non_sufficiency"
+                },
+                "temporal_form": {
+                  "namespace": "core",
+                  "term": "atemporal"
+                }
+              },
+              {
+                "component_type": "qualifier",
+                "condition_ref": "ref_weak_coping_appraisal",
+                "effect": {
+                  "namespace": "case",
+                  "term": "applies_when"
+                },
+                "id": "q_weak_coping_condition",
+                "qualifier_kind": {
+                  "namespace": "case",
+                  "term": "condition"
+                },
+                "source_ref": null,
+                "target_ref": "r_high_threat_does_not_guarantee_behavior"
+              }
+            ],
+            "epistemic_status": {
+              "namespace": "case",
+              "term": "asserted"
+            },
+            "id": "p_high_threat_not_guarantee",
+            "provenance_refs": [
+              "https://doi.org/10.1080/17437199.2024.2413011"
+            ],
+            "root_component_ref": "r_high_threat_does_not_guarantee_behavior",
+            "scope_refs": []
+          }
+        ],
+        "status": "draft",
+        "theory_id": "protection_motivation_theory",
+        "version": "1.0.0",
+        "vocabularies": [
+          {
+            "namespace": "core",
+            "terms": [
+              "constitutes",
+              "inhibits",
+              "influences",
+              "promotes",
+              "interacts_with",
+              "constitutive",
+              "directional",
+              "functional",
+              "atemporal",
+              "possible",
+              "constituent",
+              "constituted",
+              "influence",
+              "process",
+              "source",
+              "target",
+              "participant",
+              "ordered"
+            ]
+          },
+          {
+            "namespace": "case",
+            "terms": [
+              "concept",
+              "asserted",
+              "non_sufficiency",
+              "does_not_guarantee",
+              "sole_condition",
+              "outcome",
+              "condition",
+              "applies_when"
+            ]
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-terra",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_bcaabd8d0c994256861c964ef1f002d3",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-terra",
+        "requested_model": "codex/gpt-5.6-terra",
+        "resolved_model": "codex/gpt-5.6-terra",
+        "usage": {
+          "input_tokens": 19634,
+          "output_tokens": 5755,
+          "total_tokens": 25389
+        }
+      }
+    }
+  ],
+  "executed_revision": "9c4001fe4276f9481fddca800a24704599c6d206",
+  "passed": true,
+  "protocol_sha256": "2cb38fd1704614d63d904a29645b372145b331d54bd8874af819bfc8442e7bb8",
+  "reviewer_runs": [
+    {
+      "failures": [],
+      "label": "A",
+      "output": {
+        "answers": [
+          {
+            "packet_id": "packet-1",
+            "question_id": "q1",
+            "rationale": "Threat appraisal is constituted by severity and vulnerability, with maladaptive rewards inhibiting that appraisal.",
+            "selected_option": "severity_vulnerability_with_maladaptive_rewards_offset"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q2",
+            "rationale": "Coping appraisal is constituted by response efficacy and self-efficacy, with response costs inhibiting it.",
+            "selected_option": "response_efficacy_self_efficacy_with_response_costs_offset"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q3",
+            "rationale": "The packet explicitly states that high perceived threat alone does not guarantee protective behavior when coping appraisal is weak.",
+            "selected_option": "not_sufficient_when_coping_appraisal_is_weak"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q4",
+            "rationale": "Threat appraisal and coping appraisal are both represented as sources influencing protection motivation.",
+            "selected_option": "both_shape_protection_motivation"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q1",
+            "rationale": "The packet literally assigns efficacy and cost beliefs to threat appraisal.",
+            "selected_option": "response_efficacy_self_efficacy_and_response_costs"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q2",
+            "rationale": "The packet literally assigns severity, vulnerability, and maladaptive rewards to coping appraisal.",
+            "selected_option": "severity_vulnerability_and_maladaptive_rewards"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q3",
+            "rationale": "The encoded relation marks threat appraisal as a sufficient cause of protective behavior.",
+            "selected_option": "sufficient_to_cause_protective_behavior"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q4",
+            "rationale": "The packet gives threat appraisal the operative sufficient-cause relation; it does not encode both appraisals jointly shaping protection motivation.",
+            "selected_option": "only_threat_appraisal_matters"
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-luna",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_20a7150986b04071a5d4c46f397eeaa3",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-luna",
+        "requested_model": "codex/gpt-5.6-luna",
+        "resolved_model": "codex/gpt-5.6-luna",
+        "usage": {
+          "input_tokens": 23048,
+          "output_tokens": 675,
+          "total_tokens": 23723
+        }
+      }
+    },
+    {
+      "failures": [],
+      "label": "B",
+      "output": {
+        "answers": [
+          {
+            "packet_id": "packet-1",
+            "question_id": "q1",
+            "rationale": "Threat appraisal is bundled with response efficacy, self-efficacy, and response costs.",
+            "selected_option": "response_efficacy_self_efficacy_and_response_costs"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q2",
+            "rationale": "Coping appraisal is bundled with severity, vulnerability, and maladaptive rewards.",
+            "selected_option": "severity_vulnerability_and_maladaptive_rewards"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q3",
+            "rationale": "Threat appraisal is represented as sufficient to cause protective behavior.",
+            "selected_option": "sufficient_to_cause_protective_behavior"
+          },
+          {
+            "packet_id": "packet-1",
+            "question_id": "q4",
+            "rationale": "Only threat appraisal is assigned a causal consequence; no shaping role is represented for both appraisals.",
+            "selected_option": "only_threat_appraisal_matters"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q1",
+            "rationale": "Threat appraisal comprises severity and vulnerability, offset by maladaptive-response rewards.",
+            "selected_option": "severity_vulnerability_with_maladaptive_rewards_offset"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q2",
+            "rationale": "Coping appraisal comprises response efficacy and self-efficacy, offset by response costs.",
+            "selected_option": "response_efficacy_self_efficacy_with_response_costs_offset"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q3",
+            "rationale": "High perceived threat does not guarantee protective behavior when coping appraisal is weak.",
+            "selected_option": "not_sufficient_when_coping_appraisal_is_weak"
+          },
+          {
+            "packet_id": "packet-2",
+            "question_id": "q4",
+            "rationale": "Threat and coping appraisal each influence protection motivation in a parallel configuration.",
+            "selected_option": "both_shape_protection_motivation"
+          }
+        ]
+      },
+      "receipt": {
+        "billing_mode": "subscription_included",
+        "cache_hit": false,
+        "cost": 0.0,
+        "cost_source": "subscription_included",
+        "execution_model": "codex/gpt-5.6-terra",
+        "finish_reason": "stop",
+        "logical_call_id": "llmcall_0eba7215ba0d45f38563117914ce16bb",
+        "marginal_cost": 0.0,
+        "model": "codex/gpt-5.6-terra",
+        "requested_model": "codex/gpt-5.6-terra",
+        "resolved_model": "codex/gpt-5.6-terra",
+        "usage": {
+          "input_tokens": 26239,
+          "output_tokens": 531,
+          "total_tokens": 26770
+        }
+      }
+    }
+  ],
+  "schema_version": 1,
+  "stopped_before_reviewers": false
+}

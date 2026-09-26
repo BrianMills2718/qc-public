@@ -1,0 +1,550 @@
+{
+  "compiled_theory": {
+    "authoritative_sources": [
+      "disclosed_semantic_contract_control"
+    ],
+    "concepts": [
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "bounded_episode",
+        "kind": {
+          "namespace": "core",
+          "term": "episode"
+        },
+        "label": "bounded episode"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "surface_compliance",
+        "kind": {
+          "namespace": "core",
+          "term": "state"
+        },
+        "label": "surface compliance"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "reflective_learning",
+        "kind": {
+          "namespace": "core",
+          "term": "process"
+        },
+        "label": "reflective learning"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "id": "continued_intervention",
+        "kind": {
+          "namespace": "core",
+          "term": "process"
+        },
+        "label": "continued intervention"
+      }
+    ],
+    "id": "semantic_contract_development_control_v1",
+    "propositions": [
+      {
+        "authoritative_statement": "In the same bounded episode, surface compliance is present while reflective learning is absent.",
+        "components": [
+          {
+            "component_type": "reference",
+            "id": "p1_reference_1",
+            "label": null,
+            "proposition_denotation": null,
+            "referent_kind": "concept",
+            "referent_ref": "bounded_episode",
+            "theory_version_ref": null
+          },
+          {
+            "component_type": "reference",
+            "id": "p1_reference_2",
+            "label": null,
+            "proposition_denotation": null,
+            "referent_kind": "concept",
+            "referent_ref": "surface_compliance",
+            "theory_version_ref": null
+          },
+          {
+            "component_type": "relation",
+            "id": "p1_relation_3",
+            "modality": null,
+            "participants": [
+              {
+                "component_ref": "p1_reference_1",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "subject"
+                }
+              },
+              {
+                "component_ref": "p1_reference_2",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "property"
+                }
+              }
+            ],
+            "polarity": {
+              "namespace": "core",
+              "term": "positive"
+            },
+            "predicate": {
+              "namespace": "core",
+              "term": "characterizes"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "descriptive"
+            },
+            "temporal_form": {
+              "namespace": "core",
+              "term": "atemporal"
+            }
+          },
+          {
+            "component_type": "reference",
+            "id": "p1_reference_4",
+            "label": null,
+            "proposition_denotation": null,
+            "referent_kind": "concept",
+            "referent_ref": "reflective_learning",
+            "theory_version_ref": null
+          },
+          {
+            "component_type": "reference",
+            "id": "p1_reference_5",
+            "label": null,
+            "proposition_denotation": null,
+            "referent_kind": "concept",
+            "referent_ref": "bounded_episode",
+            "theory_version_ref": null
+          },
+          {
+            "component_type": "relation",
+            "id": "p1_relation_6",
+            "modality": null,
+            "participants": [
+              {
+                "component_ref": "p1_reference_4",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "process"
+                }
+              },
+              {
+                "component_ref": "p1_reference_5",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "episode"
+                }
+              }
+            ],
+            "polarity": {
+              "namespace": "core",
+              "term": "negative"
+            },
+            "predicate": {
+              "namespace": "core",
+              "term": "occurs_in"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "descriptive"
+            },
+            "temporal_form": {
+              "namespace": "core",
+              "term": "atemporal"
+            }
+          },
+          {
+            "collection_kind": {
+              "namespace": "core",
+              "term": "conjunction"
+            },
+            "component_type": "collection",
+            "id": "p1_collection_7",
+            "members": [
+              {
+                "component_ref": "p1_relation_3",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "assertion"
+                }
+              },
+              {
+                "component_ref": "p1_relation_6",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "assertion"
+                }
+              }
+            ],
+            "minimum_satisfied": 2,
+            "ordered": false,
+            "semantic_force": {
+              "namespace": "core",
+              "term": "assertoric_all"
+            }
+          }
+        ],
+        "epistemic_status": {
+          "namespace": "core",
+          "term": "asserted"
+        },
+        "id": "asserted_configuration_in_bounded_episode",
+        "provenance_refs": [
+          "disclosed_semantic_contract_control"
+        ],
+        "root_component_ref": "p1_collection_7",
+        "scope_refs": [
+          "bounded_episode"
+        ]
+      },
+      {
+        "authoritative_statement": "That asserted configuration contributes to continued intervention.",
+        "components": [
+          {
+            "component_type": "reference",
+            "id": "p2_reference_1",
+            "label": null,
+            "proposition_denotation": "asserted_configuration",
+            "referent_kind": "proposition",
+            "referent_ref": "asserted_configuration_in_bounded_episode",
+            "theory_version_ref": "semantic_contract_development_control_v1"
+          },
+          {
+            "component_type": "reference",
+            "id": "p2_reference_2",
+            "label": null,
+            "proposition_denotation": null,
+            "referent_kind": "concept",
+            "referent_ref": "continued_intervention",
+            "theory_version_ref": null
+          },
+          {
+            "component_type": "relation",
+            "id": "p2_relation_3",
+            "modality": null,
+            "participants": [
+              {
+                "component_ref": "p2_reference_1",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "contributor"
+                }
+              },
+              {
+                "component_ref": "p2_reference_2",
+                "order": null,
+                "role": {
+                  "namespace": "core",
+                  "term": "outcome"
+                }
+              }
+            ],
+            "polarity": {
+              "namespace": "core",
+              "term": "positive"
+            },
+            "predicate": {
+              "namespace": "core",
+              "term": "contributes_to"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "directional"
+            },
+            "temporal_form": {
+              "namespace": "core",
+              "term": "atemporal"
+            }
+          }
+        ],
+        "epistemic_status": {
+          "namespace": "core",
+          "term": "asserted"
+        },
+        "id": "configuration_contributes_to_continued_intervention",
+        "provenance_refs": [
+          "disclosed_semantic_contract_control"
+        ],
+        "root_component_ref": "p2_relation_3",
+        "scope_refs": []
+      }
+    ],
+    "status": "draft",
+    "theory_id": "semantic_contract_development_control",
+    "version": "1",
+    "vocabularies": [
+      {
+        "namespace": "core",
+        "terms": [
+          "episode",
+          "state",
+          "process",
+          "asserted",
+          "characterizes",
+          "descriptive",
+          "subject",
+          "property",
+          "atemporal",
+          "positive",
+          "occurs_in",
+          "negative",
+          "conjunction",
+          "assertoric_all",
+          "assertion",
+          "contributes_to",
+          "directional",
+          "contributor",
+          "outcome"
+        ]
+      }
+    ]
+  },
+  "corruption_failures": [],
+  "decision": "revise_before_heldout",
+  "equivalence_failures": [],
+  "executed_revision": "077a17a5163555469b5d195f878b7fc7cc907ff2",
+  "extracted_ir": {
+    "authoritative_sources": [
+      "disclosed_semantic_contract_control"
+    ],
+    "concepts": [
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "bounded_episode",
+        "kind": "episode",
+        "label": "bounded episode"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "surface_compliance",
+        "kind": "state",
+        "label": "surface compliance"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "reflective_learning",
+        "kind": "process",
+        "label": "reflective learning"
+      },
+      {
+        "aliases": [],
+        "definition": null,
+        "key": "continued_intervention",
+        "kind": "process",
+        "label": "continued intervention"
+      }
+    ],
+    "propositions": [
+      {
+        "authoritative_statement": "In the same bounded episode, surface compliance is present while reflective learning is absent.",
+        "epistemic_status": "asserted",
+        "key": "asserted_configuration_in_bounded_episode",
+        "provenance_refs": [
+          "disclosed_semantic_contract_control"
+        ],
+        "root": {
+          "collection_kind": "conjunction",
+          "members": [
+            {
+              "node": {
+                "modality": null,
+                "node_type": "relation",
+                "participants": [
+                  {
+                    "node": {
+                      "node_type": "reference",
+                      "proposition_denotation": null,
+                      "qualifiers": [],
+                      "referent_key": "bounded_episode",
+                      "referent_kind": "concept",
+                      "version_scope": null
+                    },
+                    "order": null,
+                    "role": "subject"
+                  },
+                  {
+                    "node": {
+                      "node_type": "reference",
+                      "proposition_denotation": null,
+                      "qualifiers": [],
+                      "referent_key": "surface_compliance",
+                      "referent_kind": "concept",
+                      "version_scope": null
+                    },
+                    "order": null,
+                    "role": "property"
+                  }
+                ],
+                "polarity": "positive",
+                "predicate": "characterizes",
+                "qualifiers": [],
+                "relation_family": "descriptive",
+                "temporal_form": "atemporal"
+              },
+              "order": null,
+              "role": "assertion"
+            },
+            {
+              "node": {
+                "modality": null,
+                "node_type": "relation",
+                "participants": [
+                  {
+                    "node": {
+                      "node_type": "reference",
+                      "proposition_denotation": null,
+                      "qualifiers": [],
+                      "referent_key": "reflective_learning",
+                      "referent_kind": "concept",
+                      "version_scope": null
+                    },
+                    "order": null,
+                    "role": "process"
+                  },
+                  {
+                    "node": {
+                      "node_type": "reference",
+                      "proposition_denotation": null,
+                      "qualifiers": [],
+                      "referent_key": "bounded_episode",
+                      "referent_kind": "concept",
+                      "version_scope": null
+                    },
+                    "order": null,
+                    "role": "episode"
+                  }
+                ],
+                "polarity": "negative",
+                "predicate": "occurs_in",
+                "qualifiers": [],
+                "relation_family": "descriptive",
+                "temporal_form": "atemporal"
+              },
+              "order": null,
+              "role": "assertion"
+            }
+          ],
+          "minimum_satisfied": 2,
+          "node_type": "collection",
+          "ordered": false,
+          "qualifiers": [],
+          "semantic_force": "assertoric_all"
+        },
+        "scope_concept_keys": [
+          "bounded_episode"
+        ]
+      },
+      {
+        "authoritative_statement": "That asserted configuration contributes to continued intervention.",
+        "epistemic_status": "asserted",
+        "key": "configuration_contributes_to_continued_intervention",
+        "provenance_refs": [
+          "disclosed_semantic_contract_control"
+        ],
+        "root": {
+          "modality": null,
+          "node_type": "relation",
+          "participants": [
+            {
+              "node": {
+                "node_type": "reference",
+                "proposition_denotation": "asserted_configuration",
+                "qualifiers": [],
+                "referent_key": "asserted_configuration_in_bounded_episode",
+                "referent_kind": "proposition",
+                "version_scope": "same_theory_version"
+              },
+              "order": null,
+              "role": "contributor"
+            },
+            {
+              "node": {
+                "node_type": "reference",
+                "proposition_denotation": null,
+                "qualifiers": [],
+                "referent_key": "continued_intervention",
+                "referent_kind": "concept",
+                "version_scope": null
+              },
+              "order": null,
+              "role": "outcome"
+            }
+          ],
+          "polarity": "positive",
+          "predicate": "contributes_to",
+          "qualifiers": [],
+          "relation_family": "directional",
+          "temporal_form": "atemporal"
+        },
+        "scope_concept_keys": []
+      }
+    ],
+    "status": "draft",
+    "theory_id": "semantic_contract_development_control",
+    "version": "1",
+    "vocabulary_namespace": "core"
+  },
+  "passed": false,
+  "preflight": {
+    "corruption_failures": [
+      "scoped positive state/non-occurrence pair is not exact"
+    ],
+    "equivalence_failures": [],
+    "passed": true,
+    "positive_equivalence_controls": [
+      "component IDs may change",
+      "component order may change",
+      "unordered assertoric_all member order may change"
+    ],
+    "proposition_reference_fields_exposed": true,
+    "provider_schema_keyword_failures": {},
+    "provider_schema_leaf_failures": [],
+    "provider_schema_object_failures": [],
+    "provider_schema_root_valid": true,
+    "provider_schema_sha256": "fda1db59462eb2258e3b44ec305f1d6ac069bb9d119de1c1cc2ca06e9afe6888",
+    "semantic_failures": []
+  },
+  "protocol_sha256": "5ee3a76f356b27059b31c4d6996df27db74bedfcf0089df90a530f7149b3639f",
+  "provider_response_schema_sha256": "fda1db59462eb2258e3b44ec305f1d6ac069bb9d119de1c1cc2ca06e9afe6888",
+  "receipt": {
+    "billing_mode": "subscription_included",
+    "cost": 0.0,
+    "cost_source": "subscription_included",
+    "execution_model": "codex/gpt-5.6-terra",
+    "finish_reason": "stop",
+    "logical_call_id": "llmcall_5bd380512e604a9fa4675e6e3e4a2f82",
+    "marginal_cost": 0.0,
+    "model": "codex/gpt-5.6-terra",
+    "requested_model": "codex/gpt-5.6-terra",
+    "resolved_model": "codex/gpt-5.6-terra",
+    "usage": {
+      "input_tokens": 21922,
+      "output_tokens": 868,
+      "total_tokens": 22790
+    }
+  },
+  "response_schema_sha256": "c72014bc43409693f39ce47dd35d03203317ff321fd6ba93a4620d887f4f4354",
+  "schema_version": 1,
+  "semantic_failures": [
+    "proposition denotation/version pin is not exact"
+  ],
+  "status": "completed",
+  "trace_id": "qualitative_coding/theory-semantic-contract-v11-development/encoder"
+}

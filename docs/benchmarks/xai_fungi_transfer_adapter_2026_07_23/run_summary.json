@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.xai_fungi_transfer_adapter_summary",
+  "source": {
+    "zenodo_record": "15222484",
+    "article_doi": "10.1038/s41597-025-05167-6",
+    "file_md5": {
+      "CODEBOOK.csv": "b90cac76f0e5df3aabcb1478322830b9",
+      "MAXQDA_SUMMARY.csv": "8cfd50bec23d6459c632cc475eb966ea",
+      "PROBLEMS.csv": "78fdd4cb137fb233f6dff966c06bc374",
+      "QUESTIONS.csv": "d871a460524b3e223c4adaabc32beed6",
+      "SLIDES.csv": "a7e07e0c3942cd71057de7e70d4bf4c2",
+      "TRANSCRIPTS.zip": "83396f076ebe16e00450c0d15e8281d1"
+    }
+  },
+  "selection": {
+    "transcript_member_count": 38,
+    "transcript_row_count": 14835,
+    "document_count": 38,
+    "segment_count": 14834,
+    "blank_row_exclusion_count": 1,
+    "participant_count": 39,
+    "speaker_count": 44,
+    "same_member_duplicate_row_occurrence_count": 380
+  },
+  "human_analysis": {
+    "outcome_granularity": "participant_code_context_aggregate_counts",
+    "human_code_count": 82,
+    "aggregate_row_count": 2886,
+    "explicit_zero_row_count": 1456,
+    "nonzero_row_count": 1430,
+    "total_occurrence_count": 7600,
+    "context_count": 10,
+    "per_coder_labels_released": false,
+    "human_human_agreement_available": false,
+    "exact_passage_labels_released": false
+  },
+  "released_irregularities": {
+    "duplicate_slide_ids": [
+      "__S11__"
+    ],
+    "duplicate_question_ids": [
+      "__Q16__",
+      "__Q17__"
+    ],
+    "unresolved_transcript_slide_references": [
+      "__S00__",
+      "__S88__",
+      "__S99__"
+    ],
+    "silently_collapsed": false
+  },
+  "outputs": {
+    "bundle_verifier_passed": true,
+    "all_nonblank_source_rows_round_trip": true,
+    "all_duplicate_rows_independently_addressable": true,
+    "human_analysis_present_in_state": false,
+    "pipeline_has_run": false,
+    "script_cli_make_surfaces_passed": true,
+    "three_clean_builds_byte_identical": true,
+    "project_state_sha256": "1875eb1c447d728951b3ab0551db347a209cf309efa01fbe4c102e61b9577edf",
+    "corpus_sha256": "2772c27e2616f3704039875e7e8bbfdca3afa9148fc500f18315c4b6b15ee4d1",
+    "atomic_source_map_sha256": "b2dd0eda2d40895f7cea6251113780cff8527a5d02ccbcf75e80cf90a954d2e0",
+    "human_analysis_sha256": "96ef3cddfcb166d4ad42dd21eb986380997383671ba7386be6aade0cc695ddde",
+    "local_file_sha256": {
+      "atomic_source_map.json": "539d79c4627bee1180975c6640132806f8f3498f15fa819060704e8db9f341aa",
+      "bundle_manifest.json": "59a72d99d039def1ef460dbdab9474e48be182951410e544b0f24425eb37ba96",
+      "human_analysis.json": "0312ddf09b8de58d9de30f8a4650e86210e14157a13493c505b3a94421d4b5a7",
+      "projects/xai-fungi-transfer-substrate-v1.json": "95210d1285bd2b3bc2c58cbc50480b45c43c5ea54262817001bc733bb4163fcb",
+      "source_manifest.json": "51fb27f0e6f446a466e72f333c85dc31608e0c7c7db736c33e0d92fdf9cd6bde"
+    }
+  },
+  "release": {
+    "classification": "aggregate_only",
+    "source_text_committed": false,
+    "per_unit_mappings_committed": false,
+    "aggregate_human_rows_committed": false,
+    "generated_project_state_committed": false,
+    "local_manifests_committed": false
+  },
+  "claims": {
+    "ideal_segmentation": false,
+    "d3_score": false,
+    "held_out": false,
+    "human_human_reliability": false,
+    "transfer_performance": false,
+    "expert_parity": false,
+    "methodological_validity": false,
+    "superiority": false,
+    "sota": false
+  }
+}

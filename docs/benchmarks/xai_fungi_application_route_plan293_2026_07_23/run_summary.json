@@ -1,0 +1,66 @@
+{
+  "accounting": {
+    "cached_tokens": 64,
+    "completion_tokens": 7169,
+    "cost_usd": 0.018095647,
+    "logical_call_count": 8,
+    "prompt_tokens": 121704,
+    "reasoning_detail_call_count": 8,
+    "reasoning_tokens": 0,
+    "total_tokens": 128873
+  },
+  "candidate": {
+    "execution_model": "openrouter/deepseek/deepseek-v4-flash",
+    "reasoning_effort": "none",
+    "requested_model": "deepseek-v4-flash"
+  },
+  "claim_boundary": {
+    "coding_validity": false,
+    "default_change": false,
+    "expert_parity": false,
+    "full_corpus_authorized": false,
+    "human_outcomes_opened": false,
+    "sota": false,
+    "superiority": false
+  },
+  "decision": "reject_drop_in_application_route",
+  "fidelity": {
+    "application_count_ratio": 0.7168367346938775,
+    "candidate_application_count": 281,
+    "coded_no_code_agreement": 0.9621621621621622,
+    "exact_code_set_agreement": 0.41621621621621624,
+    "micro_f1": 0.5973254086181278,
+    "minimum_supported_code_recall": 0.07692307692307693,
+    "reference_application_count": 392,
+    "unit_count": 185
+  },
+  "gates": {
+    "all_passed": false,
+    "application_count_ratio": true,
+    "coded_no_code_agreement": true,
+    "complete_coverage": true,
+    "exact_code_set_agreement": false,
+    "execution_route": true,
+    "micro_f1": false,
+    "observed_cost": true,
+    "projected_full_application_cost": true,
+    "supported_code_recall": false,
+    "usage_detail_schema": true
+  },
+  "hashes": {
+    "checkpoint": "a22e4b86354322bd90a876209bb706ffa60e6ed24ff9ba6e0054663cd03c017d",
+    "comparison": "9e92e59ee76071ddf013b8c75d17c53ac364fba5ff289167a09668066ef5bc5f"
+  },
+  "projected_95_call_cost_usd": 0.214885808125,
+  "selected_original_batches": [
+    1,
+    18,
+    23,
+    48,
+    49,
+    62,
+    75,
+    95
+  ],
+  "status": "ok"
+}

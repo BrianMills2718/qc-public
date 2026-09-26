@@ -1,0 +1,1891 @@
+{
+  "analytic_goal_sha256": "cea8652e22b7b2d6a214dfb8b44dfd487d2009d3079cb25a67c10c96460f1f24",
+  "generated_at": "2026-07-29T07:13:02.316251+00:00",
+  "model_name": "openrouter/openai/gpt-5.6-terra",
+  "profiles": [
+    {
+      "document_id": "open-science-interview-a02",
+      "overview": "The interviewee defines Open Science broadly as transparent, as reproducible as feasible, and democratically accessible research, extending beyond publication access to data sharing and public value. Their engagement centers on open-access publishing and repository-oriented data practices, shaped by library support and doctoral training. They describe uptake as uneven across linguistics, with relatively stronger openness in computational, digital-humanities, and corpus-oriented work, while identifying book publishing, funding arrangements, privacy, and fragmented collaboration infrastructure as key applicability conditions and barriers.",
+      "positions": [
+        {
+          "application_ids": [
+            "df8b2129-2efe-4aea-b7e8-40b41a893786",
+            "0ed1f3f8-12e1-4b24-bac5-41b06d638b77",
+            "5d3bea8c-8fd2-49ea-ae19-36befc4609c8"
+          ],
+          "text": "Open Science is more than open publications and data: it should support transparency, feasible reproducibility, and democratic worldwide access to publicly funded research outputs."
+        },
+        {
+          "application_ids": [
+            "e381b6cf-dd66-4de3-9096-8b73332e3b39",
+            "2811696c-d84a-440f-b98b-c508bec29c6b",
+            "f32846df-55a2-49c6-9178-c759a7edfdc2"
+          ],
+          "text": "The interviewee tries to publish open access and develop data-management plans and repository deposits, but their current practice is concentrated on publishing and data may be deposited after creation rather than immediately."
+        },
+        {
+          "application_ids": [
+            "6e42f81e-abc7-492e-9dd0-54584ddf4ddc",
+            "1c0305ec-1c51-4c25-a33b-b2cba665e602",
+            "6dc054ca-e15a-4d0a-872e-7fbf58a0cbd6"
+          ],
+          "text": "Awareness of open practices developed through practical library-mediated access and publishing experiences, followed by a cross-faculty library course for doctoral students that addressed FAIR principles and the distinction between open access and Open Science."
+        },
+        {
+          "application_ids": [
+            "6212bb54-e0e9-4dc9-8339-5ae4f7677f98",
+            "5b32e17e-a46f-47df-8f4e-525598809dce",
+            "09bcb39b-cfc1-434f-890a-ce3f79f4f4af"
+          ],
+          "text": "They perceive more open-access and data-sharing activity in computational linguistics, digital humanities, and corpus linguistics than in some other linguistic areas; corpus publication is described as relatively normal, while openness beyond these areas is less certain."
+        },
+        {
+          "application_ids": [
+            "7816d685-3551-4077-b363-78df278edb2f",
+            "60cd937b-9c05-4b09-a63b-3a8be4b00b22",
+            "4a5538de-c1e8-4f5a-a1ea-189d5c21f0cc"
+          ],
+          "text": "To expand uptake, the interviewee favors mandates accompanied by funding, visible use of open materials, practical training, and routine modeling of links to open publications and data in broader professional settings."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "f1489e8d-e84f-4d1f-bcc0-8a4b16221f5f"
+          ],
+          "text": "The interviewee accepts that English-language terminology may make the Open Science label contested in linguistics and is open to “open research,” but regards “open scholarship” as overly individualistic and reports limited prior reflection on the distinction."
+        },
+        {
+          "application_ids": [
+            "35fa679d-9548-4207-978e-a2729b46ee72",
+            "16919ccc-06c0-48b2-93f0-73204534e1bd",
+            "52b92a76-f16e-48fa-8427-b11f97bde56e"
+          ],
+          "text": "Although open access is valued and sometimes mandated, open-access books are substantially harder to fund than articles; the interviewee needed support from multiple sources and returns to this as a central unresolved issue."
+        },
+        {
+          "application_ids": [
+            "fab493e5-0d72-4f8a-a71a-3f7d73bc0825",
+            "6a585f99-8cb3-4503-81c1-2d43e0e614a5",
+            "e0da13e0-0298-4c2d-ad91-d9bcb6bb64c1"
+          ],
+          "text": "The interviewee frames openness as easier for written data and potentially feasible for anonymized speech-derived corpora, qualifying broad data openness through the need to consider privacy, consent, and anonymization."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a03",
+      "overview": "The interviewee frames Open Science primarily as access and traceability, practices data/code sharing, and favors stronger publication standards. They distinguish reproducibility-oriented openness from equity-oriented open education, while emphasizing that implementation must account for human-subject ethics, corpus copyright, infrastructure stability, training, and career incentives.",
+      "positions": [
+        {
+          "application_ids": [
+            "f1c2268e-31e5-4897-a84d-e7357b2a954a",
+            "1b89f1a2-24c9-44ba-868b-63ff4fc2fef8"
+          ],
+          "text": "Open Science means openly accessible results and the availability of procedures, data, and related materials so that research can be traced, reproduced or replicated, and critically evaluated."
+        },
+        {
+          "application_ids": [
+            "17c2e672-80ce-44ba-a4d1-4b2cd15db6bf",
+            "c9c396d1-344d-424a-9bec-7d5fa72750e9",
+            "70c372ad-cebf-4260-b4bd-1884c1ebfa80"
+          ],
+          "text": "The interviewee uses OSF and, in collaborative work, GitHub to share data and code, but sees sharing as extra labor that should be made an expected publication practice rather than left optional."
+        },
+        {
+          "application_ids": [
+            "ba6d6dec-1d22-45a3-b5a5-a3b7388c6b0f",
+            "4ff21f3a-7eeb-4aeb-94cf-11a30d722e49"
+          ],
+          "text": "They characterize open education as carrying an active equity commitment beyond availability, including dissemination that addresses structural and global inequalities; they also distinguish this orientation from a philosophy-of-science focus on empirical rigor."
+        },
+        {
+          "application_ids": [
+            "4bdc0b1d-518e-495b-8741-b1cef79924d8"
+          ],
+          "text": "They favor diamond open-access publishing and criticize APC-based access as an inequitable recycling of publicly funded research through commercial publishers."
+        },
+        {
+          "application_ids": [
+            "c47ac861-e533-4f08-94eb-b5ae2aeb29df",
+            "93fd3454-2232-43af-8dec-db9b04723af8",
+            "4f2c67ed-5a7b-43b5-832f-ac2f822b2764"
+          ],
+          "text": "They argue that applicability varies across linguistic research: reproducibility is central to quantitative, experimental, and corpus work, whereas ethnographic and other human-subject research requires a different approach because privacy, consent, and contextual interpretation are central."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "b9000de1-ab3e-4c73-ad0b-bd7fd5e984e2"
+          ],
+          "text": "Although the interviewee sees no personal problem with the term Open Science for linguistics, they qualify terminology as unresolved because linguistics spans humanities and science and because different labels can blur distinct rigor-oriented and equity-oriented commitments."
+        },
+        {
+          "application_ids": [
+            "0f72b429-d8d2-4edd-9d14-1f45e5072fed"
+          ],
+          "text": "They favor ending reviewer anonymity within a broader open-review system, but consider anonymity sensible under the current model in which reviews are available only to submitting authors."
+        },
+        {
+          "application_ids": [
+            "eac1f58c-a477-4713-8cb9-1f3e1c0b557f",
+            "085ba07e-b9cd-40dc-8186-32ce2856f4ea",
+            "4ed2c8ab-71d1-40fa-a4a2-0ab7f36c4674"
+          ],
+          "text": "They advocate standards that make openness a publication requirement, yet acknowledge that they received no formal training and need improvement in code commenting and interpretability; they therefore pair accountability with technical literacy and education."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a04",
+      "overview": "The interviewee frames Open Science primarily as accessible, transparent research, practices it through open publication and sharing scripts, and describes awareness as developing through PhD-era use of openly available computational resources and peers. They perceive uneven uptake across linguistics, with computational work more open than qualitative or some applied domains, while emphasizing privacy-sensitive and supportive implementation.",
+      "positions": [
+        {
+          "application_ids": [
+            "58fa9379-4568-42c9-a81d-81d1814583c9",
+            "458e0faf-99c4-4f81-b1d6-a17c90ae0422",
+            "fd961a7d-3e10-402b-a167-d0288d6147d5"
+          ],
+          "text": "Open Science means making the full research process accessible and transparent, including data, detailed methods, and technical choices, rather than only a final publication."
+        },
+        {
+          "application_ids": [
+            "6202b2a5-6de1-4038-acae-0ae9a795e2f2",
+            "d7841ab7-8cec-4d8b-b8aa-2f8c6c563102",
+            "9023b120-acc1-4537-9ee3-62ef2e8db6de"
+          ],
+          "text": "For linguistics, the interviewee prefers “open research”; they treat Open Science as an umbrella term and distinguish Open Education as more connected to language-learning domains."
+        },
+        {
+          "application_ids": [
+            "deae7a13-1c68-49b8-bbf2-07918e6d6442",
+            "75ea26b8-4861-4682-8885-bb3ea5c604ad",
+            "87d30b16-0ba6-4d10-8a26-f63f86ec951c"
+          ],
+          "text": "They have published their thesis online and generally share Python scripts; their awareness developed during the PhD through benefiting from open datasets, peers and computational/programming resources available online."
+        },
+        {
+          "application_ids": [
+            "aeabda64-c2e2-451c-ba98-2a5740c898e1",
+            "dd25a9c3-6ac7-4181-88e2-11acc98b1841",
+            "71b66b34-7f22-410e-a590-128e2b1f9c19"
+          ],
+          "text": "They perceive Open Science as more established in computational linguistics and less so in qualitative work and language assessment; open access, repositories, and online technical resources are described as especially visible in computational areas."
+        },
+        {
+          "application_ids": [
+            "ca7b152c-2423-4ff6-a22b-90f2d3117717",
+            "966de1df-0fd2-4381-b2b8-77136ad7c8a3",
+            "daed68f4-4097-4506-ae24-fc2c1acb4ead"
+          ],
+          "text": "In linguistics, privacy and anonymization require selective openness: researchers can share transcripts, derived measures, or other non-recording materials instead of all sensitive source recordings."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "deae7a13-1c68-49b8-bbf2-07918e6d6442",
+            "01ac6e85-3c71-4242-8eda-0d1641369bee"
+          ],
+          "text": "The interviewee strongly values openness but describes inconsistent personal implementation, noting that they have not maintained open sharing of presentation slides and need to resume it."
+        },
+        {
+          "application_ids": [
+            "76214f19-0647-44b8-916b-441d0432984d",
+            "59cc632e-4805-46b5-8706-5c5652bb879f",
+            "de0c0fb5-09d7-4ec3-8197-4c33775d09da"
+          ],
+          "text": "They consider Open Science broadly applicable and see few arguments against it, yet qualify this with time demands, possible open-access costs, fears of scrutiny, and concerns that sharing may affect publication or expose work to appropriation."
+        },
+        {
+          "application_ids": [
+            "3199ee0b-285a-40a5-80c3-84d9aa1b5e00",
+            "184b8423-696f-41e4-b453-4559bcd350ea",
+            "4628bbd7-b54a-43a3-8d1b-345ef9f14678"
+          ],
+          "text": "They regard transparency as enabling constructive checking and improvement, while warning that visible work can be intimidating for PhD students unless critique is constructive and delivered in a safer, supportive culture."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a05",
+      "overview": "This interviewee frames Open Science chiefly as context-sensitive sharing of research data and associated materials, valuing its capacity to support review and correction while delimiting sharing where consent, privacy, copyright, or practical capacity constrain it. Their awareness and uptake developed through local professional contacts rather than formal training, and they emphasize substantial variation between corpus-oriented and applied work as well as infrastructural, labor, and training conditions.",
+      "positions": [
+        {
+          "application_ids": [
+            "2d4c0358-34cf-4cc3-92f3-34508529c5de",
+            "45804b62-3796-4c4e-a109-ab217a8c7994",
+            "ca128f18-e254-4a93-813c-c3a85d3023fe"
+          ],
+          "text": "The interviewee associates Open Science primarily with making corpus datasets and relevant coding available to reviewers and readers, but considers sharing dependent on data type: personally elicited questionnaire data should not be openly published when participants were promised anonymous use rather than publication."
+        },
+        {
+          "application_ids": [
+            "08b797cb-fa48-4475-9d8f-9fa3eaf804eb",
+            "523c89e9-bbc4-46e6-91bf-cf1d9a6f9ace"
+          ],
+          "text": "They do not regard terminology as consequential for their work: Open Science, Open Research, and Open Scholarship can fit linguistics, which they view as data-oriented and connected to sciences; they distinguish Open Education as sharing resources for teaching and learning."
+        },
+        {
+          "application_ids": [
+            "fc1de292-fa81-473f-9526-cd36b42409ef",
+            "331d2722-3d8c-475f-b5a3-c90f1a1fc5e7",
+            "c1deec1a-a2ee-4104-b01a-107029b6b4af",
+            "164f96e4-2893-4ccb-b574-c8aca658c411"
+          ],
+          "text": "They have shared data through OSF and, as an editor, have encouraged or required contributors to provide materials depending on a volume's methodological purpose. An instance of access to an author's shared data enabled them to identify coding concerns during review and contributed to revised analysis."
+        },
+        {
+          "application_ids": [
+            "c87b8f96-129d-4b89-94dc-17b95c44abc8",
+            "ce4306cd-eb03-4eeb-b3f6-4a2a2577be5a",
+            "dbe48468-4ee0-47d2-b9dc-b57109d8fb39",
+            "9338aec1-46c9-4b1e-81a4-f13abdcb2282"
+          ],
+          "text": "They describe uptake as subdiscipline-dependent: sharing is relatively common and straightforward in research-oriented corpus linguistics with public corpora, whereas they do not know of comparable open-data practices in applied corpus linguistics. Proprietary corpora and elicited human-participant data create additional limits."
+        },
+        {
+          "application_ids": [
+            "377c3894-e7fb-4250-a764-6bbd7c93bae4",
+            "6faf13da-fe90-40ef-9a1a-77c09cb630db",
+            "ee31c2d0-4bfd-451b-b963-89164c852f6a",
+            "71d5c849-9108-48de-8e83-503f6de6e1da"
+          ],
+          "text": "Their engagement developed through colleagues, co-editors, and contributors rather than courses or tutorials. They favor locally supported, paid data-skilled mentors or advocates, alongside publication-pipeline encouragement, because time, technical capacity, and uneven data training can impede participation."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "331d2722-3d8c-475f-b5a3-c90f1a1fc5e7",
+            "3cd82efa-7a20-416e-a8f4-e44b189fba6b",
+            "c5f2e98c-8020-45bd-b175-eb1e65c60a3f"
+          ],
+          "text": "The interviewee endorses sharing as a general rule where possible and has seen it improve review, yet rarely examines other researchers' datasets because of limited time and because most studies do not closely intersect with their own work."
+        },
+        {
+          "application_ids": [
+            "78167564-c17b-4d41-a017-113d453188bf",
+            "bd75bee0-60f1-46a4-af74-ce4726954536",
+            "a4921b3d-9df5-4c84-a5d3-d139b8f14ce5",
+            "b2b0d4d3-0840-45ff-a07f-b1f7eb17a4c1"
+          ],
+          "text": "They see ordinary data sharing as technically easy for themselves, but oppose universal mandatory sharing without accommodation, noting that some otherwise excellent researchers may lack technical means and need editorial help."
+        },
+        {
+          "application_ids": [
+            "391be1ed-2382-4ef5-9c71-9a241b7ca7d6",
+            "b5f0520f-da22-4d07-9348-2be415449030",
+            "8dadb01c-5b54-475a-a159-e61ba7cba6df"
+          ],
+          "text": "They favor more accessible, potentially centralized discovery and collection of materials, while qualifying that linguistic research is heterogeneous and that centralization is difficult in a pluralistic landscape."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a06",
+      "overview": "The interviewee describes Open Science chiefly as transparent, reviewable research practice—especially preregistration, explaining deviations, and sharing data and scripts where privacy permits. Their awareness and adoption developed from supervisor/postdoctoral encouragement and a workshop, while they see uptake as uneven across linguistic areas, shaped by research-data conditions, local communities, support, and institutional expectations.",
+      "positions": [
+        {
+          "application_ids": [
+            "3f214336-65e5-4208-b7dc-1a5485b651a5",
+            "66b43e35-3e68-435f-925e-3f8004fd69ee",
+            "a12bf18a-6f73-4be1-86b6-61c3065944ca",
+            "a3bc994a-c56b-4e8b-84a8-d149643918e4"
+          ],
+          "text": "The interviewee defines Open Science through preregistration, adherence to or transparent reporting of departures from analytic plans, and sharing data and scripts when this can be done without compromising privacy."
+        },
+        {
+          "application_ids": [
+            "459faa78-4e05-47b8-b32d-5e93d1888384",
+            "b4468874-b176-42d1-abb6-779820b7f8cf"
+          ],
+          "text": "They treat Open Science and Open Research as synonymous and do not regard the science/humanities distinction as consequential for whether linguistic research is scientific; they distinguish Open Education as sharing educational materials and planning."
+        },
+        {
+          "application_ids": [
+            "c885ecbd-37b1-4b7f-85fc-13e4b64a510e",
+            "337297e2-c0a2-4739-86f1-07df63ca1fd0",
+            "5b315436-65e8-4ad8-8c0c-405d414eda61",
+            "8c3f35ce-0df8-4645-be2b-2a6b9d431780"
+          ],
+          "text": "Their own adoption began as a locally encouraged expected practice, but became personally valued after a workshop and through experiencing how preregistration and public materials supported the credibility and reviewability of a null result."
+        },
+        {
+          "application_ids": [
+            "6c4fa49f-5dc0-4d58-905d-f44a1f9c2876",
+            "e638a7e4-ec75-4c9e-9917-fef7ece54fb1",
+            "46ce00c3-902a-4f68-858c-2300d02833bb",
+            "5c019cf5-302e-4f5d-9cd8-9fa9696d39e3"
+          ],
+          "text": "They perceive greater openness in phonetics, and in some sociolinguistic contexts, than in psycholinguistics, associating the difference with current quantitative methods, visible sharing of data and scripts, influential local advocates, and a more supportive conference culture."
+        },
+        {
+          "application_ids": [
+            "6c617b41-7f7a-48ea-9032-3fd5385daeac",
+            "dff01e2c-1992-4cf8-9be5-87b61c1ac046",
+            "6a7eade9-44e8-4bd9-8280-7ce305b704ff",
+            "2d8a3de1-8db5-461f-810a-a9036f936645"
+          ],
+          "text": "They argue that Open Science awareness is increasingly visible but practice may lag; they favor incorporating Open Science into master's-level or statistics teaching, potentially as a required component, to reach people before PhD time pressures intensify."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "0aa6a9f4-2c1f-494a-a545-76b38798fa50",
+            "97622f85-4dba-40c0-9ecd-23f96cf90eec",
+            "96978c3e-046d-47a8-ac11-153c5ca60833"
+          ],
+          "text": "They support data sharing but qualify it by privacy and consent constraints, particularly for video and transcript-based work; they also express uncertainty about why some child-data transcripts could not be public even when they seemed non-identifying to them."
+        },
+        {
+          "application_ids": [
+            "08d79c20-c7e1-44de-8050-b48e984f1b20",
+            "5794e1f8-f3ea-43a9-a881-acce938ec106",
+            "b8202a6a-53ea-40a9-9706-874c9c3ec5a9"
+          ],
+          "text": "Although they report being prepared to share scripts, preregistrations, and data, they characterize this as only a small part of Open Science and report needing more supervisory support for practical preregistration and broader-access questions; time and competing employment constrained further engagement."
+        },
+        {
+          "application_ids": [
+            "2221d77d-34f5-4cf1-a8c9-840a94395a9d",
+            "745a0727-4c27-46ab-8854-11f06615007e",
+            "60ac4914-cde4-49c9-9725-20fb2b8d284d"
+          ],
+          "text": "They see fieldwork data as potentially shareable, but acknowledge that the much greater labor of collecting, transcribing, and translating such data can create a legitimate desire to retain it until researchers have completed their own analyses."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a07",
+      "overview": "The interviewee frames Open Science primarily as broad access to research materials and transparent, reviewable analytical processes. Their awareness has developed through coursework, discussion sessions, supervisors, and peer-oriented events; they portray uptake as strongly shaped by institutional curriculum and data-oriented linguistic work.",
+      "positions": [
+        {
+          "application_ids": [
+            "abb283a9-e15b-49f6-9562-a9d811e6dfa6",
+            "1fe3f086-eed9-450a-9193-b00b297a2858"
+          ],
+          "text": "Open Science means making research and relevant data broadly accessible while allowing others to inspect how results were produced, reanalyze materials, and potentially replicate or reach different findings."
+        },
+        {
+          "application_ids": [
+            "48114d77-bd07-4a62-8541-672f8c3e4489",
+            "2e5c3813-a854-44f9-b583-5634d3174e48",
+            "e2b1dd5c-3af4-4ef7-a5f5-fe38e360963d"
+          ],
+          "text": "The interviewee considers “Open Science” suitable for linguistics, especially experimental and data-collecting work; they distinguish Open Research, Open Scholarship, and Open Education as terms with broader or differently focused scopes."
+        },
+        {
+          "application_ids": [
+            "450c70a4-ed38-464f-9e64-565a1424acfe",
+            "6e209e4f-2357-4b0d-a77e-4e198cceab6d",
+            "2e2a2800-9676-4ef7-807b-8f149018d31e",
+            "4e89166d-8a39-49fb-b420-6d36ef6cba97"
+          ],
+          "text": "Although they report limited direct contribution to Open Science, they included a survey instrument and a route to the analyzed data in a bachelor’s thesis, and they aim in current data-based work to make data sources, processing, and decisions visible."
+        },
+        {
+          "application_ids": [
+            "71ce73af-1ef9-4bd0-8d21-86bd2bc6fa9a",
+            "b0d2d9cb-af2f-48d7-8832-0be6e23450e6",
+            "4a06b300-50dc-4008-9cf9-ed8aeecd5865",
+            "a7747457-5b3e-4b0d-acf0-555745eb73f5"
+          ],
+          "text": "They see awareness and uptake as institutionally and subdisciplinarily contingent: programs that teach or encourage data collection, documentation, annotation, and analysis make openness more salient, whereas primarily reading- and concept-focused training may not."
+        },
+        {
+          "application_ids": [
+            "8266f3a2-aa76-4b7d-953a-50c40401d178",
+            "f5569cba-4100-4e0a-aa9a-a38490da8abb",
+            "b37317a2-33fc-4838-9951-80590e5c07d9",
+            "2c9e8bcb-6251-4432-a399-6678a7b5f908"
+          ],
+          "text": "They value low-threshold learning and visible support through diverse discussion sessions, peer conferences, practical workshops, and supervisors who encourage students to work with data and understand Open Science’s relevance."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "450c70a4-ed38-464f-9e64-565a1424acfe",
+            "6e209e4f-2357-4b0d-a77e-4e198cceab6d"
+          ],
+          "text": "The interviewee endorses open sharing and transparency but qualifies their own experience as only a small, indirect step: their thesis was not published, and access to its materials was framed as theoretical rather than as a completed public-sharing practice."
+        },
+        {
+          "application_ids": [
+            "e2b1dd5c-3af4-4ef7-a5f5-fe38e360963d",
+            "ede41e10-dae7-4f3e-b0c6-2f5855caa4f4"
+          ],
+          "text": "They strongly associate linguistics with science because much current language research collects data, while acknowledging that some linguistic subfields cannot collect data in the same way, including research on past or no-longer-spoken languages."
+        },
+        {
+          "application_ids": [
+            "f5569cba-4100-4e0a-aa9a-a38490da8abb",
+            "2f93b78e-7105-47d2-ad41-5236bad8b338",
+            "05141763-505a-44e9-934c-49303a01f8df"
+          ],
+          "text": "They favor voluntary peer events, workshops, and extra learning opportunities to expand uptake, yet qualify that such activities are often undertaken in free time and should not be demanded of everyone."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a08",
+      "overview": "This case frames openness primarily through shareable research materials, reproducibility, and access to publications. The interviewee describes corpus linguistics as constrained by copyright, tool-specific workflows, labor, and competitive career systems, while supporting conditional and locally enacted forms of sharing, attribution, and accessible publishing.",
+      "positions": [
+        {
+          "application_ids": [
+            "c7d056cd-9e44-42f1-a789-b0843ae16b42",
+            "6a94d316-4990-4a79-b3fe-5815fe541856",
+            "3720e370-1c8f-477d-a34b-9e11d18f28d0"
+          ],
+          "text": "The interviewee defines Open Science chiefly as sharing data and enabling others to inspect, reproduce, and assess the reliability of research results, including the otherwise hidden messiness of corpus construction and cleaning."
+        },
+        {
+          "application_ids": [
+            "6715bbdf-e8ea-461d-bf62-3de35b8790b2",
+            "d8b26b3e-6a7d-48a8-a537-2d53f983e5a4",
+            "f111b9b8-ed82-4633-ae02-34705ad5f87c",
+            "86b58dec-39fe-4bb4-8d73-2e77aa91ab59"
+          ],
+          "text": "Copyright restrictions on newspaper corpora can require deletion of compiled data, preventing later access, reanalysis, and full reproducibility; the interviewee is uncertain whether even small shared samples fall within the law."
+        },
+        {
+          "application_ids": [
+            "9001305b-ac0e-4a25-b212-4a120601b626",
+            "db9247b9-0cf9-48d8-b946-4d460f29c378",
+            "8453e2be-895e-44a2-90b6-7e31c73bfc08"
+          ],
+          "text": "Where full corpus sharing is not feasible, the interviewee identifies annotation schemes as potentially shareable, has shared regular expressions directly with students and colleagues, and notes the lack of a central repository and the limited portability of such expressions across tools."
+        },
+        {
+          "application_ids": [
+            "01120530-6846-42d5-b4ae-524184c79824",
+            "dd500399-2ce5-4998-aa86-9d6b7836d12a",
+            "8db32b99-4108-4f4c-ab12-eee8a8783a04",
+            "bb360740-65bb-4237-8ee9-95224cfa6188"
+          ],
+          "text": "The interviewee supports open access and works with a diamond open-access journal, but criticizes costly publishing arrangements, commercial concentration, and academic free labor; they distinguish reader-free access from author-pays models."
+        },
+        {
+          "application_ids": [
+            "851be6fd-7b18-4691-84d6-ca4d9d5d324f"
+          ],
+          "text": "The interviewee regards linguistics as a social science oriented toward testing theories against data, supports sharing research and educational materials only with attribution, and views collaboration as necessary for multifaceted linguistic research."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "3720e370-1c8f-477d-a34b-9e11d18f28d0",
+            "6715bbdf-e8ea-461d-bf62-3de35b8790b2",
+            "d8b26b3e-6a7d-48a8-a537-2d53f983e5a4",
+            "86b58dec-39fe-4bb4-8d73-2e77aa91ab59"
+          ],
+          "text": "The interviewee strongly values data sharing for reproducibility but cannot share many compiled corpora because of copyright restrictions, and views the legality of sharing limited samples as uncertain."
+        },
+        {
+          "application_ids": [
+            "01120530-6846-42d5-b4ae-524184c79824",
+            "f234d776-fd21-4a13-bb9f-0e3616576789",
+            "59688b63-866c-410a-bea5-4d04b706489a"
+          ],
+          "text": "Although supportive of open access, the interviewee sees author-pays open access and predatory publishing as sources of reputational and quality concerns that have damaged the meaning of open access."
+        },
+        {
+          "application_ids": [
+            "c7f54c6b-336b-4150-a29f-edc80c50d7cc",
+            "777b7300-684d-4c63-8bc1-bcaf569dbfa8",
+            "851be6fd-7b18-4691-84d6-ca4d9d5d324f",
+            "b8683f42-8698-4dc2-bc2c-d9d840596bc9"
+          ],
+          "text": "The interviewee considers collaboration essential and favors credit for substantive contributors, yet describes hiring and promotion systems as privileging single-authored outputs, creating competition and incentives to withhold or appropriate work."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a09",
+      "overview": "The interviewee frames Open Science broadly around reproducibility, shareable code and materials, and accessible publication. Their engagement is partial and incremental, shaped by phonetics-specific audio/consent constraints, available time, and concern about premature reuse of data. Awareness developed through visible peers, disciplinary publications, online discussion, and institutional initiatives; they see phonetics and corpus linguistics as comparatively active areas.",
+      "positions": [
+        {
+          "application_ids": [
+            "6006382e-3f58-4536-b604-a8ec8927fd8d",
+            "f15f9423-ba02-42b4-b5cb-70e49df342c3",
+            "6cb3a266-53b4-4f9d-9b87-c140ba20636e"
+          ],
+          "text": "Open Science encompasses reproducible papers and code, sharing through repositories, and open-access routes including preprints when full open access is unavailable."
+        },
+        {
+          "application_ids": [
+            "fa5868e7-4174-4c37-9d69-2a9e2ff5d9b4"
+          ],
+          "text": "The interviewee considers “Open Science” suitable for linguistics as a language science, has not previously encountered the alternatives “Open Research” or “Open Scholarship,” and sees the terms as broadly interchangeable."
+        },
+        {
+          "application_ids": [
+            "cc2e6c77-c489-4dd8-8b01-d8ab14189b6d",
+            "e2c13555-a2b6-4447-b427-18c726d843b7",
+            "3279dbca-dc67-47ea-810f-b02bd708005a",
+            "209a3ab1-0b67-48e9-8f3c-495a98b98b97",
+            "338cb1a5-95dc-4653-84c7-354b66812401"
+          ],
+          "text": "They use selected open practices—occasionally sharing code and supplementary materials and planning corpus publication—but do not apply comprehensive sharing to every project; disclosure depends on time, resources, consent, and the sensitivity of phonetic audio data."
+        },
+        {
+          "application_ids": [
+            "602e1848-3928-44e7-b793-35f17657ac1f",
+            "e6601183-6352-451e-9765-8137ee341730",
+            "90dfe775-e629-492a-9785-94c674a88f69",
+            "02383630-611d-4a19-b2c1-22cbe854c7b4",
+            "8a0760fd-4ada-4255-80cf-868296f71882",
+            "910e9e32-b4f3-40ae-90e1-c8936d5761d7"
+          ],
+          "text": "Their awareness and uptake were self-initiated rather than required, informed by open-practice advocates, established disciplinary researchers, talks, social-media posts, and institutional open-science activity; they view phonetics and corpus linguistics as subfields comparatively at the forefront."
+        },
+        {
+          "application_ids": [
+            "15c7d8c9-ba08-47e6-be0b-0c56a275df60",
+            "ea05fb4a-845a-40e5-988e-542cd7da1caa",
+            "2db2d609-cf42-4472-8260-883c26fc4588",
+            "c6e3b25e-04df-43fb-a6eb-dcdb5faf9f79",
+            "05a8200a-bf4c-46d0-b7e1-aae829a635cb",
+            "034d4ad2-07ad-4812-856d-6edda6292bf1"
+          ],
+          "text": "For broader uptake, they favor incremental encouragement and visible modeling—such as journal guidance, editorials, repository links in presentations, and optional supplementary-material infrastructure—rather than assuming immediate universal adoption."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "32886988-a627-44ce-bf70-22a160f51264",
+            "614d03e9-a2c5-4fa5-8066-e12f1edcb81f",
+            "4202a6f5-ddfb-4576-a58e-47e2c7225c86"
+          ],
+          "text": "They endorse sharing where feasible, yet qualify this commitment because documentation takes additional labor, consent can prevent release, and immediate release of a larger phonetic dataset may enable others to publish analyses intended for their own project."
+        },
+        {
+          "application_ids": [
+            "55144998-7ccd-466e-b805-f9aac8f7e327",
+            "ee7fbed6-f510-4f88-aef7-ece8255fa3e4",
+            "d16b9283-85c4-4137-acec-0929122d9f32"
+          ],
+          "text": "They recognize preprints as sometimes important, while worrying that multiple publication versions create tracking and citation burdens; they also report that some colleagues regard preprints as not citable."
+        },
+        {
+          "application_ids": [
+            "c6b1fba7-c14b-4bb1-a9aa-5378323b806d",
+            "77eec9a0-7519-4fe5-82ee-3be0155a629b",
+            "506fade8-5908-4f66-aa3f-298a433e47af"
+          ],
+          "text": "They have at least once chosen to reveal their identity in review, but question whether named review in small fields could discourage candid constructive criticism or expose reviewers to repercussions from senior authors."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a10",
+      "overview": "This interviewee has emerging, limited practical familiarity with Open Science, primarily associating it with open-access literature and public sharing of data or code. Their awareness developed through a peer-supported GitHub project and attendance at a low-threshold discussion series, rather than through sustained formal coursework. They favor early curricular and practical training, while recognizing consent and participant-data considerations as relevant to linguistic research.",
+      "positions": [
+        {
+          "application_ids": [
+            "6e3ab384-fbec-4469-8f1e-a1dd33dda154",
+            "b72deafe-a566-4530-98a4-81d01076a9ba",
+            "d8f6785c-5284-4b77-a23b-8a03df001c7c"
+          ],
+          "text": "The interviewee defines Open Science chiefly through open access to publications and making research data publicly available, including through platforms such as GitHub."
+        },
+        {
+          "application_ids": [
+            "c16a64e9-8a2a-4cfb-97d0-827f3dbd75e6"
+          ],
+          "text": "They consider “open science” a valid term for linguistics because the field connects humanities and natural sciences and because the term facilitates comparability with other fields, though they acknowledge possible reasons to use another term."
+        },
+        {
+          "application_ids": [
+            "3c5788ba-72fe-4955-a6df-a50a93de2875",
+            "2036d5e8-d1f1-4c23-b1ca-1dbca318cd44",
+            "eb595358-3c4f-4a03-a320-4e8e2d3bb1d7",
+            "9e3a85e5-c250-4adc-987e-859e6f40e14b"
+          ],
+          "text": "Their direct Open Science experience is limited to publishing an R-related script/package on GitHub; this practice was introduced by a peer and supported by a seminar instructor, while their assistant role has not involved decisions about public data release."
+        },
+        {
+          "application_ids": [
+            "63821952-649c-46bf-82c1-b80cd605eb30",
+            "d851c724-de4f-463a-b8db-a0a7810669bd",
+            "21363582-34ec-4df5-be2a-ed0483a95105",
+            "86b8879b-0e38-444a-8e25-ebe1519a0e12",
+            "674d9a27-8b54-45c3-8451-e1e6cc2eee1f"
+          ],
+          "text": "They perceive Open Science uptake in linguistics as still limited, despite some recent availability of data, open-access articles, and shared questionnaires or similar materials."
+        },
+        {
+          "application_ids": [
+            "dd667ea1-5cee-4a2a-b985-2dbe403b4bbc",
+            "265ca38a-710a-4589-8491-50854e22c4a5",
+            "d43d3d17-ea81-4c82-9070-68521a7cff18",
+            "d4658637-69f8-431c-a919-2d5f319ba58b",
+            "90fb9d93-d247-4e84-8bea-8329a841af00",
+            "c54c30e6-f9bb-4d59-aca1-25ec54f565b8"
+          ],
+          "text": "They advocate introducing Open Science early in linguistics education, supplemented by accessible lectures and hands-on workshops on platforms, sharing decisions, and consent; they view unfamiliarity and lack of a starting point as a likely obstacle for some established researchers."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "8b601ce1-02b0-4880-a2e3-db85f7dc6dea",
+            "9e99bb5f-15dc-4193-90ea-ff041f126c15",
+            "81090c86-cfbc-48d5-8c84-8260d43838cb",
+            "426546b5-1abe-4e79-832f-0fd10e06c5d9"
+          ],
+          "text": "The interviewee values Open Science and seeks further engagement, but reports low familiarity with its practices, has rarely used others’ openly shared materials, and asks what additional practices exist beyond data sharing."
+        },
+        {
+          "application_ids": [
+            "80dba6aa-6781-42c8-9358-e4bdade182c7",
+            "6cf8e06e-7ade-4d1f-8ef0-5c215cd7131d",
+            "0615dd12-bea5-42f1-9383-5d5e5b90c638"
+          ],
+          "text": "They endorse openness and accessible publishing, while qualifying that free-to-read articles may not be genuinely accessible to all audiences and suggesting a need for lay-oriented versions."
+        },
+        {
+          "application_ids": [
+            "abbd9f15-3476-4863-8270-93d68ee881c7",
+            "90fb9d93-d247-4e84-8bea-8329a841af00",
+            "158055ee-7f5d-4a82-a553-6b73c09b2ff5"
+          ],
+          "text": "They identify participant-derived linguistic data and related consent requirements as relevant conditions for sharing, but do not articulate a clear account of how linguistics-specific adaptations should differ from those in fields such as psychology."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a11",
+      "overview": "This interviewee frames Open Science primarily through sharing data, analysis scripts, and preregistrations; reports substantial project-based experience with these practices; and emphasizes that preregistration must accommodate unexpected, variable linguistic data. Their awareness developed chiefly through a research group, peers, and conferences, while they identify curricular exposure and complementary bottom-up/top-down measures as routes to wider uptake.",
+      "positions": [
+        {
+          "application_ids": [
+            "cae65afc-cbf4-430f-a748-62c17266a99b",
+            "7ecc1d39-49b5-4a0a-9771-fae05c454f12",
+            "ac40e8fa-dc92-420e-b9a9-c7b085b92ce3",
+            "108199f7-118c-48db-81cd-7600b8a981e4"
+          ],
+          "text": "They define Open Science chiefly as sharing raw data, scripts, planned hypotheses, and analytic procedures, with transparency about how analyses were conducted as an important component."
+        },
+        {
+          "application_ids": [
+            "5a857395-d4f3-462c-9105-cb9deee1c109"
+          ],
+          "text": "They regard both “Open Science” and “Open Research” as suitable terms for linguistics, with Open Science feeling natural partly through their linguistic framing and familiarity with its use."
+        },
+        {
+          "application_ids": [
+            "41ec72d7-657a-4178-bf5b-35471f5161cc",
+            "9f05c939-c1e9-4590-ade9-ac5f0c68ca21",
+            "2ea1432e-eb14-4686-9937-53d9eb34f9fd",
+            "a67fd6a1-0579-42cf-add7-befdbefcadc2",
+            "7f6e0624-ce71-4a18-b50c-e7489feef876",
+            "708b07a4-b27e-4259-bf34-1ebaa564b56b"
+          ],
+          "text": "They have practiced project-based preregistration and OSF sharing of raw data, scripts, and preregistration materials; for a corpus, they sought to share it but copyright permitted public release only of limited annotated elements and access to the full annotated text on request."
+        },
+        {
+          "application_ids": [
+            "ded081e2-3ed4-4b55-a459-553bb79d5c49",
+            "27da44c0-d0e0-4444-bfef-4efcfa87ff9b",
+            "32ad89c2-439f-4827-a20d-49383c96ae4b",
+            "9bfc3f7e-e2b7-4f35-92f1-43d04e25f53e",
+            "9fdc3b73-bc7a-45a5-a9fd-2aa1b0606164",
+            "67c24769-3762-4bb2-96cf-0049f3885911",
+            "c212db22-15d4-4a8f-a519-eb49eda9344b"
+          ],
+          "text": "Their learning and orientation toward Open Science were shaped by research-group guidance, peer discussion, and conferences; they support introducing the topic in student curricula and favor combining early-career outreach with journal-level sharing expectations or explanations for non-sharing."
+        },
+        {
+          "application_ids": [
+            "a88f8cb7-a12e-4d65-a230-04632d24dbcc",
+            "b699d083-aa5e-46bf-bcc7-71dfa95b475f",
+            "a3f68c2b-4947-4125-a8a6-90dda9e69aad",
+            "766e3119-3dbe-461f-b0ed-dc13923dc236",
+            "1fd5bbfd-9f5f-4105-81f4-d4e03f865591",
+            "33406b37-fd64-4d49-807c-e1be54dee32f"
+          ],
+          "text": "They perceive data sharing as relatively common in their neuro- and psycholinguistic settings and have reused shared study materials, but perceive preregistration as less common and more conspicuously emphasized by groups that use it."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "41ec72d7-657a-4178-bf5b-35471f5161cc",
+            "2ea1432e-eb14-4686-9937-53d9eb34f9fd",
+            "0f308648-6c7a-4b22-8194-790fa739ba0a"
+          ],
+          "text": "Although they routinely preregister experiments and later value having planned analyses, they find it difficult to specify analyses in advance when data diverge from expectations and are uncertain how to report subsequent analyses without lowering perceived quality."
+        },
+        {
+          "application_ids": [
+            "3f93b75d-8614-4c6d-ab21-239624471ebb",
+            "2e81b1fa-a3dd-4ee9-9b31-47abbabdb87d",
+            "67fbf5d7-9936-4c2f-a226-1c5d03f9f3c7"
+          ],
+          "text": "They consider sharing data and analyses broadly similar across fields, yet qualify preregistration in linguistics because language and participant variability may require greater openness to unanticipated patterns in the data."
+        },
+        {
+          "application_ids": [
+            "a88f8cb7-a12e-4d65-a230-04632d24dbcc",
+            "b62ff32d-13d8-4839-a6b6-45938af8f184",
+            "a29a91af-0fc4-4533-bbd8-36da075c0ad9",
+            "162545a6-d619-4c71-a4b0-b82259161e7e"
+          ],
+          "text": "Despite personally sharing materials and perceiving online sharing as common, they report rarely checking others’ repositories, rerunning analyses, or reviewing linked open materials, and express limited knowledge of what additional Open Science practices they could undertake."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a12",
+      "overview": "This interviewee strongly endorses Open Science as making all reviewable research components available, and reports extensive repository-based sharing of data, code, recordings, and study materials. They describe awareness as developing through replication-crisis discourse, close colleagues, social media, training offerings, and OSF use. They view low uptake as driven chiefly by habits and weak incentives, while emphasizing privacy and legal uncertainty as important practical constraints on sharing in linguistics.",
+      "positions": [
+        {
+          "application_ids": [
+            "010ad488-eaae-46a3-935d-774870f89c80",
+            "786915c3-0c3b-4704-9423-a965f08d1772",
+            "5b9bca54-ec0f-4006-bbcb-ff80527e8c0c"
+          ],
+          "text": "Open Science should make everything that can be made available for review part of the publication, and the interviewee treats extensive sharing as integral to scholarship rather than a commercial activity."
+        },
+        {
+          "application_ids": [
+            "f4f37eb4-4fcf-4800-80df-c6b7d69108e1",
+            "20fa9a31-0d06-4c12-b178-955f1c9f99f8"
+          ],
+          "text": "They report routinely using OSF to share code, data, recordings, elicitation materials, and other study-specific resources, valuing these materials both for evaluation and for enabling others to learn from or build on prior work."
+        },
+        {
+          "application_ids": [
+            "094067fb-a0dd-4e51-9e54-d6cb98899add",
+            "537c3ea5-ba3c-4b70-b88b-b91606a089f9",
+            "7a182cac-c045-4f8e-b909-de2bbffe3a07",
+            "eb7144d9-1581-4005-a639-36ba65d52d1b",
+            "31f3243d-f680-42ea-b7a0-b82c38e527dd",
+            "811c3267-30cc-4045-8b6a-a7587230b919"
+          ],
+          "text": "Their awareness of Open Science has been shaped by replication-crisis discussions, close colleagues and local networks, social-media contacts, workshops and summer schools, OSF communications, and practice-oriented discussion meetings."
+        },
+        {
+          "application_ids": [
+            "f0f6df2c-22bb-455a-9d38-29d310102f90",
+            "80128947-c2be-4e27-be6c-14cefc6bface",
+            "766a5d9f-cecd-41da-827b-5931bcb9bd3c"
+          ],
+          "text": "They perceive Open Science uptake in linguistics as low, attributing this mainly to inertia and inadequate incentives; they support conditional sharing requirements imposed by conferences and publishers, especially for code-based claims."
+        },
+        {
+          "application_ids": [
+            "34a2bf83-bf5b-4c82-841d-fc48bfeb84b7",
+            "3e302757-c3c2-4940-b6e6-198a2aaa9b22",
+            "166b0932-42bb-45b2-8ec8-bf044db8dba0"
+          ],
+          "text": "They do not identify linguistics-specific adaptations needed for Open Science practices, although they distinguish this from expectations of replication: linguistic findings may not always be expected to replicate in the same way as elsewhere."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "20fa9a31-0d06-4c12-b178-955f1c9f99f8",
+            "b743f9c7-ace0-484f-8e04-b5522f334d07",
+            "8e15dd6b-ff50-4dc1-b82e-a02e16b24e95",
+            "19902649-b092-4be0-9907-5991b13b603b",
+            "6c25729d-819e-4dc2-8d5d-69e7da97f555"
+          ],
+          "text": "The interviewee advocates sharing everything feasible, yet recognizes that identifiable auditory and visual participant data create a substantive privacy conflict; they seek more liberal consent procedures while acknowledging institutional legal caution around sharing publicly available online data."
+        },
+        {
+          "application_ids": [
+            "f5a951f9-333a-45a1-a778-ed24d18d56f5",
+            "5af71ba7-409a-417a-b1c5-893411c526a4",
+            "c7786c59-87ea-4fe6-9313-e13d7bcdbb0a"
+          ],
+          "text": "They favor transparency in peer review and see value in public-facing revised reviews, but prefer not to sign reviews and retain support for blind reviewing to reduce bias."
+        },
+        {
+          "application_ids": [
+            "ded7cc75-6e0c-4d60-8fa7-f25ef75dce22",
+            "22cf9da1-338a-45a5-9b1a-424a8da18b42"
+          ],
+          "text": "They are frustrated by unavailable materials during review and complain about this in reviews, but generally do not reject submissions solely for the absence of materials, citing the limited opportunity for follow-up in conference review."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a13",
+      "overview": "This interviewee frames Open Science in linguistics as collaborative, cumulative, and reviewable research practice. They report substantial but constrained sharing experience, distinguish research-oriented openness from open education, and emphasize that copyright, subdisciplinary conditions, training, and transparency of tools shape what openness can mean in practice.",
+      "positions": [
+        {
+          "application_ids": [
+            "49fd618a-593b-41a9-b28d-a4bc9cce3303"
+          ],
+          "text": "Open Science is understood as collaborative knowledge building in which colleagues share tools, datasets, and experience so later work can build on and improve earlier work."
+        },
+        {
+          "application_ids": [
+            "cc192e99-f735-48e0-9845-03cee05f9a00",
+            "5a4eec13-33e3-4bb6-9031-9d057a3c0096"
+          ],
+          "text": "The interviewee considers Open Science an appropriate term for linguistics because its methodologies and interdisciplinary connections can be scientific; Open Research and Open Scholarship may nevertheless be broader and more inclusive terms, while Open Education is more closely tied to teaching and dissemination."
+        },
+        {
+          "application_ids": [
+            "e6db409e-ec91-4f2d-937e-0ca8a5eaabee",
+            "8495a2cf-28c9-44b8-9d73-44073fb3fc43",
+            "c2acbcdb-ab11-4e47-a734-4711e4b24720"
+          ],
+          "text": "They practice sharing datasets, secondary analytic data, and analysis scripts where possible, valuing these practices for replication, checking analyses, collaborative learning, and making research methods reviewable."
+        },
+        {
+          "application_ids": [
+            "447f55ba-fb0e-4cb6-92c2-04e423f02cb9",
+            "cfef504e-9ed7-4312-b35a-5e00dc3c3ad5",
+            "fb417384-e0df-4ef1-b967-838fc1041eab"
+          ],
+          "text": "Their awareness developed gradually through doctoral research-group discussions, collaboration with more experienced colleagues, readings, and personal experience seeking data from earlier studies."
+        },
+        {
+          "application_ids": [
+            "ee1c3d6a-caaa-4845-b5fc-661fbc500026",
+            "0bf4fcc2-2672-4315-9e7b-b7450ca921d0",
+            "96666a6f-d59c-4c5c-aa84-e2c04c00223e",
+            "cea8f364-3561-4b86-b64c-88e43b6d0a51",
+            "b790aa72-8830-4c31-aa0a-d887ae77747b",
+            "20f16f9f-2951-429d-9e0f-a75cdb7936c3"
+          ],
+          "text": "They see uptake as uneven across linguistics and call for visible examples, journal and editor involvement, training, mentorship across institutions, and supportive communication channels; they also argue that tool code, processing details, and versioning should be more explicitly included in Open Science discussions."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "e1198be0-8565-4563-9f85-f53da031b7eb",
+            "ff4b2808-13ba-434d-9075-b97fd216c22d",
+            "28808c7b-de1b-47cc-841d-ec182be3cd71"
+          ],
+          "text": "The interviewee endorses sharing as much as possible but treats openness as a continuum rather than an all-or-nothing condition: copyright and consent can require controlled access, partial sharing, or prevent release of full datasets."
+        },
+        {
+          "application_ids": [
+            "8c8436c9-3ebf-47cf-857b-761a3af8910a"
+          ],
+          "text": "They have not preregistered a study and remain uncertain about it, qualifying its potential value with concern that prior commitment could restrict justified modification of a project during research."
+        },
+        {
+          "application_ids": [
+            "c440fcbf-4bea-40b2-9b66-3d78bb94765d",
+            "02ab1e49-1109-4bf5-8830-2bad61b7edf4"
+          ],
+          "text": "They initially associate lower uptake with humanities-adjacent or qualitative areas but immediately qualify that assessment, while still identifying differences shaped by links to other disciplines and by copyright constraints in particular research areas."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a14",
+      "overview": "This interviewee frames Open Science primarily as making research results accessible to the public and relevant non-academic users. Their engagement is mainly as an access and science-communication consumer rather than a publishing practitioner; they support broader openness while emphasizing funding, communication capacity, and usability constraints.",
+      "positions": [
+        {
+          "application_ids": [
+            "26666215-044f-480d-bdba-a8ccbe2677ee"
+          ],
+          "text": "Open Science means accessibility of research and results to the general public and to people who may use them professionally or out of interest."
+        },
+        {
+          "application_ids": [
+            "a4db2684-845f-4d0b-8d76-63897e48062d"
+          ],
+          "text": "The interviewee sees Open Science, Open Research, Open Scholarship, and Open Education as all potentially applicable to linguistics because the field is multifaceted, without favoring one label."
+        },
+        {
+          "application_ids": [
+            "fd9a2b62-c6ea-48ea-b31d-3415f5b7f03c",
+            "9bc2f528-54b5-4c76-b260-96e05634cd92"
+          ],
+          "text": "Their current involvement is primarily accessing open publications and consuming linguistics communication through channels such as Instagram; they have not yet participated in open publishing."
+        },
+        {
+          "application_ids": [
+            "93a8c16c-4781-447a-ad30-7ba88baf6629",
+            "2af324ca-6076-494e-a9a8-cc0e35b7db0e",
+            "fb6c7939-0eed-4bd5-875b-6a07853ab707"
+          ],
+          "text": "They value open access for language-education research so teachers can obtain work without cost, but favor concise science-communication formats or adapted outlets because teachers may lack time for long, complex research articles."
+        },
+        {
+          "application_ids": [
+            "61288225-c91d-44cd-9061-930dd2f2010c",
+            "b5e5d4f3-f70a-4ca8-8bc0-82e6272470a8",
+            "4034f6dc-4426-4d11-a99a-e2a2125ae925"
+          ],
+          "text": "They regard public funding as a reason research results should return to the public and see greater openness as particularly important for making humanities research more visible beyond academia."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "3b8a4668-ba62-4917-8979-15a4705b126b",
+            "6d20b20d-1c4e-4c4a-a44a-89a184562825",
+            "f330dccd-12ac-4999-815b-34413d5d89cb",
+            "1e491a39-2e52-4049-b912-6409a53fe58a"
+          ],
+          "text": "The interviewee wants to publish open access, but makes this conditional on institutional or other funding and would not self-fund publication charges."
+        },
+        {
+          "application_ids": [
+            "c427ff76-d1ad-4e79-a4a3-477ef2b582d0"
+          ],
+          "text": "They consider preprints found through ResearchGate valuable for enabling reading access, while qualifying their use because they may lack peer review and stable publisher pagination for direct quotation or citation."
+        },
+        {
+          "application_ids": [
+            "32c7f7b4-c2c7-4dc9-9724-bbce5404815e",
+            "4034f6dc-4426-4d11-a99a-e2a2125ae925"
+          ],
+          "text": "They perceive increasing public-facing linguistics communication on social media, yet also see linguistics as insufficiently visible or accessible to the general public and therefore still needing more openness."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a15",
+      "overview": "This interviewee frames Open Science chiefly around making linguistic data and publications accessible, values its long-term collective benefits, and reports direct participation in shared-data work. Their awareness developed through prior project involvement and later ReproducibiliTea participation; they see uptake as still limited and dependent on awareness, accessible infrastructure, collaboration, and financial support.",
+      "positions": [
+        {
+          "application_ids": [
+            "2f6fda4d-bc85-42c9-86f9-24feffa36f6f",
+            "cd9cce42-8984-4edc-b843-eb011d711445"
+          ],
+          "text": "Open Science is a suitable umbrella term for linguistics, including its humanities-oriented and more fine-grained verbal-data work; the interviewee considers the related open categories applicable to linguistics."
+        },
+        {
+          "application_ids": [
+            "c0b8932a-6a9b-49c0-865d-aa4a8d02ff85",
+            "65633658-e303-4695-925d-d7b20ee0fc3a"
+          ],
+          "text": "The interviewee values reusable shared data because collection and annotation require substantial labor, and reciprocal access allows researchers to benefit from one another's work. They have contributed to a multilingual project preparing data for online public access and future open annotation work."
+        },
+        {
+          "application_ids": [
+            "2749496f-3625-454d-b317-90f23dbac698",
+            "82b32878-4114-44c2-a369-760e135b112b",
+            "cb70075c-ed12-4d97-88b1-cf1ffe8c772c",
+            "f7d934c8-0bb0-438c-8475-e297d0a18c8e",
+            "42a3edf6-121e-4169-baff-d4527b9bc9fc"
+          ],
+          "text": "Their awareness of data sharing emerged gradually through MA-era project networks and work with linguistic data, while their understanding of replication developed through ReproducibiliTea sessions."
+        },
+        {
+          "application_ids": [
+            "ae21d712-7941-4eae-a4e8-dba7a5f55bbc",
+            "43eadced-bbf7-46b4-9f8f-77663a982829",
+            "65475051-8365-4592-aa2a-7cfe692846c6",
+            "e34189c7-dc58-40c3-a3fb-b122a5fe5a22",
+            "b655ca54-23ca-441b-ac9e-31e2b594cc02"
+          ],
+          "text": "They identify open data and open publication as central practices, emphasizing that open access can mitigate unequal access to scholarship; however, based on the contexts familiar to them, they perceive Open Science uptake as not yet widespread and note that some purported participants retain data."
+        },
+        {
+          "application_ids": [
+            "3f74400b-05fd-498f-a43b-5f322c2877e2",
+            "b190680f-9980-4ad4-8055-8d34dafbf721",
+            "f4213730-6330-4003-9a6a-0263d29bd361",
+            "9d0bc5a5-b7f7-4b08-9e90-6ab67f99e066",
+            "7dbd2b6d-0951-4cec-a131-6b902b3a51e7",
+            "6a6deeeb-90ab-4c1a-a4e2-ccc4913cf717",
+            "5bb98e04-d18c-4b4d-9565-06e07ebbc686"
+          ],
+          "text": "To extend uptake, the interviewee favors long-term-benefit awareness for master's and junior PhD students, easy-to-use data platforms, team-based support and tool learning, and institutional financial support for openly accessible publications and books."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "f7d934c8-0bb0-438c-8475-e297d0a18c8e",
+            "42a3edf6-121e-4169-baff-d4527b9bc9fc"
+          ],
+          "text": "Although the interviewee already endorsed access to others' data, they initially understood replication as potentially lazy imitation; participation in ReproducibiliTea reframed it for them as systematic, transparent scientific extension or improvement of prior work."
+        },
+        {
+          "application_ids": [
+            "cd9cce42-8984-4edc-b843-eb011d711445",
+            "b190680f-9980-4ad4-8055-8d34dafbf721",
+            "f4213730-6330-4003-9a6a-0263d29bd361"
+          ],
+          "text": "They regard Open Science categories as applicable across linguistics, but qualify their account of disciplinary specificity: they are unsure how different linguistics is overall, while suggesting sociolinguistic data work is especially time-consuming and may require accessible, adapted platforms."
+        },
+        {
+          "application_ids": [
+            "a793e41a-9e92-4aca-b15b-38c9aa227f53",
+            "3f74400b-05fd-498f-a43b-5f322c2877e2",
+            "95843a3e-ce75-4fc6-87ec-9bd341d6d106",
+            "6a6deeeb-90ab-4c1a-a4e2-ccc4913cf717",
+            "5bb98e04-d18c-4b4d-9565-06e07ebbc686"
+          ],
+          "text": "The interviewee recommends awareness and encouragement but also notes that people who do not initially agree may simply ignore outreach; they additionally associate resistance with economic or professional concerns, qualifying the likely sufficiency of awareness alone."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a16",
+      "overview": "This interviewee centers Open Science on replicability, including access to the underlying data, scripts, and software needed to assess and reproduce research. They describe partial personal engagement through openly available corpora and some accompanying scripts, but characterize fuller implementation as an unrealized ideal. Their account differentiates open education from the largely synonymous terms Open Science, Open Research, and Open Scholarship; highlights uneven uptake in linguistics and relatively stronger fit in corpus linguistics; and emphasizes incentives, visible examples, journal support, and safeguards for copyright and participant privacy.",
+      "positions": [
+        {
+          "application_ids": [
+            "5d2a8367-e5c9-4a04-877d-ae04ec91b66d",
+            "30172931-6199-47c0-8337-19c4680e3271"
+          ],
+          "text": "The interviewee defines Open Science principally through replicability: research should be reproducible by others with the same result."
+        },
+        {
+          "application_ids": [
+            "a382e0f4-3e4e-41c5-bd54-3e68a9362c4e",
+            "5504e487-8f1b-48cd-ac72-970b6a595142",
+            "f9e072df-bc72-48e3-91c4-24df309418b4"
+          ],
+          "text": "They treat Open Science, Open Research, and Open Scholarship as effectively equivalent at first glance, while distinguishing Open Education as a more public-facing and differently structured provision of educational materials."
+        },
+        {
+          "application_ids": [
+            "a4d6fa3b-1f8d-4cf6-a8e0-0ac4e7048178",
+            "f91dce64-936b-4512-ac2d-2540f8a5e17d"
+          ],
+          "text": "They have used openly available corpora and included programming scripts with some publications, but regard openly providing data, scripts, and software for full replication as an ideal not yet fully achieved in their own publications."
+        },
+        {
+          "application_ids": [
+            "c0fb21c4-92d6-41f0-9a29-4b3a817f8e3a",
+            "6774761b-1d74-4fad-a63d-1ee83574e6e6",
+            "07eb308a-0e0d-4d34-82ef-a3de023126e7"
+          ],
+          "text": "Their awareness developed through encountering exemplary publications that combined open-access articles with repository-hosted data, scripts, and supplementary materials, rather than through direct encouragement from colleagues."
+        },
+        {
+          "application_ids": [
+            "2b58f368-43dc-45a8-ad7e-7ee891d97198",
+            "e2ea1da2-1717-42c6-bb22-de7dc1b5676b",
+            "fc3dd9a6-0002-48a8-b7ce-a6599087a503",
+            "4b7e6e88-ecc5-4fd5-926f-0f4d87489d1b",
+            "55af6964-1db7-4f82-b651-6962169807c1",
+            "02bda7d9-6622-4ab2-a827-27dba3ac1850",
+            "a43a1d62-5d6b-413c-83a8-3e5764f507c5"
+          ],
+          "text": "They see corpus linguistics as comparatively conducive to openness because corpora are intended for community use, while noting that labor-intensive corpus creation can lead researchers to delay release; they view stronger incentives, best-practice modeling, and journal encouragement as routes to broader uptake."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "4b7e6e88-ecc5-4fd5-926f-0f4d87489d1b",
+            "bce802aa-d9ff-4cac-a8f7-a1b6c6578609",
+            "1642d41e-b7f2-4b42-ae3d-52eb03e77d49"
+          ],
+          "text": "The interviewee strongly supports data, code, and software sharing for reproducibility, but qualifies this with copyright and informant-identity concerns and argues that sharing must avoid compromising participants."
+        },
+        {
+          "application_ids": [
+            "70d4ebb0-f85f-42a9-9e29-bfa697c79a76",
+            "55af6964-1db7-4f82-b651-6962169807c1"
+          ],
+          "text": "They see journals as able to facilitate sharing through publication processes, but are uncertain that journals should mandate it and distribute responsibility between publishers and authors."
+        },
+        {
+          "application_ids": [
+            "cd2d4993-9020-4d19-8609-2cae21303a63",
+            "265f7897-abb9-488c-acbf-053b55e2b937",
+            "54ad4b1f-3947-4476-99ea-5fbad31de198",
+            "0e683a11-54d5-45de-8722-3c09e7fbba91"
+          ],
+          "text": "They identify clear community benefits from opening long-collected data, yet contrast these with limited individual career incentives and concerns that others may benefit from labor before the collector has had sufficient opportunity to publish from it."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a17",
+      "overview": "This interviewee frames Open Science broadly as transparent, equitable access to research outputs, software, education, and public participation. Their own engagement was substantially enabled by a supervisor and institutional publishing support; they emphasize discoverability, tailored support, and communication of benefits while qualifying openness by cost, privacy, scrutiny concerns, and disciplinary variation.",
+      "positions": [
+        {
+          "application_ids": [
+            "a0f3d39b-06dd-416f-ae7a-56f426813743",
+            "3d88197c-bdf3-4847-b4ec-144f3415a2a5",
+            "bed4eddc-0d23-4a68-a6a7-dec33099c893",
+            "e829f1da-b96f-4295-a37c-a6090b6f8368",
+            "584bb11c-f85a-459b-bae2-bf2d9cdf38e3",
+            "533d6245-ebe7-4701-a952-91655dee2753"
+          ],
+          "text": "Open Science is understood as a broad commitment to transparency, fairness, and freely accessible research outputs, including publications, data, software, citizen-science activity, and open educational resources."
+        },
+        {
+          "application_ids": [
+            "4dcc59a8-263d-4c83-abad-e1dc41102bf8",
+            "b078bd7b-73f4-4107-ac4b-59941a354506"
+          ],
+          "text": "The interviewee favors the term Open Science for linguistics, viewing it as compatible with the field because linguistics is empirically oriented, while remaining unfamiliar with finer distinctions among alternative labels."
+        },
+        {
+          "application_ids": [
+            "c68b3d2f-ca5a-4f4d-b363-3d67821879cd",
+            "2fa79fe3-e939-4a37-9b90-a4da23e68545",
+            "34821deb-003d-40cd-bb92-e3662e952c78",
+            "f44af8b2-3e31-4779-b170-c28287e52203",
+            "7d7aa807-1756-47cf-9c2e-595a7b8e0202",
+            "c0ad2dc5-2ab2-462b-a200-c11d21da2cde",
+            "ef70520c-9084-41b5-b269-28cb882e2391"
+          ],
+          "text": "Their practices include open-access publishing supported by a university fund, preregistration, and open data sharing through the Open Science Framework; a supervisor was the principal impetus for adopting these practices."
+        },
+        {
+          "application_ids": [
+            "391a2f04-31a2-433e-a174-887aa87d38a0",
+            "308fefab-6ccf-48c5-99bf-e0e384153e82",
+            "52dc2875-e009-4d37-bebc-b7fc34eb719e",
+            "12ee19b2-6710-4d0f-b92a-97ed12769620",
+            "3019a0c7-2ff0-423a-9acd-df6f86ce8b86",
+            "2b2c306c-8fc3-4bf6-8d9c-80ee73945543"
+          ],
+          "text": "To expand uptake, the interviewee calls for greater visibility of tools and repositories, conference networking, respected researchers’ advocacy, and early-career encouragement by professors; they also identify communication difficulties in connecting library services with researchers."
+        },
+        {
+          "application_ids": [
+            "9f28822e-fdc6-4147-932c-112df9631287",
+            "e9576131-22dd-45b7-9934-8f9e189817b9",
+            "b6220f32-ec78-4484-933e-cbc0e0438938"
+          ],
+          "text": "They see applicability as shaped by subdisciplinary and material conditions: humanities work may rely on costly monographs or not recognize its materials as shareable data, whereas digital-humanities projects may have stronger data- and citizen-science affordances."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "54175d09-a753-4b68-85bb-83111f0c84a8",
+            "1d9a763d-f9ea-4432-b2a4-3cff1f475731",
+            "26f1c3cf-2f5f-4b85-98f1-56ee3a1d9e69",
+            "70518c5b-7e66-4b7b-a6cb-179ef59e796f",
+            "a6b0b519-e276-4d46-8e47-e12708c6cef6",
+            "d298e937-5bce-4f2e-9227-381d4163ed1b",
+            "c352e917-17e8-4ed7-9f64-04f506dda7c1"
+          ],
+          "text": "Although the interviewee ultimately endorses open data and reproducible research, they initially feared that sharing data would expose shortcomings; they also recognize that data-sharing decisions must account for privacy, data protection, and project-specific circumstances."
+        },
+        {
+          "application_ids": [
+            "f44af8b2-3e31-4779-b170-c28287e52203",
+            "55c9ff8e-000d-4e52-b4d1-3b9048a59e22",
+            "e7597a0f-80ab-4a26-8e8b-9182289a49be",
+            "391a2f04-31a2-433e-a174-887aa87d38a0"
+          ],
+          "text": "They regard repository sharing as valuable but find a general platform insufficiently discoverable for linguistic data, favoring a linguistics-specific repository; at the same time, they had limited awareness of existing field-relevant repositories."
+        },
+        {
+          "application_ids": [
+            "0158aa9b-1724-485d-862e-c0708876cb2b"
+          ],
+          "text": "The interviewee sees funder incentives as potentially important, but qualifies that requirements without clear, convincing communication of benefits may demotivate rather than encourage researchers; Open Science is also described as not decisive in research evaluation."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a18",
+      "overview": "This interviewee defines Open Science primarily as making experimental methods, materials, and, where possible, data accessible for scrutiny and reuse. They report substantial engagement with open access, materials sharing, version control, and one preregistration, while emphasizing that human linguistic data—especially identifiable audio, video, and clinical data—require restricted or partial access. Their awareness appears to have developed through psycholinguistic practices and influential local peers; they favor requirements, incentives, and resourcing but identify time and curation work as central constraints.",
+      "positions": [
+        {
+          "application_ids": [
+            "1b4e7153-0b47-411b-997b-3f9186e24c13",
+            "7080e92d-81e0-4c4b-b8d1-1c3871467db2"
+          ],
+          "text": "The interviewee treats Open Science as a broad and suitable umbrella for linguistics, centered on openness rather than a preferred alternative label; they regard science as more general than scholarship or education, while allowing that some applied-linguistics areas may prefer other terminology."
+        },
+        {
+          "application_ids": [
+            "88236911-871d-4889-8470-d51c9015f18c",
+            "1fbbe2ee-9f95-40d0-adfd-e9383e9ff7b7"
+          ],
+          "text": "They primarily associate Open Science with publicly accessible experimental methods and materials, and potentially data, because shared scripts and materials enable checking procedures, detecting oversights, and drawing methodological inspiration."
+        },
+        {
+          "application_ids": [
+            "17174a66-66cd-4967-8aa7-f127c6d5c894",
+            "e9f38c01-590b-4da3-bb4f-91b40a9f7630",
+            "27aad8e4-05c2-4bda-8ed7-2d760bc8a68a",
+            "765c0d24-0ed2-4c90-a4f2-71380d5d5b55"
+          ],
+          "text": "They report sharing experimental materials and supplementary statistical analyses via OSF, using private Git repositories for versioning and documenting data changes, and having preregistered one study; preregistration is viewed as generally helpful for planning analysis despite missed edge cases."
+        },
+        {
+          "application_ids": [
+            "d105c331-214d-45a6-a0dc-1a913ae895af",
+            "414e5879-6559-4e7e-8334-a21a97b94422",
+            "709da9e5-ff34-4a1f-8413-69dfdfaed466"
+          ],
+          "text": "They value open access as convenient, equitable, and accountable to those funding research, report that recent publications have been open access, and seek alternative accessibility through preprints or author-version copies when formal open access is unavailable."
+        },
+        {
+          "application_ids": [
+            "84964cf6-bf7d-400e-afa8-5cb9131c8b5b",
+            "ac2f258a-f4fd-4e57-8a1a-61794a58d8f7",
+            "2b106e8a-0048-430b-8776-1721f9267330",
+            "1e3d64d2-d6c6-406a-9e07-89ab1d0b0008"
+          ],
+          "text": "They see identifiable human-participant data as a key applicability condition for linguistic Open Science: speech, video, judgments, and especially clinical-population data cannot always be openly released. They favor sharing scripts and materials, and where feasible transcripts or other partial access, rather than treating full data release as universally appropriate."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "1fbbe2ee-9f95-40d0-adfd-e9383e9ff7b7",
+            "1501f794-7e9a-411e-b42e-79947b306b12",
+            "1e260bb5-a3a8-4e01-9b22-7f28782a9de9"
+          ],
+          "text": "The interviewee supports sharing and finds supplementary materials useful, but describes retrospective preparation and ongoing archiving as mildly annoying or burdensome when openness was not built into the workflow from the start."
+        },
+        {
+          "application_ids": [
+            "27aad8e4-05c2-4bda-8ed7-2d760bc8a68a",
+            "765c0d24-0ed2-4c90-a4f2-71380d5d5b55",
+            "e00d7490-00bc-4d7f-a17f-b0105f0b7bae"
+          ],
+          "text": "They favor preregistration and report local encouragement to use it, but have used it only once, partly because plans may miss analytic edge cases and because it was perceived as relevant to psycholinguistic publication expectations."
+        },
+        {
+          "application_ids": [
+            "cb872dc8-119b-4282-814e-1fd310136eb8",
+            "1e260bb5-a3a8-4e01-9b22-7f28782a9de9",
+            "da6cf65a-5c17-4b34-9e08-47565da0e96d",
+            "2ce97324-237e-44c2-846c-f89b351429e7",
+            "5ed9ca07-478c-4b4c-a76d-0e51ab6e6c9b"
+          ],
+          "text": "They endorse making Open Science mandatory and supported through incentives and funds, yet report that publishing pressure and the time needed for curation can lead them to meet required minimums rather than add richer materials."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a19",
+      "overview": "This interviewee frames Open Science as rigorous, documented, reusable research rather than universal immediate disclosure. Their awareness and practice developed from open education, peer modeling, and hands-on participation; they emphasize subdisciplinary variation, privacy-sensitive access, and institutional incentives as conditions shaping uptake.",
+      "positions": [
+        {
+          "application_ids": [
+            "20f73a2c-329f-46e0-842c-9f15b7407221",
+            "e9fcbadd-5ea0-4a5b-9e94-cb898a336589"
+          ],
+          "text": "Defines Open Science as rigorous documentation across planning, research, and publication that supports transparency and reuse by others as well as the researcher’s own future work."
+        },
+        {
+          "application_ids": [
+            "826a62c9-8d2f-4f91-97b1-d44631e2c4d7",
+            "20dacdc9-0cd9-44a4-991a-24142ae4af44"
+          ],
+          "text": "Uses “Open Science” because it is perceived as the most familiar and easily understood label, while treating it broadly and questioning whether “Open Scholarship” adequately includes higher education and open education."
+        },
+        {
+          "application_ids": [
+            "993eabda-d467-4056-a053-49b26cdc5017",
+            "197f82cf-1746-4a7e-9b4a-b6052801e8d3",
+            "986a1719-3fca-4c9f-84b9-90d96f471ac1",
+            "7076f331-99f9-450d-894b-203815c2f52d",
+            "030843cc-0b17-49f5-8d1e-6495fce76237",
+            "1392d4fd-30cf-443b-9081-56a2a6b82ab6",
+            "494f9979-3a5d-4f02-be6d-133fabea6113"
+          ],
+          "text": "Entered Open Science through publishing open educational resources during doctoral training, then extended this commitment to research materials, code, data where possible, and annotation documentation; learning was supported by peers’ visible examples and experimentation."
+        },
+        {
+          "application_ids": [
+            "e9bb965e-46a8-4930-ba1a-96317112d5c1",
+            "a1cc580e-6dd2-424e-bd24-e6555063a17c",
+            "0327b0ab-8c35-43f7-ab88-81152fcdbb61",
+            "052b7b2b-7b9a-44fb-878d-6df6512b7292",
+            "80826915-d268-4fe8-8f34-9709cee06e49",
+            "4291338f-3001-46af-985f-6045296e7cff",
+            "c45bee5e-b4bc-4d78-9596-71f76d673770"
+          ],
+          "text": "Regards Open Science uptake and appropriate practice as subdiscipline-specific: psycholinguistics is associated with preregistration and sharing, while data, code, and documentation must differ across linguistic data types and adjacent disciplinary traditions."
+        },
+        {
+          "application_ids": [
+            "587645cb-e4fa-415c-95a0-704302487e58",
+            "5026f62c-d107-40b6-a207-6d7fe2db4ebe",
+            "e9754418-ac63-4807-ac04-85691e4560de",
+            "64512768-28fd-4644-b0c8-862dc1eba5c9"
+          ],
+          "text": "Attributes uneven uptake to optionality, the time and technical labor of preparing sharable outputs, legal uncertainty, and fear of scrutiny; favors publication-process requirements as a likely route to wider adoption."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "3acb4129-6129-4ed4-988e-b11bdb6aaa64",
+            "ddfa46a2-b0e1-4ad1-8b9f-891689cbca78",
+            "19c43aef-3704-4966-8676-5e99992f5ab2",
+            "c3a4acad-becd-41d0-99a8-c5e8e81e674a"
+          ],
+          "text": "Advocates extensive openness and FAIR-oriented research practices, but holds that data should be as open as possible and as closed as necessary, particularly where clinical or personal information is involved."
+        },
+        {
+          "application_ids": [
+            "3b7d9ac5-67a3-4d6e-b3cd-e8a4f4fe098d",
+            "29e0743d-1158-45df-885a-1b4cde8ff58e",
+            "43be24c5-ad4f-4c27-999a-ceab333dafe1"
+          ],
+          "text": "Sees criticism and idea appropriation as partially credible risks of openness, while also viewing critical engagement with shared work as potentially beneficial to scientific improvement if a constructive culture exists."
+        },
+        {
+          "application_ids": [
+            "64512768-28fd-4644-b0c8-862dc1eba5c9",
+            "5be60664-e171-46be-95c5-89d26a6281c3"
+          ],
+          "text": "Supports mandatory publication-related requirements to expand uptake, yet doubts that compulsory courses would generate meaningful engagement among those who are not already interested."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a20",
+      "overview": "The interviewee frames Open Science as transparent, accessible research—especially open access and shared methods/data—and supports its application to linguistics. Their experience with freely accessible online learning informed both their awareness and their intention to share dissertation outputs, while they qualify openness according to data sensitivity and practical funding and labor constraints.",
+      "positions": [
+        {
+          "application_ids": [
+            "8a03533a-c6a7-400e-8dce-55ff1a2ed972",
+            "715ef9e5-c43e-4248-8068-9b93c9a9d63c",
+            "49838af3-7ef6-40ac-be24-1e5dae54a3ef",
+            "f57ce8e2-730e-49f6-af0b-cd956dcc6ec7"
+          ],
+          "text": "The interviewee defines Open Science primarily through open access to research and transparent sharing of methods and datasets to enable reproducibility."
+        },
+        {
+          "application_ids": [
+            "8b5b314e-f8e6-43fc-b3f2-3cebb5046183"
+          ],
+          "text": "They consider “Open Science” an appropriate term for linguistics, characterizing linguistics as a scientific field despite not being a hard science in the same sense as medicine."
+        },
+        {
+          "application_ids": [
+            "3e28a742-0ca5-4d0d-ac80-74a4afa9d5b4",
+            "165a4d62-8e04-49fb-84db-0d87496b78b4",
+            "781c79cf-6395-4744-9f29-51db07635a6d",
+            "4c89935a-ef4b-4841-9439-027476c9d1a6",
+            "67d7e9b6-98c1-47f5-98e2-9eea7ed8660f",
+            "fc8a64c2-d918-4913-b78f-2371daafa485"
+          ],
+          "text": "Free online courses and instructional videos made corpus-linguistics learning accessible when formal or paid options were unavailable; this experience motivated the interviewee to create YouTube materials to help others with similar access constraints."
+        },
+        {
+          "application_ids": [
+            "d0759619-c2fe-43c0-8a34-29aaf995b97b",
+            "43b50ec8-be56-4ffe-8c08-82f69a53f4be",
+            "37ef3e85-043d-4dc5-8b05-4922c5d8a521",
+            "4d77b5f2-8644-4a17-b552-e53249bf5e06"
+          ],
+          "text": "They intend to make dissertation-related code, data, videos, and scripts freely available as a matter of good practice rather than a known requirement, because sharing can advance research."
+        },
+        {
+          "application_ids": [
+            "5c0ff3c2-eade-4d73-a9d2-db0e99f618f9",
+            "35026316-f0c2-4b59-95a9-31c2d9663431",
+            "ecd47438-93cb-42b8-8afe-f8cdb5b3ee02",
+            "657f039e-ea83-429e-87b1-1850949856bb",
+            "66d0e5fc-17b2-4b92-a87c-7bb8cb0048a2",
+            "67a31384-d948-4e70-8cdc-0ef79052bf0e",
+            "7b9b3bcf-3d7f-4896-87c0-01291e8bfc25",
+            "f476c504-54f0-4bb3-a202-1aee26373cd6"
+          ],
+          "text": "Based on their own experience, they perceive limited openness in linguistics: articles, datasets, and scripts are often unavailable without payment or author permission. They attribute limited uptake partly to funding constraints and prestige-journal publishing arrangements, while regarding reluctance to share code/data as potentially personal or project-stage dependent."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "0b7020da-2b27-490d-ab7c-fa5f65237ff7",
+            "0eef932b-c2a7-4ee1-be71-639b4997cd27",
+            "d2523781-9c4f-4795-855a-0e1cb85b4e19"
+          ],
+          "text": "The interviewee supports broad data openness but distinguishes corpus data that can be anonymized from sensitive video-based linguistic data: altering voices or faces may protect participants while undermining prosodic, facial, and other multimodal features needed for authentic-language research."
+        },
+        {
+          "application_ids": [
+            "c9a68a5b-d982-44b1-ab71-c470d74d01f4",
+            "2bd5ccc2-0680-4bee-a517-dadcd7907ec6",
+            "32da86ae-1f89-42b6-98d8-7e72e6256117",
+            "1b90f732-bbeb-4722-bed4-3926763add55",
+            "99c16d8c-6642-464f-918d-08cf827ecb82",
+            "f106e18b-2a3c-473f-bc4f-5bebbb5cc255",
+            "bc5f60ac-ed7c-48bc-b94d-169cb14abf8b",
+            "5e481755-93d1-454d-9767-02822fb0c142"
+          ],
+          "text": "Although personally favorable toward Open Science and motivated to share, the interviewee says funding and encouragement would promote wider uptake; they remain uncertain how open-access publishing could be sustainably funded, including compensation for reviewers, and question the costs charged by journals."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a21",
+      "overview": "This interviewee frames openness primarily through reusable research outputs: sharing data, analysis code, and supporting materials to enable transparency and reproducibility. They report sustained repository and preprint practices, developed through incremental peer-led and self-directed learning, while emphasizing labor, career incentives, and uncertainty about publishing permissions as constraints on broader uptake.",
+      "positions": [
+        {
+          "application_ids": [
+            "3f7f6725-6598-4b54-bf44-8771b55f5a59",
+            "68530e8b-f027-4065-880f-4478d4b114f4",
+            "4e118359-7cf7-4f2c-ba91-59e6eadb49ae",
+            "f058f3c7-241b-4686-898c-009aecd33631"
+          ],
+          "text": "The interviewee defines the most relevant form of openness in their work as sharing data, analysis code, materials, and sufficient computational context for others to inspect or reproduce analyses."
+        },
+        {
+          "application_ids": [
+            "6407b496-a1fe-4ec9-9e73-459bd202d66a",
+            "66a948d6-dc0f-497e-a8b2-327d91034703"
+          ],
+          "text": "They do not draw a strong terminological boundary between Open Science and Open Research: their own description aligns with open research, but they regard the specific label as unimportant so long as it includes openness."
+        },
+        {
+          "application_ids": [
+            "111e04dd-dc38-45b8-bf70-2c9b0890d64c",
+            "6a6cb3c5-7563-469b-b35b-b6675f20a30a",
+            "5521fc51-dae0-42d8-9577-26ac171e65b5",
+            "2e391aae-7ab4-4ddb-82de-56f62ee6d0d0",
+            "dc31383a-1f95-4faa-b827-c419e9bfa66f",
+            "eee441e3-f642-4289-b1ee-476cda031687"
+          ],
+          "text": "They routinely share data through TROLLing and scripts and supplementary materials through OSF; they also make a shareable manuscript version available when an article is not open access, while selecting journals principally for fit rather than publishing policy."
+        },
+        {
+          "application_ids": [
+            "5da6c6c2-8ec1-4638-8afc-abe5ebbf07e7",
+            "c86420a0-64f2-4da4-8fdc-c2b5caca179d",
+            "a59a4fac-6b9e-41f4-8673-8de1bfc8bb9f",
+            "bbf7b5c5-7057-4e0d-bc71-e1b1c5d265ae",
+            "df1bec0f-ca2f-4b6e-9180-a876857f1c4a",
+            "0445c682-bf07-4226-bff8-956d9ebc82b1",
+            "12617a52-1352-43f7-ae6e-0d316a028885"
+          ],
+          "text": "Their awareness developed gradually from organizing a conference workshop and minimal OSF use toward broader repository and reproducible-workflow skills; they describe themselves as substantially self-taught using online resources and subsequently teach workshops to encourage uptake."
+        },
+        {
+          "application_ids": [
+            "83e0b645-9900-4aa6-b018-0c4e30ad8e6c",
+            "68191128-e9d5-41ef-9c83-34561395b1f7",
+            "1913ea0c-cfbe-4f79-b12d-5f92778cf468",
+            "d56b5c78-b909-493e-848e-073e6789c236",
+            "13378fab-3854-4a18-ba6d-bc168ea19844",
+            "dfa5cd5a-2ba6-441b-ac1d-be6b05b0aa93",
+            "52841c5e-5c66-4753-82dd-abdb20e0bbdc"
+          ],
+          "text": "They see data and code sharing as constrained by fears of scrutiny or appropriation, by substantial documentation and curation labor, and by uncertainty over copyright and permissions for preprints or postprints. They favor mandates, formal training, and recognition in evaluation systems, alongside low-threshold conference programming and visible modeling of simple sharing practices."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "55144031-162d-4eae-8c28-1b1b8d333750",
+            "24c4e1ec-76c5-461c-9a85-814a71379f0b"
+          ],
+          "text": "The interviewee values open peer review for potentially improving review quality and making scholarly discussion more informative, but expects it to substantially increase review time and therefore require a larger reviewer pool."
+        },
+        {
+          "application_ids": [
+            "ee5eff97-f257-45fc-929b-a4ea592f3cdb",
+            "6f1c0220-9874-425c-b4d8-40586cde10d6",
+            "404156e3-1593-4014-9471-68544b53b15e",
+            "acfadb25-8339-416a-ad23-433a87d4b773",
+            "25de42d1-e473-4603-87ea-5185a69d30c2",
+            "60656887-0c8f-4375-9c30-7e5264ce8171"
+          ],
+          "text": "They report regularly sharing data since 2018 without being required to do so and generally receiving requested data from authors, yet perceive proper data publication as rare and unevenly distributed across individuals and research clusters."
+        },
+        {
+          "application_ids": [
+            "a3f22225-9257-4c73-b548-d70bcfb11c9b",
+            "dc10ac8e-c06c-447d-92eb-4550152d3781",
+            "d56b5c78-b909-493e-848e-073e6789c236"
+          ],
+          "text": "They present simple sharing, such as posting slides or manuscripts, as easy and strategically useful for visible modeling, but also identify practical uncertainty about journal copyright terms as a reason people may hesitate to share publication versions."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a22",
+      "overview": "This interviewee frames openness primarily as equitable public access to knowledge, publications, and underlying research data. Their awareness developed through open-source software use, campus organizations, and open-science events; they describe limited prior familiarity with formal terminology and reproducibility concepts. For linguistics, they emphasize accessible educational resources, machine-readable raw data, and supportive cultural and financial conditions for wider uptake.",
+      "positions": [
+        {
+          "application_ids": [
+            "2d7d7dda-dc85-4044-a954-38e49dc87c7b",
+            "c498d458-5b9b-443a-bcf3-7a119436621e"
+          ],
+          "text": "Open science is important because free access to scientific knowledge can support public education and better-informed views; reliance on copyright-bypassing access routes is seen as regrettable."
+        },
+        {
+          "application_ids": [
+            "bd5937f2-f36e-4329-ac46-829684bbf9d5",
+            "9c0d8f06-b744-4d3d-b44e-b8ffa2d1b10d"
+          ],
+          "text": "For linguistics, openness should include accessible educational resources as well as research access, because the field sits between disciplinary areas and may be comparatively approachable for people outside universities."
+        },
+        {
+          "application_ids": [
+            "0f2baa51-1d5e-44b7-b000-21bbcf0d85b1"
+          ],
+          "text": "The interviewee has not undertaken practices they label specifically as open science, but has contributed to open-source software and published simple Python-based work online for others to use."
+        },
+        {
+          "application_ids": [
+            "b71251c4-c915-46d6-8658-a4a2d64f0f4d",
+            "4f44a02f-a6d2-4214-9ff1-8fc8583e12ff"
+          ],
+          "text": "Their route into open-science ideas was through long-term Linux and open-source involvement, campus organizations supportive of openness, and events that introduced reproducibility concepts and technical approaches such as containers."
+        },
+        {
+          "application_ids": [
+            "fe8d3639-411e-48dc-a78f-dc197ad114b2",
+            "f0374d77-06b4-47f5-9477-1fcf2412c0ec",
+            "5ec6b0e6-c276-4dc3-af68-976525f5c63f",
+            "0433cdd7-ad60-4129-aa43-b74af7dd3fd3",
+            "a8e59fb7-4cfc-4677-9915-01dc3ed08c79",
+            "3df9de28-b4ee-4be8-8fc4-77d1b0db2391"
+          ],
+          "text": "Based on their limited reading, linguistic studies often provide results without machine-readable raw data and remain inaccessible to the public; sharing underlying data would enable readers to examine consequential analytic decisions. Uptake could be supported through routine data links, accessible publishing, technical infrastructure, and public financial support."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "fe8d3639-411e-48dc-a78f-dc197ad114b2",
+            "f0374d77-06b4-47f5-9477-1fcf2412c0ec",
+            "5ec6b0e6-c276-4dc3-af68-976525f5c63f"
+          ],
+          "text": "The interviewee strongly values open access and data sharing, while qualifying their assessment of current linguistic practice as based on limited reading and noting that data sometimes appear in appendices but not in machine-readable form."
+        },
+        {
+          "application_ids": [
+            "0433cdd7-ad60-4129-aa43-b74af7dd3fd3",
+            "f43d010e-0431-4b6f-8e7d-eb50d450977f",
+            "3df9de28-b4ee-4be8-8fc4-77d1b0db2391"
+          ],
+          "text": "They favor technical and institutional measures for openness, including containerization and subsidized access, but state they cannot judge the relative merits of containerization against other methods."
+        },
+        {
+          "application_ids": [
+            "7693b765-636d-418b-996c-559a08cc0c73",
+            "f0bb781e-e96d-4f6e-aebe-171219dd62ec",
+            "c7bc0f47-c2b8-477d-a68a-93d596aa4357",
+            "1c27e75a-4345-4561-91b0-5ace523f3d3d"
+          ],
+          "text": "They propose visible modeling of open practices to broaden engagement, while suggesting—without evidentiary basis—that concerns over income, scrutiny, and status attached to lone-expert authority may inhibit sharing."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a23",
+      "overview": "Interviewee 23 frames openness primarily as systematic sharing that enables transparency, rigorous reanalysis, and equitable access. They report strong self-directed commitment and some engagement, while describing implementation, infrastructure, and disciplinary-organization constraints; they avoid claims about how widespread practices are across linguistics.",
+      "positions": [
+        {
+          "application_ids": [
+            "a077bb46-11ee-4c69-a76d-a8eccb818ff5",
+            "8af1fcd9-5021-496b-9f87-3ff71e16e6f6",
+            "befa002a-3982-4e0f-b963-f6ae45a34850",
+            "99d194f4-585b-4353-827d-d8ada8807b8e"
+          ],
+          "text": "The interviewee conceptualizes Open Science around open data, code, and access, valuing systematic sharing, transparency, collaboration, and rigorous, reviewable research; they regard data and code sharing as especially consequential for transforming research."
+        },
+        {
+          "application_ids": [
+            "c2cb4477-6ad1-4508-a337-1972f2ec4059",
+            "f65b6f03-33b0-4fca-9345-0772e92bebee",
+            "b9ec5f19-e6ea-49e2-9779-83aa694e3312"
+          ],
+          "text": "They distinguish Open Education from Open Science: both express a willingness to share, but education serves a different purpose, whereas sharing data for reanalysis is central to reproducible research."
+        },
+        {
+          "application_ids": [
+            "10b5962f-3a52-4cae-ad45-74a2dce5f4e5",
+            "52f971b1-9168-4748-a1af-bf4c20bcb3bc",
+            "1a400c4b-807b-4591-87da-bcd2322254de",
+            "ee881bcd-ef1f-453b-bb93-2c34b73b0b2d"
+          ],
+          "text": "They treat open access as an equity imperative shaped by unequal institutional access, seek to make their own work publicly available, and prefer fully diamond open-access publishing where feasible."
+        },
+        {
+          "application_ids": [
+            "21d57407-6d0d-4e51-b4a6-4998454578ef",
+            "53f2c08b-9e3f-45e9-91b1-35034de1ec0e",
+            "9d018e95-b2e4-477c-8592-6df622d1687d",
+            "6c8a01c8-2b05-463e-bde8-7b7d87438f3b"
+          ],
+          "text": "Their awareness and motivation developed through open-source and Wikipedia involvement, social media, and participation in learning sessions rather than supervisor requirements; they seek further tools, techniques, and guidance."
+        },
+        {
+          "application_ids": [
+            "7c771af6-8ae3-471e-b02d-44693505346c",
+            "eb937aaa-f6d1-4fb6-8906-f4c390c9f431",
+            "ca83a377-7ab6-4eb7-b4d5-fc5370550289",
+            "bdaab1bb-5902-47ec-840b-d2af48066c1a",
+            "93a698c8-6ef7-4078-87ec-37f817c0bd5a"
+          ],
+          "text": "They consider linguistics too heterogeneous for a single disciplinary prescription, while seeing value in applied-linguistics-specific repositories, better metadata and categorization, and interoperable, comparable data collection for corpora and test data."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "c3f20507-d78d-4655-9f51-44ccb6a727fc",
+            "54d68cea-e5d2-4708-8641-3145b200f733",
+            "6e66b799-417a-4855-accf-f68ae7ef9537",
+            "bc5f86a4-9042-4c67-a844-dfe2c04de4f4"
+          ],
+          "text": "Although they intend to share data and scripts transparently, they report delayed implementation because preparing files requires cleaning, anonymization, and protection against harm to others."
+        },
+        {
+          "application_ids": [
+            "53f2c08b-9e3f-45e9-91b1-35034de1ec0e",
+            "d3dfa1e2-2496-4b63-ac41-8106b829505e",
+            "4178e5de-3211-4ff6-a152-ec99081325a3"
+          ],
+          "text": "They strongly prefer immediate public access, but accepted an embargo for their thesis on supervisory advice to preserve later journal-publication opportunities, while continuing to share it on individual request."
+        },
+        {
+          "application_ids": [
+            "ee881bcd-ef1f-453b-bb93-2c34b73b0b2d",
+            "38cb116e-3746-4b40-8818-ff17a7d9f74c",
+            "df12a072-9897-4133-8b76-2c7f424521c9"
+          ],
+          "text": "They favor diamond open access but describe a trade-off between it and publication reach or career considerations: a highly regarded diamond journal has had infrastructure and timeline limitations, and equivalent options are not clearly available across applied linguistics."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a24",
+      "overview": "Interviewee 24 conceptualizes Open Science as openness, sharing, transparency, and reproducibility across data and results. They report some data-sharing and resource-development activity, awareness shaped by colleagues and library support, and conditional support for openness that accounts for privacy, copyright, publishing economics, and institutional incentives.",
+      "positions": [
+        {
+          "application_ids": [
+            "95b411b2-66ea-4bde-b928-f2e90a724e08",
+            "b305eb12-b527-40f5-9417-28f391a2f95d",
+            "36d53a07-f740-4aa0-810e-300d17f47afe",
+            "1d139dcf-51c4-404a-bab9-e2e0dab7d6ee",
+            "b4589143-646d-437c-886d-36b25c16d773"
+          ],
+          "text": "Defines Open Science through sharing data and results, open publishing, transparency about research origins, and reproducibility."
+        },
+        {
+          "application_ids": [
+            "d761b333-a65f-45c4-aae6-cc55872b808a",
+            "98a985fe-6d6b-4bea-9a96-83f215d9aad5",
+            "2414afeb-da17-4433-bb8c-56b95e216ac2",
+            "32e3e659-93e2-4f41-9a5c-e8a9acf9117e"
+          ],
+          "text": "Regards “Open Science” as suitable for linguistics; sees Open Scholarship and Open Education as broader terms, while noting that the science/humanities distinction is shaped by language and disciplinary sensitivity."
+        },
+        {
+          "application_ids": [
+            "9f3dfb00-8259-4969-a946-80a8ada00a4f",
+            "5514b25c-d7d6-4659-91da-a870d604f8b2",
+            "1f97d26f-e396-410f-af8b-c14eee6da359",
+            "40f263d8-194e-499d-b347-92a0a0496fd8",
+            "f8201f13-a02c-4cb6-82e9-03f355cc5c9a"
+          ],
+          "text": "Has shared article data through a university repository and participates in developing a reusable information database, but reports limited personal engagement with reuse or Open-Access publishing so far; upcoming outputs are intended to be Open Access."
+        },
+        {
+          "application_ids": [
+            "7be8de69-778e-406e-9136-b51ef4999ebc",
+            "25f5858d-919c-4a05-aeb8-bc73ae1a8615",
+            "25e4a30f-ffc3-41e9-bbf3-013882211993",
+            "5fabb4f7-b63e-4c09-8278-de05b8ff6a07",
+            "067f7173-c8f8-45f0-8dad-3bb7401a9706",
+            "ef1f89b8-f898-4518-8860-f5d5a6255820",
+            "8d614291-1fce-4b47-b415-3b89e8199960"
+          ],
+          "text": "Describes awareness as arising mainly through colleagues, presentations, and library outreach on repositories, data sharing, and Open Access; favors continued community discussion and accessible, discussion-oriented forums, with libraries and publishing channels as possible outreach routes."
+        },
+        {
+          "application_ids": [
+            "19bc5421-bce9-432d-ab0e-e6a94fbda46a",
+            "6c4ebd8b-7c23-4dfa-bc06-57cefb6f5c4c",
+            "50b81fbc-05eb-46b0-aaeb-c0a7ebd27e2f",
+            "b3dfae8c-9836-4713-92b1-6e6cb68e1e78",
+            "a3693be8-47db-4b99-8d87-2942cd2f892c"
+          ],
+          "text": "Treats human-participant and corpus-based research as compatible with openness when managed conditionally: privacy, consent, copyright, and contextual restrictions can require partial access or selective disclosure rather than complete release."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "c0bd88a5-c337-40c5-8883-8b5bd2e38d41",
+            "f027120d-a37f-4fd7-a919-57fc7461a148",
+            "cdce0c02-889b-47fe-8349-24a17e0e9054",
+            "90603919-7279-4b59-a7fd-a63067fa898c"
+          ],
+          "text": "Supports Open Access and sees institutional policy and funding as enabling it, but questions whether mandatory policies foster genuine willingness and whether author-payment models can exclude voices."
+        },
+        {
+          "application_ids": [
+            "50b81fbc-05eb-46b0-aaeb-c0a7ebd27e2f",
+            "b3dfae8c-9836-4713-92b1-6e6cb68e1e78",
+            "fb84d15e-a97c-4180-85d0-f4268d3d87dd",
+            "f048bb10-85ea-4681-b6d3-4b0eb81ddd71"
+          ],
+          "text": "Values more open dissemination but qualifies it against copyright and the economic viability of translations and books; selective sharing is presented as a practical alternative to full disclosure."
+        },
+        {
+          "application_ids": [
+            "44e00a6f-a3ed-4721-b8e6-3c749936f8b7",
+            "fb52b96f-27d4-487e-9875-7cc510f3f1e7",
+            "707f9e44-69ae-4078-b103-59ce6683e101",
+            "16de0f59-c412-4901-9cc2-8bbc4a6084d7"
+          ],
+          "text": "Sees collaboration as necessary for progress and anticipates movement away from individual publication as the ideal, while reporting that current reward structures still prioritize individual publications."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a25",
+      "overview": "The interviewee expresses a broadly favorable but initially limited awareness of Open Science/Open Research. They associate it with sharing ideas, processes, and resources; describe existing but partly unrecognized corpus sharing; and emphasize that legal, consent, privacy, and administrative conditions substantially delimit wider openness in linguistics-related research.",
+      "positions": [
+        {
+          "application_ids": [
+            "fe39f54b-9b59-44d4-86b4-a13a9ebff50b",
+            "ac37560c-029e-413e-ad6f-e8f342a2fa16"
+          ],
+          "text": "The interviewee prefers “open research” as a broader and more suitable label, while finding “open scholarship” potentially misleading because of its financial association."
+        },
+        {
+          "application_ids": [
+            "7a12e163-3e18-4660-a113-1af3df68b632",
+            "46c0eadf-feb3-4e0e-8390-9d61d51c560d"
+          ],
+          "text": "They understand openness as making ideas, research processes, and resources available, and value resource sharing in linguistics."
+        },
+        {
+          "application_ids": [
+            "4e037456-5dd3-4498-960c-2bc3b8a2b2f8",
+            "56fcb290-56d5-4a28-a846-338f20d6791d",
+            "aeefa386-4494-4356-bf79-93862cff77e1",
+            "e0f1f70b-c1f7-4db7-9822-3ab600aae63d"
+          ],
+          "text": "They have shared dissertation-related corpora through university access and welcome their use in teaching, but characterize this as controlled institutional access rather than fully open sharing."
+        },
+        {
+          "application_ids": [
+            "7b262cc1-d7a2-4850-9aef-79fb716659a2",
+            "f3db8bb7-8de1-4307-9387-34b4f1a1939f",
+            "65e0b21a-cc60-42c8-bd8f-f64f112fea66",
+            "96e8b7f1-b5f4-4ccb-bd37-059463b820af",
+            "049fe3db-150f-4db7-95de-bc899d2f82de"
+          ],
+          "text": "They want their principal dissertation output to be publicly accessible and developable by other researchers, but see copyright, permissions, participant concerns, and uncertainty over legal entitlement as constraints on making corpora public."
+        },
+        {
+          "application_ids": [
+            "22894112-6089-4b88-8164-e7c28cbfa37b",
+            "3eea411c-d4ec-4b72-849a-1d08b4748c71",
+            "83602ceb-99ac-4d28-962a-aed5851e2ec2",
+            "0a33ff25-a37f-4284-8fa3-ff9ee333d7a6"
+          ],
+          "text": "Their awareness developed mainly through a local colleague’s discussions of sharing, rather than sustained prior engagement; they recommend embedding open practices and open resources in university teaching to reach future researchers."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "3cf19ed1-fb04-4289-920c-23f3fbc4a4e9",
+            "48aeeb2e-5dd2-4f29-9d2f-279020f496ec"
+          ],
+          "text": "The interviewee supports open-access publishing but has not published openly; initial impressions of publisher policies led them to see self-directed open access as difficult or potentially expensive."
+        },
+        {
+          "application_ids": [
+            "81eaa1f7-0aca-4c1b-af30-a43503d7c230",
+            "720b338c-1490-4b83-82b1-7250c1968fb0",
+            "43d1f5bd-716b-4239-979b-b58de91ecbe8"
+          ],
+          "text": "They see sharing as valuable and believe some linguistic corpus resources are often available, yet distinguish limited or registration-based access from fully open access and do not offer a numerical assessment of uptake."
+        },
+        {
+          "application_ids": [
+            "96e8b7f1-b5f4-4ccb-bd37-059463b820af",
+            "30d3b8aa-1109-4a3f-8f07-5e3ca017c6d4",
+            "bd05bb65-71ea-4b0f-aba2-261ddabe5a5b",
+            "4855ce2b-ada6-4c77-8785-2fe1a5538cf5",
+            "4de2c690-ce27-47a7-8f15-86edd7e7bf2a",
+            "74628b6d-c0cf-4e27-9360-5142e97414cd",
+            "ef46d770-a1fd-4b9e-858d-42f411720256"
+          ],
+          "text": "They regard ethics and data-protection requirements as reasonable, while also experiencing permission procedures and administrative documentation as time-consuming barriers that could be reduced through accessible legal guidance and standardized processes."
+        }
+      ]
+    },
+    {
+      "document_id": "open-science-interview-a26",
+      "overview": "This qualitative-oriented linguist frames Open Science chiefly as accessible publishing and transparent documentation of how linguistic data are selected, annotated, and interpreted. They see uptake as insufficient, favor practical and relational learning—especially with students and early-career scholars—and hold that general Open Science principles require attention to the situated and often multimodal character of linguistic data.",
+      "positions": [
+        {
+          "application_ids": [
+            "7e611750-6cd0-4499-9d3c-6d0a5d2ca99d",
+            "d556ac41-6977-4347-b99a-c3ee221864ba"
+          ],
+          "text": "Open Science includes affordable, readily accessible publication; the interviewee values an online-first and low-cost publishing model as a practical way to broaden access beyond libraries and well-resourced purchasers."
+        },
+        {
+          "application_ids": [
+            "ff1fc917-1186-4a71-b55e-c2db28e6d06b",
+            "4f7033f4-c7c9-4def-aa9b-a9fc2fc97335",
+            "a89e911f-0cf1-4182-8a33-b3c9692bd597",
+            "555eb508-6401-40e8-a277-e064ea29e9be"
+          ],
+          "text": "The interviewee associates openness with making otherwise implicit research processes reviewable, including annotation guidance, data-selection decisions, researcher positionality, and constraints or exceptions in the workflow."
+        },
+        {
+          "application_ids": [
+            "f256e71e-d7aa-42ac-9a34-78142147c3a1",
+            "6f8ea36d-2748-4d61-905f-a1c6051e2703",
+            "8b0a6493-d0f6-4c5e-836b-c9b68c226427",
+            "bdcca03a-a736-49aa-89f8-b4a010bcc0d0"
+          ],
+          "text": "They characterize Open Science practices in linguistics as not yet sufficiently known, practiced, discussed, or incorporated into courses, while explicitly qualifying this as a subjective and potentially limited view."
+        },
+        {
+          "application_ids": [
+            "3ed31275-6505-463b-98f2-246623158a70",
+            "c21a1459-d3b9-4ee5-ac55-ad32e4f29431",
+            "3e1b086b-dfe1-4802-b2b3-fa8802893f29",
+            "19349d63-a374-4f8e-a8bf-c3ce77924f5c"
+          ],
+          "text": "To expand uptake, the interviewee prioritizes bottom-up, tangible activities such as group work, courses, small projects, and visible demonstrations of benefits; they also regard supportive policies as potentially useful alongside these efforts."
+        },
+        {
+          "application_ids": [
+            "ca6d9562-8f0b-4cb5-8c2c-263609fbbc3e",
+            "c4aab241-4c11-42d3-82e4-19e7f3bc666a",
+            "e681f2be-4c52-4823-8228-57e60a53590c"
+          ],
+          "text": "They consider “Open Science” an appropriate umbrella term for linguistics and humanities when science is understood broadly as a set of scholarly practices and attitudes; however, they call for discipline-sensitive attention to the origins, situatedness, and multimodality of linguistic data."
+        }
+      ],
+      "tensions": [
+        {
+          "application_ids": [
+            "a89e911f-0cf1-4182-8a33-b3c9692bd597",
+            "555eb508-6401-40e8-a277-e064ea29e9be"
+          ],
+          "text": "The interviewee strongly favors publishing documentation of annotation and decision processes, but reports that a manual developed in a prior annotation project has not been published."
+        },
+        {
+          "application_ids": [
+            "c4aab241-4c11-42d3-82e4-19e7f3bc666a",
+            "e681f2be-4c52-4823-8228-57e60a53590c"
+          ],
+          "text": "They endorse Open Science as beneficial across disciplines while qualifying that linguistics needs potentially distinct conventions or joint attention around language-use, lab-based, and multimodal data."
+        },
+        {
+          "application_ids": [
+            "4f7033f4-c7c9-4def-aa9b-a9fc2fc97335",
+            "132e6347-c222-42c1-b653-f58ea2e7b3d7",
+            "9a76b02a-8c49-495b-b223-d5ca45cdcae7"
+          ],
+          "text": "They value multiple methodological perspectives and transparent engagement with data, yet express caution about treating quantitative measurements or apparently detached observations as fully independent of situated interpretation."
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

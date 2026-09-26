@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "package_type": "qualitative_coding.annomi_d3_human_consensus_aggregate_summary",
+  "replay_date": "2026-07-22",
+  "model_name": "deepseek/deepseek-chat",
+  "trace_id": "qualitative_coding/d3-fixed-codebook/annomi-deepseek-2026-07-22-v1",
+  "new_model_calls": 0,
+  "inputs": {
+    "corpus_sha256": "45923c11cb8cd4b87f8f0b5330da70c737db764a1cdf1ef6fd2c4bc02316b4cf",
+    "gold_file_sha256": "a327caf09fe90702823734c5c7db30174053a735136213f16f926d0c5ae0e682",
+    "source_manifest_file_sha256": "b3e2eea91bd368e0d8e9ccfab2b5638ce9de29ef49d95de39ee966c3479805c6",
+    "predictions_file_sha256": "3f71134b93d043e07ebc10e6d32e42bbba0609b58d90b0d3998c03ee3ec731e9",
+    "comparison_protocol_file_sha256": "f810d8369d73ce2a43a47a0dd6fd8bc15ec53ca894af32df1800126917a9020d"
+  },
+  "outputs": {
+    "scorecard_file_sha256": "67e6a6eece2d9bb05ebc81f5c9e190589c849e84d359c046c431cb7f9ce6e0f9",
+    "gold_validation_status": "pass",
+    "comparison_preflight_status": "pass",
+    "human_consensus_status": "scored"
+  },
+  "prediction_metrics": {
+    "gold_unit_count": 428,
+    "predicted_unit_count": 428,
+    "correct_unit_count": 346,
+    "incorrect_unit_count": 82,
+    "accuracy": 0.8084112149532711,
+    "accuracy_wilson_95": {"lower": 0.768448264578645, "upper": 0.8428872026572973},
+    "missing_prediction_unit_count": 0,
+    "extra_prediction_unit_count": 0
+  },
+  "by_unanimity": {
+    "unanimous": {
+      "unit_count": 170,
+      "correct_count": 155,
+      "accuracy": 0.9117647058823529,
+      "accuracy_wilson_95": {"lower": 0.8595318817914975, "upper": 0.9457996021349037}
+    },
+    "non_unanimous": {
+      "unit_count": 258,
+      "correct_count": 191,
+      "accuracy": 0.7403100775193798,
+      "accuracy_wilson_95": {"lower": 0.683559205479608, "upper": 0.7900098028756108}
+    }
+  },
+  "by_modal_tie": {
+    "modal_tie": {
+      "unit_count": 14,
+      "correct_count": 7,
+      "accuracy": 0.5,
+      "accuracy_wilson_95": {"lower": 0.26799202452413634, "upper": 0.7320079754758637}
+    },
+    "no_modal_tie": {
+      "unit_count": 414,
+      "correct_count": 339,
+      "accuracy": 0.8188405797101449,
+      "accuracy_wilson_95": {"lower": 0.7788637218315551, "upper": 0.8529548649240708}
+    }
+  },
+  "by_selected_label_vote_count": {
+    "4": {"unit_count": 5, "correct_count": 1, "accuracy": 0.2},
+    "5": {"unit_count": 26, "correct_count": 10, "accuracy": 0.38461538461538464},
+    "6": {"unit_count": 48, "correct_count": 28, "accuracy": 0.5833333333333334},
+    "7": {"unit_count": 52, "correct_count": 40, "accuracy": 0.7692307692307693},
+    "8": {"unit_count": 55, "correct_count": 48, "accuracy": 0.8727272727272727},
+    "9": {"unit_count": 72, "correct_count": 64, "accuracy": 0.8888888888888888},
+    "10": {"unit_count": 170, "correct_count": 155, "accuracy": 0.9117647058823529}
+  },
+  "by_vote_margin": {
+    "0": {"unit_count": 14, "correct_count": 7, "accuracy": 0.5},
+    "1": {"unit_count": 9, "correct_count": 2, "accuracy": 0.2222222222222222},
+    "2": {"unit_count": 41, "correct_count": 20, "accuracy": 0.4878048780487805},
+    "3": {"unit_count": 8, "correct_count": 6, "accuracy": 0.75},
+    "4": {"unit_count": 43, "correct_count": 32, "accuracy": 0.7441860465116279},
+    "5": {"unit_count": 14, "correct_count": 10, "accuracy": 0.7142857142857143},
+    "6": {"unit_count": 45, "correct_count": 41, "accuracy": 0.9111111111111111},
+    "7": {"unit_count": 12, "correct_count": 9, "accuracy": 0.75},
+    "8": {"unit_count": 72, "correct_count": 64, "accuracy": 0.8888888888888888},
+    "10": {"unit_count": 170, "correct_count": 155, "accuracy": 0.9117647058823529}
+  },
+  "publication_boundary": {
+    "committed": ["aggregate vote-strength strata", "aggregate correctness and Wilson intervals", "artifact hashes", "claim caveats"],
+    "local_only": ["dialogue corpus", "per-unit gold and vote metadata", "per-unit predictions and labels", "model rationales", "temporary project state", "full scorecard"]
+  },
+  "caveats": [
+    "Public comparator; not held out and contamination is not ruled out.",
+    "Strata are observational and do not show that disagreement causes errors.",
+    "Small strata have wide uncertainty intervals.",
+    "No expert-parity, methodological-validity, superiority, or SOTA claim."
+  ]
+}

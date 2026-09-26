@@ -1,0 +1,17 @@
+{
+  "accepted_at": "2026-07-22T15:30:00Z",
+  "accepted_by": "Brian-user-authorization-2026-07-22",
+  "caveat": "Human acceptance records residual risk; it does not guarantee anonymity.",
+  "mitigations": [
+    "Label every source and analytic output as hand-authored synthetic fixture content.",
+    "Prohibit privacy, methodological-validity, representativeness, and SOTA claims."
+  ],
+  "package_type": "residual_risk_record",
+  "record_id": "plan246-synthetic-public-risk-v1",
+  "release_class": "public",
+  "risks": [
+    "Readers may mistake synthetic workflow labels for expert adjudication.",
+    "A successful synthetic transformation does not establish real-data de-identification performance."
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,183 @@
+version: 1
+
+policy:
+  scope: default_path_user_facing_analytic_surfaces
+  default_gate_mode: validate_config
+  strict_gate_mode: future
+
+surfaces:
+  - surface_id: demo.open_science
+    label: Open Science public comparator demo
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/open_science_demo.py
+          - qc_clean/plugins/api/api_server.py
+        note: The route exposes only a separately prepared, source-bound public comparator and labels its recovery condition.
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now
+
+  - surface_id: analysis.workspace
+    label: Integrated analysis workspace
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/thematic_coding.py
+          - qc_clean/core/pipeline/stages/relationship.py
+      - path: grounded_theory
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/gt_constant_comparison.py
+          - qc_clean/core/pipeline/stages/gt_axial_coding.py
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now
+
+  - surface_id: analysis.matrix
+    label: Analysis workspace evidence matrix
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/thematic_coding.py
+      - path: grounded_theory
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/gt_constant_comparison.py
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now
+
+  - surface_id: analysis.relationship_explorer
+    label: Derived and asserted relationship explorer
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/thematic_coding.py
+          - qc_clean/core/pipeline/stages/relationship.py
+      - path: grounded_theory
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/gt_constant_comparison.py
+          - qc_clean/core/pipeline/stages/gt_axial_coding.py
+        note: Exact evidence binding is deterministic and may honestly remain unanchored when model evidence is paraphrased or ambiguous.
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now
+
+  - surface_id: graph.code_hierarchy_tab
+    label: Graph UI code hierarchy tab
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: false
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/thematic_coding.py
+      - path: grounded_theory
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/gt_constant_comparison.py
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now
+
+  - surface_id: graph.code_relationships_tab
+    label: Graph UI code relationships tab
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/relationship.py
+        note: Validated on the 3-document local seed replay in Plan #238; output density still varies by corpus and LLM.
+      - path: grounded_theory
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/gt_axial_coding.py
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now
+
+  - surface_id: graph.entity_map_tab
+    label: Graph UI entity map tab
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/relationship.py
+      - path: grounded_theory
+        status: partial
+        producers:
+          - qc_clean/core/pipeline/stages/relationship.py
+        note: Present, but density/utility still depends on the default relationship mapping contract.
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: warning_until_density_criteria_exist
+
+  - surface_id: review.codes_page
+    label: Review UI codes page
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/thematic_coding.py
+      - path: grounded_theory
+        status: present
+        producers:
+          - qc_clean/core/pipeline/stages/gt_constant_comparison.py
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now
+
+  - surface_id: export.markdown_report
+    label: Markdown report export
+    visible_by_default: true
+    user_facing: true
+    claim_bearing: true
+    default_paths: ["thematic_analysis", "grounded_theory"]
+    producer_contracts:
+      - path: thematic_analysis
+        status: present
+        producers:
+          - qc_clean/core/export/data_exporter.py
+      - path: grounded_theory
+        status: present
+        producers:
+          - qc_clean/core/export/data_exporter.py
+    operational_validation:
+      real_run_requirement: required
+      rollout_status: enforced_now

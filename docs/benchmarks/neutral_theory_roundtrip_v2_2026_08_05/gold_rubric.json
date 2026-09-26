@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "authored_before_encoder_calls": true,
+  "cases": {
+    "policy_feedback": {
+      "root_component_type": "collection",
+      "root_collection_kind": "framework",
+      "decisive_component_type": "relation",
+      "root_relation_family": "causal",
+      "temporal_form": "feedback",
+      "required_root_roles": ["prior_policy", "mechanism_set", "later_politics"],
+      "nested_mechanism_predicates": ["resource_and_incentive_effect", "interpretive_effect"],
+      "mechanism_grouping": "descriptive_bundle",
+      "mechanism_truth_cardinality": null,
+      "repeatable_actor_role": true,
+      "required_boundary": "conditional_not_universal",
+      "forbidden": ["mechanisms_as_jointly_necessary", "direct_policy_to_politics_without_mechanisms"]
+    },
+    "prospect_theory": {
+      "root_component_type": "collection",
+      "root_collection_kind": "framework",
+      "decisive_component_type": "expression",
+      "decisive_operator": "sum",
+      "nested_operator": "multiply",
+      "nested_operator_occurrences": 2,
+      "factor_pairs": [["decision_weight_p", "value_x"], ["decision_weight_q", "value_y"]],
+      "result": "overall_prospect_value",
+      "required_boundary": "values_relative_to_reference_point",
+      "required_value_shape": ["concave_for_gains", "convex_for_losses", "steeper_for_losses"],
+      "forbidden": ["arithmetic_replaced_by_influence", "objective_probability_used_as_decision_weight"]
+    },
+    "life_course": {
+      "root_component_type": "collection",
+      "root_collection_kind": "framework",
+      "temporal_process": "trajectories_with_transitions",
+      "principle_grouping": "descriptive_bundle",
+      "principles": ["life_span_development", "timing", "time_and_place", "agency", "linked_lives"],
+      "principle_truth_cardinality": null,
+      "required_boundaries": ["not_distributive_conjunction", "no_universal_fixed_stage_sequence"],
+      "forbidden": ["all_principles_jointly_cause_each_transition", "one_fixed_order_for_all_lives"]
+    }
+  }
+}

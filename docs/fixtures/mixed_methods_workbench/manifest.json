@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "fixture_type": "qualitative_coding.mixed_methods_workbench_fixture",
+  "artifact": {
+    "path": "qc_handoff_v1.json",
+    "sha256": "92fafdbacc88c8315728244d2218d7395328cf89076e96d0717a649b091ac35f"
+  },
+  "producer": {
+    "repository": "git@github.com:BrianMills2718/qc.git",
+    "commit": "a760aa78e5a4f3b484961f6c0c38638ad6cbb9fe",
+    "surface": "qualitative_coding.process_tracing_handoff",
+    "generation_command": ".venv/bin/python scripts/export_process_tracing_handoff.py 810f9b17-31f8-439d-b990-a5dc87109ff5 --projects-dir test_output/plan241_nasa_naca_final_semantic_gate_full_run_2026_07_22/projects --output docs/fixtures/mixed_methods_workbench/qc_handoff_v1.json --generated-at 2026-07-22T09:30:34.135390+00:00"
+  },
+  "source_project": {
+    "id": "810f9b17-31f8-439d-b990-a5dc87109ff5",
+    "name": "Plan 241 NASA NACA final semantic gate validation",
+    "state_sha256": "c8151c856f34cd65d5d8657a0cbad9a797d6e84c5dcfa82acf835afd1533ba35",
+    "state_committed": false
+  },
+  "validation": {
+    "command": ".venv/bin/python scripts/validate_process_tracing_handoff.py docs/fixtures/mixed_methods_workbench/qc_handoff_v1.json",
+    "observed_status": "pass",
+    "observed_at": "2026-07-22"
+  },
+  "caveats": [
+    "The committed fixture is qualitative evidence context, not causal proof or process-tracing output.",
+    "The source ProjectState is a local real-run artifact and is not committed; clean checkouts can consume and validate the fixture without it, while exact regeneration requires a state with the recorded hash.",
+    "The empty abductive_candidates collection is valid; consumers must not manufacture candidates or interpret absence as a causal finding.",
+    "Software validation does not establish methodological validity, representativeness, endorsement, or SOTA status."
+  ]
+}

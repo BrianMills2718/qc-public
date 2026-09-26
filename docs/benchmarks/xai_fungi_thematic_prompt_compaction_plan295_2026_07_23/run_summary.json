@@ -1,0 +1,85 @@
+{
+  "batch_extrema": {
+    "maximum_token_reduction_fraction": 0.12047736313695775,
+    "minimum_token_reduction_fraction": -0.04584752423369138
+  },
+  "claim_boundary": {
+    "cost_savings_proven": false,
+    "default_changed": false,
+    "model_calls_made": 0,
+    "model_quality_equivalence": false,
+    "provider_token_equivalence": false
+  },
+  "decision": "safe_but_below_paid_confirmation_threshold",
+  "gates": {
+    "all_batches_covered": true,
+    "all_units_covered": true,
+    "default_prompt_hashes_match": true,
+    "exact_prompt_visible_round_trip": true,
+    "paid_confirmation_nominated": false
+  },
+  "hashes": {
+    "bundle_manifest": "b4d4b2c6c315e1d22541394330169bdc4646cf7f5cbc8a9d51fc1ea4307452e7",
+    "package": "f89ba5469e3ba4be662075298a05a5e987ca29d94ae9ecf96913b71f2b304962"
+  },
+  "section_attribution": [
+    {
+      "compact_tokens": 15105,
+      "current_tokens": 11875,
+      "section": "application_instructions",
+      "token_reduction": -3230,
+      "token_reduction_fraction": -0.272
+    },
+    {
+      "compact_tokens": 12160,
+      "current_tokens": 7505,
+      "section": "codebook_boundary",
+      "token_reduction": -4655,
+      "token_reduction_fraction": -0.620253164556962
+    },
+    {
+      "compact_tokens": 135660,
+      "current_tokens": 174800,
+      "section": "codebook_payload",
+      "token_reduction": 39140,
+      "token_reduction_fraction": 0.22391304347826088
+    },
+    {
+      "compact_tokens": 175994,
+      "current_tokens": 204909,
+      "section": "unit_structure",
+      "token_reduction": 28915,
+      "token_reduction_fraction": 0.14111142019140205
+    },
+    {
+      "compact_tokens": 383976,
+      "current_tokens": 362560,
+      "section": "primary_text",
+      "token_reduction": -21416,
+      "token_reduction_fraction": -0.05906884377758164
+    },
+    {
+      "compact_tokens": 125454,
+      "current_tokens": 123394,
+      "section": "context_text",
+      "token_reduction": -2060,
+      "token_reduction_fraction": -0.01669449081803005
+    }
+  ],
+  "status": "ok",
+  "topology": {
+    "batch_count": 95,
+    "batch_size": 24,
+    "unit_count": 2273
+  },
+  "totals": {
+    "character_reduction": 250779,
+    "character_reduction_fraction": 0.07754349586570122,
+    "compact_characters": 2983264,
+    "compact_tokens": 848349,
+    "current_characters": 3234043,
+    "current_tokens": 885043,
+    "token_reduction": 36694,
+    "token_reduction_fraction": 0.0414601324455422
+  }
+}
